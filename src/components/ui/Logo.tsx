@@ -10,20 +10,32 @@ type LogoProps = {
 };
 
 /**
- * The organization's logo. The image already spells out the name, so it stands alone and `name`
- * becomes its alt text. Both files are flat SVGs with see-through backgrounds; the navy version is
- * white. They leave out the globe of the full logo (`logo-full.svg`), which vanishes at this size.
+ * The organization's emblem with its name beside it as real text. The emblem's own curved name is
+ * unreadable at header size, so these flat SVGs leave it out (the full logo is `logo-full.svg`).
+ * The text names the link, so the image is decorative. On navy the emblem's navy parts turn white.
  */
 export function Logo({ name, variant = "default", className }: LogoProps) {
   const onNavy = variant === "light";
   return (
-    <Image
-      src={onNavy ? "/images/logo-white.svg" : "/images/logo.svg"}
-      alt={name}
-      width={680}
-      height={140}
-      // Smaller in the header, larger on navy (the footer).
-      className={cn("w-auto shrink-0", onNavy ? "h-11 sm:h-12" : "h-9 sm:h-10", className)}
-    />
+    <span className={cn("inline-flex items-center gap-3", className)}>
+      <Image
+        src={onNavy ? "/images/logo-white.svg" : "/images/logo.svg"}
+        alt=""
+        width={566}
+        height={576}
+        // Smaller in the header, larger on navy (the footer).
+        className={cn("w-auto shrink-0", onNavy ? "h-16" : "h-12 sm:h-14")}
+      />
+      <span
+        className={cn(
+          "font-display leading-tight font-semibold text-balance",
+          onNavy
+            ? "max-w-56 text-xl text-on-primary"
+            : "max-w-44 text-base text-primary sm:text-lg",
+        )}
+      >
+        {name}
+      </span>
+    </span>
   );
 }

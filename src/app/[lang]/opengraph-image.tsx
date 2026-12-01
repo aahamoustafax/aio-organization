@@ -7,7 +7,7 @@ import { getSite } from "@/lib/content";
 
 /**
  * Social share preview (1200×630) used by every page unless a page defines its own: navy card
- * with the logo (which spells out the name) and tagline. Generated at build time.
+ * with the emblem, the name and tagline. Generated at build time.
  */
 export const alt =
   "Azan International Organization: bridging the gap, supporting healthcare, changing lives";
@@ -39,8 +39,11 @@ export default async function OpenGraphImage() {
         fontFamily: "Inter",
       }}
     >
-      <div style={{ display: "flex" }}>
-        <img src={logo} alt={site.name} width={486} height={100} />
+      <div style={{ display: "flex", alignItems: "center", gap: 28 }}>
+        <img src={logo} alt="" width={118} height={120} />
+        <div style={{ fontFamily: "Fraunces", fontSize: 40, lineHeight: 1.1, maxWidth: 420 }}>
+          {site.name}
+        </div>
       </div>
 
       <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>

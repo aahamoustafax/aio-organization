@@ -1,6 +1,6 @@
 # 0010. New logo: star and swoosh, redrawn as flat SVG
 
-- **Status:** accepted
+- **Status:** replaced by ADR 0012 (final logo)
 - **Date:** 2026-11-25
 - **Partly replaces:** ADR 0009 (the logo and the crescent browser-tab icon)
 
