@@ -28,10 +28,9 @@ export function Logo({ name, variant = "default", className }: LogoProps) {
       />
       <span
         className={cn(
-          "font-display leading-tight font-semibold text-balance",
-          onNavy
-            ? "max-w-56 text-xl text-on-primary"
-            : "max-w-44 text-base text-primary sm:text-lg",
+          // One line: smaller on phones so it fits beside the menu button.
+          "font-display leading-tight font-semibold whitespace-nowrap",
+          onNavy ? "text-lg text-on-primary" : "text-sm text-primary sm:text-base",
         )}
       >
         {name}
