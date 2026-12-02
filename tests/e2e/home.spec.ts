@@ -20,14 +20,15 @@ test.describe("home page", () => {
     );
   });
 
-  test("shows the four programs, each linking to its panel", async ({ page }) => {
+  test("shows the four programs; only healthcare links to its panel", async ({ page }) => {
     await page.goto("/en");
     const programs = page.getByRole("region", { name: "Our programs" });
     await expect(programs.getByRole("listitem")).toHaveCount(4);
-    await expect(programs).toContainText("Kids Essentials Bank");
-    await expect(programs.getByRole("link", { name: /Learn more/ }).last()).toHaveAttribute(
+    await expect(programs.getByText("Coming soon")).toHaveCount(3);
+    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveCount(1);
+    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveAttribute(
       "href",
-      "/en/our-work#kids-essentials-bank",
+      "/en/our-work#healthcare",
     );
   });
 

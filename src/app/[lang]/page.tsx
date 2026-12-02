@@ -22,12 +22,17 @@ export default async function HomePage() {
   // Content stores paths without the language; add it here, once, for every link on the page.
   const path = (href: string) => localePath(locale, href);
 
-  const programCards = work.programs.map((program) => ({
-    title: program.title,
-    description: program.summary,
-    href: path(`/our-work#${program.slug}`),
-    linkLabel: dict.programs.learnMore,
-  }));
+  // Programs not launched yet show only "Coming soon", with no link.
+  const programCards = work.programs.map((program) =>
+    program.comingSoon
+      ? { title: program.title, badge: dict.programs.comingSoon }
+      : {
+          title: program.title,
+          description: program.summary,
+          href: path(`/our-work#${program.slug}`),
+          linkLabel: dict.programs.learnMore,
+        },
+  );
 
   return (
     <>

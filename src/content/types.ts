@@ -122,6 +122,8 @@ export type Program = {
   needs?: { id?: string; title: string; note?: string; groups: NeedGroup[] };
   /** A target, never a result. */
   goal?: Goal;
+  /** Not launched yet: the site shows only its title, place and "Coming soon". Content is kept. */
+  comingSoon?: boolean;
 };
 
 /** What the organization does. Used by home and /our-work. */
@@ -146,7 +148,14 @@ export type DonationBoxContent = {
 export type PageIntro = { eyebrow: string; title: string; lead: string };
 
 /** A card in a grid: optional link (site path without the language). */
-export type CardItem = { title: string; description: string; href?: string; linkLabel?: string };
+export type CardItem = {
+  title: string;
+  description?: string;
+  href?: string;
+  linkLabel?: string;
+  /** A short label at the bottom of the card, in place of a link (e.g. "Coming soon"). */
+  badge?: string;
+};
 
 /** A titled grid of cards. */
 export type CardSection = { eyebrow: string; title: string; lead?: string; items: CardItem[] };

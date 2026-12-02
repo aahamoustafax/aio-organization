@@ -18,7 +18,8 @@ type ProgramListProps = {
 /**
  * Every program as an expanding panel (native <details>: keyboard and screen-reader friendly, and it
  * works without JS). Closed, a panel shows its drawing, title and one line; open, it shows whatever
- * parts the program has. /our-work#<slug> opens that panel.
+ * parts the program has. /our-work#<slug> opens that panel. Programs marked `comingSoon` show only
+ * their drawing, place, title and a "Coming soon" label, and do not open.
  */
 export function ProgramList({ eyebrow, title, lead, programs, labels }: ProgramListProps) {
   return (
@@ -29,41 +30,71 @@ export function ProgramList({ eyebrow, title, lead, programs, labels }: ProgramL
         {programs.map((program, index) => (
           <li key={program.slug}>
             <Reveal delay={Math.min(index, 4) * 60}>
-              <details
-                id={program.slug}
-                className="disclosure group scroll-mt-28 rounded-3xl bg-surface shadow-sm transition-shadow open:shadow-md"
-              >
-                <summary className="flex cursor-pointer list-none items-center gap-4 rounded-3xl p-4 sm:gap-6 sm:p-6 [&::-webkit-details-marker]:hidden">
-                  <span className="size-16 shrink-0 rounded-2xl bg-background p-2 sm:size-20">
-                    <ProgramIllustration icon={program.icon} />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    {program.place && (
-                      <span className="mb-1 inline-block rounded-full bg-primary px-3 py-0.5 text-xs font-semibold tracking-wide text-on-primary">
-                        {program.place}
-                      </span>
-                    )}
-                    <Heading level={3} size="sm" className="text-primary">
-                      {program.title}
-                    </Heading>
-                    <span className="mt-1 block text-muted">{program.summary}</span>
-                  </span>
-                  <span
-                    aria-hidden="true"
-                    className="grid size-10 shrink-0 place-items-center rounded-full border border-border text-xl text-accent transition-transform group-open:rotate-45"
-                  >
-                    +
-                  </span>
-                </summary>
-                <div className="border-t border-border px-4 pt-6 pb-8 sm:px-8 sm:pb-10">
-                  <ProgramDetails program={program} labels={labels} />
-                </div>
-              </details>
+              {program.comingSoon ? (
+                <ComingSoonCard program={program} label={labels.comingSoon} />
+              ) : (
+                <details
+                  id={program.slug}
+                  className="disclosure group scroll-mt-28 rounded-3xl bg-surface shadow-sm transition-shadow open:shadow-md"
+                >
+                  <summary className="flex cursor-pointer list-none items-center gap-4 rounded-3xl p-4 sm:gap-6 sm:p-6 [&::-webkit-details-marker]:hidden">
+                    <span className="size-16 shrink-0 rounded-2xl bg-background p-2 sm:size-20">
+                      <ProgramIllustration icon={program.icon} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      {program.place && (
+                        <span className="mb-1 inline-block rounded-full bg-primary px-3 py-0.5 text-xs font-semibold tracking-wide text-on-primary">
+                          {program.place}
+                        </span>
+                      )}
+                      <Heading level={3} size="sm" className="text-primary">
+                        {program.title}
+                      </Heading>
+                      <span className="mt-1 block text-muted">{program.summary}</span>
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="grid size-10 shrink-0 place-items-center rounded-full border border-border text-xl text-accent transition-transform group-open:rotate-45"
+                    >
+                      +
+                    </span>
+                  </summary>
+                  <div className="border-t border-border px-4 pt-6 pb-8 sm:px-8 sm:pb-10">
+                    <ProgramDetails program={program} labels={labels} />
+                  </div>
+                </details>
+              )}
             </Reveal>
           </li>
         ))}
       </ul>
     </Section>
+  );
+}
+
+function ComingSoonCard({ program, label }: { program: Program; label: string }) {
+  return (
+    <div
+      id={program.slug}
+      className="flex scroll-mt-28 items-center gap-4 rounded-3xl bg-surface p-4 shadow-sm sm:gap-6 sm:p-6"
+    >
+      <span className="size-16 shrink-0 rounded-2xl bg-background p-2 sm:size-20">
+        <ProgramIllustration icon={program.icon} />
+      </span>
+      <span className="min-w-0 flex-1">
+        {program.place && (
+          <span className="mb-1 inline-block rounded-full bg-primary px-3 py-0.5 text-xs font-semibold tracking-wide text-on-primary">
+            {program.place}
+          </span>
+        )}
+        <Heading level={3} size="sm" className="text-primary">
+          {program.title}
+        </Heading>
+      </span>
+      <span className="shrink-0 rounded-full bg-cta px-3 py-1 text-sm font-semibold text-on-cta">
+        {label}
+      </span>
+    </div>
   );
 }
 
