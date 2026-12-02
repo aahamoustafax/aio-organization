@@ -5,6 +5,7 @@ import type { Work } from "./types";
  * and keeps its careful wording ("may", "aims to", "where lawful"). Education and Newcomer families
  * come from the owner's voice note; the Kids Essentials Bank from its Hamilton proposal (ADR 0009).
  * Operations are launching, so never claim shipments or results that haven't happened yet.
+ * For now only Healthcare is shown in full; the others are marked `comingSoon` (text kept for later).
  */
 export const work: Work = {
   programs: [
@@ -96,6 +97,7 @@ export const work: Work = {
     // From the owner's voice note (2026-11-26). Details are not set yet: keep "plan to" wording.
     {
       slug: "education",
+      comingSoon: true,
       icon: "education",
       title: "Education",
       summary: "A weekend Islamic school for Muslim children in Hamilton.",
@@ -106,6 +108,7 @@ export const work: Work = {
     },
     {
       slug: "newcomer-families",
+      comingSoon: true,
       icon: "family",
       title: "Newcomer families",
       summary: "English and career support for newcomer parents in Hamilton.",
@@ -118,6 +121,7 @@ export const work: Work = {
     // there are no signed agreements yet (ADR 0009).
     {
       slug: "kids-essentials-bank",
+      comingSoon: true,
       icon: "essentials",
       title: "Kids Essentials Bank",
       summary: "Food, clothing, school supplies and hygiene kits for children in Hamilton.",
