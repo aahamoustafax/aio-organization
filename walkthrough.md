@@ -16,3 +16,4 @@ Unreviewed items have an empty box.
 - [ ] `docs/decisions/0009-new-name-simpler-site.md`: records why we renamed, simplified the site and what we left out of the Kids Essentials Bank (budget, named partners).
 - [ ] `docs/decisions/0011-four-streams.md`: why the site went from eight programs to four areas of work, with a shorter mission, after the owner's voice note.
 - [ ] `src/components/sections/Hero.tsx`: the home page's opening photo and headline. On desktop the sharp photo sits on the right and melts into its own background, extended behind the text (`src/content/images/hero-kabul-girls-backdrop.jpg`: the photo's left 30%, a brick wall, mirrored, stretched and blurred), so the headline never covers a face.
+- [ ] `next.config.ts` (redirects): sends two old WordPress addresses still in Google (`/services`, `/home-2`) to our Our work and home pages, so old links land somewhere useful.
