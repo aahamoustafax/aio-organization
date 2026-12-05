@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
   },
   partialPrefetching: true,
+  async redirects() {
+    return [
+      // Old WordPress pages on this domain (before Dec 2026), still in Google's results.
+      { source: "/services", destination: "/en/our-work", permanent: true },
+      { source: "/home-2", destination: "/en", permanent: true },
+    ];
+  },
   turbopack: {
     rules: {
       "*.css": {

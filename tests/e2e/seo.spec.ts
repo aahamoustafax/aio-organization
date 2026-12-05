@@ -22,6 +22,17 @@ test.describe("SEO and sharing", () => {
     expect(body).not.toContain("/who-we-serve");
   });
 
+  for (const { from, to } of [
+    { from: "/services", to: "/en/our-work" },
+    { from: "/home-2", to: "/en" },
+  ]) {
+    test(`old page ${from} redirects permanently to ${to}`, async ({ request }) => {
+      const response = await request.get(from, { maxRedirects: 0 });
+      expect(response.status()).toBe(308);
+      expect(response.headers()["location"]).toBe(to);
+    });
+  }
+
   for (const path of ["/en", "/en/partner", "/en/our-work"]) {
     test(`${path} has a canonical link, a page title and the share image`, async ({
       page,
