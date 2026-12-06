@@ -22,6 +22,12 @@ test.describe("SEO and sharing", () => {
     expect(body).not.toContain("/who-we-serve");
   });
 
+  test("favicon.ico is served for search engines and older tools", async ({ request }) => {
+    const response = await request.get("/favicon.ico");
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toMatch(/icon/);
+  });
+
   for (const { from, to } of [
     { from: "/services", to: "/en/our-work" },
     { from: "/home-2", to: "/en" },

@@ -76,7 +76,5 @@ function ProgramVisual({ program }: { program: ProgramRow }) {
       </div>
     );
   }
-  return (
-    <ProgramPhoto image={program.image} sizes="(min-width: 1024px) 45vw, 100vw" />
-  );
+  return <ProgramPhoto image={program.image} sizes="(min-width: 1024px) 45vw, 100vw" />;
 }
