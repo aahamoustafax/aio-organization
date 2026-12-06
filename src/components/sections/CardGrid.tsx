@@ -67,14 +67,6 @@ export function CardGrid({
                     {item.linkLabel} →
                   </Link>
                 )}
-                {/* Pinned to the bottom, level with the links on the other cards. */}
-                {item.badge && (
-                  <p className="mt-auto pt-6">
-                    <span className="inline-block rounded-full bg-cta px-3 py-1 text-sm font-semibold text-on-cta">
-                      {item.badge}
-                    </span>
-                  </p>
-                )}
               </Card>
             </Reveal>
           </li>

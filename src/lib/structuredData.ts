@@ -17,6 +17,8 @@ export function organizationJsonLd(site: Site, url: URL) {
     telephone: site.phone,
     address: {
       "@type": "PostalAddress",
+      streetAddress: site.address,
+      postalCode: site.location.postalCode,
       addressLocality: site.location.city,
       addressRegion: site.location.region,
       addressCountry: "CA",

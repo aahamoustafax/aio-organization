@@ -20,7 +20,10 @@ export default async function ContactPage() {
     getLocale(),
   ]);
   const { location } = site;
-  const place = `${location.city}, ${location.region}, ${location.country}`;
+  const region = location.postalCode
+    ? `${location.region} ${location.postalCode}`
+    : location.region;
+  const place = `${location.city}, ${region}, ${location.country}`;
 
   const methods = [
     site.email && { label: dict.contact.email, value: site.email, href: `mailto:${site.email}` },

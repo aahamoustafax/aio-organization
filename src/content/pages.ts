@@ -73,8 +73,8 @@ export const pages: SitePages = {
   ourWork: {
     intro: {
       eyebrow: "Programs",
-      title: "Healthcare, education and the basics",
-      lead: "Four areas of work: healthcare in Afghanistan, and education, newcomer support and children's essentials in Hamilton.",
+      title: "Healthcare in Afghanistan",
+      lead: "Three programs for healthcare in Afghanistan: medical equipment and supplies, life-saving care and emergency aid, and medical education.",
     },
     story: {
       eyebrow: "Why it matters",
@@ -224,7 +224,7 @@ export const pages: SitePages = {
     },
     roles: {
       eyebrow: "Volunteer roles",
-      title: "Where volunteers make the biggest difference",
+      title: "Where volunteers help most",
       items: [
         {
           title: "Logistics coordinator",
@@ -305,7 +305,7 @@ export const pages: SitePages = {
       {
         question: "What does AIO do?",
         answer:
-          "We work to improve access to essential healthcare and humanitarian assistance, with a primary focus on Afghanistan. In Hamilton, we also work on education, support for newcomer families and essentials for children.",
+          "We work to improve access to essential healthcare in Afghanistan: medical supplies for hospitals and clinics, support for treatment, emergency medical aid and training for health workers.",
       },
       {
         question: "Where do the supplies go?",

@@ -6,9 +6,9 @@ test.describe("home page", () => {
   test("hero has the headline, photo and two buttons", async ({ page }) => {
     await page.goto("/en");
     await expect(page.getByRole("heading", { level: 1 })).toContainText(
-      "Healthcare, education and the basics",
+      "Healthcare for the people who need it most",
     );
-    const hero = page.getByRole("region", { name: /Healthcare, education and the basics/ });
+    const hero = page.getByRole("region", { name: /Healthcare for the people who need it most/ });
     await expect(hero.getByRole("img", { name: /smiles broadly/ })).toBeVisible();
     await expect(hero.getByRole("link", { name: "Our programs" })).toHaveAttribute(
       "href",
@@ -20,13 +20,13 @@ test.describe("home page", () => {
     );
   });
 
-  test("shows the four programs; only healthcare links to its panel", async ({ page }) => {
+  test("shows the three healthcare programs, each linked to its panel", async ({ page }) => {
     await page.goto("/en");
     const programs = page.getByRole("region", { name: "Our programs" });
-    await expect(programs.getByRole("listitem")).toHaveCount(4);
-    await expect(programs.getByText("Coming soon")).toHaveCount(3);
-    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveCount(1);
-    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveAttribute(
+    await expect(programs.getByRole("listitem")).toHaveCount(3);
+    await expect(programs.getByText("Coming soon")).toHaveCount(0);
+    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveCount(3);
+    await expect(programs.getByRole("link", { name: /Learn more/ }).first()).toHaveAttribute(
       "href",
       "/en/our-work#healthcare",
     );

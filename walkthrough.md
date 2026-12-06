@@ -8,7 +8,7 @@ Unreviewed items have an empty box.
 - [ ] `docs/decisions/0012-final-logo.md`: why the final logo was redrawn, why the name sits beside it as text, and which file goes where.
 - [ ] `src/components/ui/Logo.tsx`: shows the emblem with the organization's name beside it as text. The text is what screen readers announce, so the picture is marked decorative.
 - [ ] `src/content/work.ts`: the text for the four areas of work (Healthcare, Education, Newcomer families, Kids Essentials Bank); smaller programs such as thalassemia sit as tiles inside Healthcare. Edit this file to change what the Programs page says. Programs marked `comingSoon: true` (for now everything but Healthcare) show only their name and "Coming soon"; delete that line to show one again.
-- [ ] `src/components/sections/ProgramList.tsx`: draws each program as a card that opens when clicked, showing its lists, steps, tiles and goal, or a plain "Coming soon" card for programs that haven't launched.
+- [ ] `src/components/sections/ProgramList.tsx`: draws each program as a card that opens when clicked, showing its lists, steps, tiles and goal. Closed, it shows the line drawing; open, the program's image sits beside the description.
 - [ ] `src/components/sections/OpenDetailsFromHash.tsx`: when a link points at a program (for example `/our-work#kids-essentials-bank`), opens that card and scrolls to it.
 - [ ] `src/components/sections/ProgramIllustration.tsx`: the small line drawings; four new ones (blood drop, mother and child, house, tent).
 - [ ] `src/app/[lang]/page.tsx`: the home page, now just headline, mission, program cards and a "Get in touch" band.
@@ -17,3 +17,5 @@ Unreviewed items have an empty box.
 - [ ] `docs/decisions/0011-four-streams.md`: why the site went from eight programs to four areas of work, with a shorter mission, after the owner's voice note.
 - [ ] `src/components/sections/Hero.tsx`: the home page's opening photo and headline. On desktop the sharp photo sits on the right and melts into its own background, extended behind the text (`src/content/images/hero-kabul-girls-backdrop.jpg`: the photo's left 30%, a brick wall, mirrored, stretched and blurred), so the headline never covers a face.
 - [ ] `next.config.ts` (redirects): sends two old WordPress addresses still in Google (`/services`, `/home-2`) to our Our work and home pages, so old links land somewhere useful.
+- [ ] `docs/decisions/0013-healthcare-only.md`: why the site now shows only healthcare, as the owner's three programs, each with a spot for an image he will send; the other programs sit in a comment in `src/content/work.ts`, and the "Coming soon" code is gone.
+- [ ] `src/components/sections/ProgramRows.tsx` and `ProgramPhoto.tsx`: the home page's programs as big image-and-text rows that swap sides, and the square program image with rounded corners (also used on the Programs page).
