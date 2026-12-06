@@ -27,6 +27,8 @@ so the curved name would be about 3 px tall in the header, and some of its lette
     and the share image.
   - `src/app/icon.svg`: the browser-tab icon, the emblem on a white rounded tile so it shows on
     light and dark tab bars.
+  - `src/app/favicon.ico`: the same tile at 16, 32 and 48 px, for search engines and tools that
+    only look for `/favicon.ico`. Redraw it whenever `icon.svg` changes.
 - Sizes: emblem 48/56 px tall in the header (phone/larger), 64 px in the footer.
 
 ## Consequences

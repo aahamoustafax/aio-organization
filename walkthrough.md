@@ -19,3 +19,4 @@ Unreviewed items have an empty box.
 - [ ] `next.config.ts` (redirects): sends two old WordPress addresses still in Google (`/services`, `/home-2`) to our Our work and home pages, so old links land somewhere useful.
 - [ ] `docs/decisions/0013-healthcare-only.md`: why the site now shows only healthcare, as the owner's three programs, each with a spot for an image he will send; the other programs sit in a comment in `src/content/work.ts`, and the "Coming soon" code is gone.
 - [ ] `src/components/sections/ProgramRows.tsx` and `ProgramPhoto.tsx`: the home page's programs as big image-and-text rows that swap sides, and the square program image with rounded corners (also used on the Programs page).
+- [ ] `src/app/favicon.ico`: the round logo as an old-style icon file (16, 32 and 48 px), because Google and some link previews look for `/favicon.ico` first.
