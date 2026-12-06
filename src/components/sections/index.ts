@@ -8,6 +8,7 @@ export { MissionQuote } from "./MissionQuote";
 export { PageHeader } from "./PageHeader";
 export { ProgramIllustration } from "./ProgramIllustration";
 export { ProgramList } from "./ProgramList";
+export { ProgramRows } from "./ProgramRows";
 export { ProgramNeeds } from "./ProgramNeeds";
 export { SectionIntro } from "./SectionIntro";
 export { ValuesList } from "./ValuesList";

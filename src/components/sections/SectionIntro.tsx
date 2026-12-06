@@ -22,13 +22,17 @@ export function SectionIntro({
 }: SectionIntroProps) {
   const light = tone === "light";
   return (
-    <div className={cn("max-w-3xl", className)}>
+    // The heading uses the full width so short titles stay on one line; the lead keeps a
+    // readable line length.
+    <div className={className}>
       <Eyebrow className={light ? "text-brand-sky" : "text-accent"}>{eyebrow}</Eyebrow>
       <Heading level={2} id={id} className={cn("mt-3", !light && "text-primary")}>
         {title}
       </Heading>
       {lead && (
-        <Lead className={cn("mt-5", light ? "text-on-primary/85" : "text-muted")}>{lead}</Lead>
+        <Lead className={cn("mt-5 max-w-3xl", light ? "text-on-primary/85" : "text-muted")}>
+          {lead}
+        </Lead>
       )}
     </div>
   );

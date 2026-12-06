@@ -61,7 +61,7 @@ export async function sendContactMessage(
 
   const { name, email, phone, topic, message } = parsed.data;
   const sent = await sendEmail({
-    to: process.env.CONTACT_TO_EMAIL ?? "awf.kefb@gmail.com",
+    to: process.env.CONTACT_TO_EMAIL ?? "info@azaninternational.org",
     replyTo: email,
     subject: `Website message (${topic}) from ${name}`,
     text: [

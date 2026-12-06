@@ -12,7 +12,7 @@ export function ContactPanel({ title, methods }: ContactPanelProps) {
       <Heading level={2} size="md" id="contact-details-title" className="text-primary">
         {title}
       </Heading>
-      <ul className="mt-10 grid gap-6 md:grid-cols-3">
+      <ul className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {methods.map((method, index) => (
           <li key={method.label}>
             <Reveal delay={index * 90} className="h-full">
@@ -23,12 +23,12 @@ export function ContactPanel({ title, methods }: ContactPanelProps) {
                 {method.href ? (
                   <a
                     href={method.href}
-                    className="mt-3 block font-display text-display-sm font-semibold break-words text-primary underline-offset-4 hover:underline"
+                    className="mt-3 block font-display text-xl font-semibold break-words text-primary underline-offset-4 hover:underline"
                   >
                     {method.value}
                   </a>
                 ) : (
-                  <p className="mt-3 font-display text-display-sm font-semibold text-primary">
+                  <p className="mt-3 font-display text-xl font-semibold text-primary">
                     {method.value}
                   </p>
                 )}

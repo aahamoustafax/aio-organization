@@ -23,11 +23,11 @@ export type Site = {
   description: string;
   /** Short mission line for the footer. */
   tagline: string;
-  location: { city: string; region: string; country: string };
-  /** Street address of the head office, e.g. "778 King St E". */
+  location: { city: string; region: string; postalCode?: string; country: string };
+  /** Street address of the head office, e.g. "200 Limeridge Road West". */
   address?: string;
   email?: string;
-  /** Display format, e.g. "+1 365 323 6555". */
+  /** Display format, e.g. "+1 204 298 1145". */
   phone?: string;
   socials: SocialLink[];
   alert?: SiteAlert;
@@ -122,8 +122,8 @@ export type Program = {
   needs?: { id?: string; title: string; note?: string; groups: NeedGroup[] };
   /** A target, never a result. */
   goal?: Goal;
-  /** Not launched yet: the site shows only its title, place and "Coming soon". Content is kept. */
-  comingSoon?: boolean;
+  /** Shown on the home page row and in the panel. Without one, the line drawing shows instead. */
+  image?: Photo;
 };
 
 /** What the organization does. Used by home and /our-work. */
@@ -153,8 +153,6 @@ export type CardItem = {
   description?: string;
   href?: string;
   linkLabel?: string;
-  /** A short label at the bottom of the card, in place of a link (e.g. "Coming soon"). */
-  badge?: string;
 };
 
 /** A titled grid of cards. */

@@ -7,8 +7,8 @@ import type { Home } from "./types";
  */
 export const home: Home = {
   hero: {
-    title: "Healthcare, education and the basics, for the people who need them most.",
-    lead: "A non-profit based in Hamilton, Ontario, working in Afghanistan and here at home.",
+    title: "Healthcare for the people who need it most, in Afghanistan.",
+    lead: "A non-profit based in Hamilton, Ontario, sourcing medical supplies for hospitals and clinics in Afghanistan.",
     // Stock photo until AIO has consented photos of its own work. Credit kept for records.
     image: {
       src: heroKabulGirls,
@@ -29,17 +29,17 @@ export const home: Home = {
   },
   mission: {
     eyebrow: "Our mission",
-    // Short mission agreed with the owner (ADR 0011), matching the About page.
+    // Short mission (ADR 0011), healthcare only since ADR 0013. Matches the About page.
     quote:
-      "We work to help people in need get healthcare, education and everyday essentials: medical supplies for hospitals in Afghanistan, and schooling, English support and food for children and families in Hamilton.",
-    // Highlight the streams of work: they are what a first-time reader needs to take away.
-    emphasis: "healthcare, education and everyday essentials",
+      "We work to help people in need in Afghanistan get healthcare: medical supplies and medicines for hospitals and clinics, support for patients and for mothers and children, and training for the doctors who care for them.",
+    // Highlight the work itself: it is what a first-time reader needs to take away.
+    emphasis: "healthcare",
     attribution: "Azan International Organization",
   },
   programs: {
     eyebrow: "What we do",
     title: "Our programs",
-    lead: "Four areas of work: healthcare in Afghanistan, and education, newcomer support and children's essentials in Hamilton.",
+    lead: "Three programs for healthcare in Afghanistan: medical equipment and supplies, life-saving care and emergency aid, and medical education.",
   },
   contact: {
     title: "Get in touch",

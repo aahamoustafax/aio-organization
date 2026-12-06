@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { CardGrid, CtaBand, Hero, MissionQuote } from "@/components/sections";
+import { CtaBand, Hero, MissionQuote, ProgramRows } from "@/components/sections";
 import { ButtonLink } from "@/components/ui";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
@@ -22,17 +22,13 @@ export default async function HomePage() {
   // Content stores paths without the language; add it here, once, for every link on the page.
   const path = (href: string) => localePath(locale, href);
 
-  // Programs not launched yet show only "Coming soon", with no link.
-  const programCards = work.programs.map((program) =>
-    program.comingSoon
-      ? { title: program.title, badge: dict.programs.comingSoon }
-      : {
-          title: program.title,
-          description: program.summary,
-          href: path(`/our-work#${program.slug}`),
-          linkLabel: dict.programs.learnMore,
-        },
-  );
+  const programRows = work.programs.map((program) => ({
+    title: program.title,
+    summary: program.summary,
+    href: path(`/our-work#${program.slug}`),
+    icon: program.icon,
+    image: program.image,
+  }));
 
   return (
     <>
@@ -50,7 +46,7 @@ export default async function HomePage() {
         }
       />
       <MissionQuote {...home.mission} />
-      <CardGrid id="programs" tone="muted" columns={4} {...home.programs} items={programCards} />
+      <ProgramRows {...home.programs} programs={programRows} labels={dict.programs} />
       <CtaBand
         {...home.contact}
         action={{ ...home.contact.action, href: path(home.contact.action.href) }}

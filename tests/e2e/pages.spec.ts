@@ -5,7 +5,7 @@ import { expectNoSeriousA11yViolations } from "./a11y";
 const pages = [
   { path: "/en/about", title: "Who we are" },
   { path: "/en/about/governance", title: "Transparency is part of the work" },
-  { path: "/en/our-work", title: "Healthcare, education and the basics" },
+  { path: "/en/our-work", title: "Healthcare in Afghanistan" },
   { path: "/en/partner", title: "Partner with a foundation built for lasting impact" },
   { path: "/en/get-involved", title: "There's a place for you in this work" },
   { path: "/en/donate", title: "Donations opening soon" },
@@ -43,16 +43,18 @@ test.describe("standalone pages", () => {
 
   test("contact page offers email, phone and the address, and no form", async ({ page }) => {
     await page.goto("/en/contact");
-    await expect(page.getByText("778 King St E, Hamilton, Ontario, Canada")).toBeVisible();
+    await expect(
+      page.getByText("200 Limeridge Road West, Hamilton, Ontario L9C 7M7, Canada"),
+    ).toBeVisible();
     await expect(page.getByRole("form")).toHaveCount(0);
     await expect(page.getByRole("textbox")).toHaveCount(0);
-    await expect(page.getByRole("link", { name: "awf.kefb@gmail.com" })).toHaveAttribute(
+    await expect(page.getByRole("link", { name: "info@azaninternational.org" })).toHaveAttribute(
       "href",
-      "mailto:awf.kefb@gmail.com",
+      "mailto:info@azaninternational.org",
     );
-    await expect(page.getByRole("link", { name: "+1 365 323 6555" })).toHaveAttribute(
+    await expect(page.getByRole("link", { name: "+1 204 298 1145" })).toHaveAttribute(
       "href",
-      "tel:+13653236555",
+      "tel:+12042981145",
     );
   });
 
