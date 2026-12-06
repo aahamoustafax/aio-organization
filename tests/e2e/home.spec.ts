@@ -10,7 +10,7 @@ test.describe("home page", () => {
     );
     const hero = page.getByRole("region", { name: /Healthcare for the people who need it most/ });
     await expect(hero.getByRole("img", { name: /smiles broadly/ })).toBeVisible();
-    await expect(hero.getByRole("link", { name: "Our programs" })).toHaveAttribute(
+    await expect(hero.getByRole("link", { name: "Our services" })).toHaveAttribute(
       "href",
       "/en/our-work",
     );
@@ -20,12 +20,12 @@ test.describe("home page", () => {
     );
   });
 
-  test("shows the three healthcare programs, each linked to its panel", async ({ page }) => {
+  test("shows the four services, each linked to its panel", async ({ page }) => {
     await page.goto("/en");
-    const programs = page.getByRole("region", { name: "Our programs" });
-    await expect(programs.getByRole("listitem")).toHaveCount(3);
+    const programs = page.getByRole("region", { name: "Our services" });
+    await expect(programs.getByRole("listitem")).toHaveCount(4);
     await expect(programs.getByText("Coming soon")).toHaveCount(0);
-    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveCount(3);
+    await expect(programs.getByRole("link", { name: /Learn more/ })).toHaveCount(4);
     await expect(programs.getByRole("link", { name: /Learn more/ }).first()).toHaveAttribute(
       "href",
       "/en/our-work#healthcare",
