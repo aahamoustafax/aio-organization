@@ -13,11 +13,11 @@ const removedPaths = [
 ];
 
 test.describe("our work", () => {
-  test("lists the three healthcare programs as closed panels", async ({ page }) => {
+  test("lists the four services as closed panels", async ({ page }) => {
     const response = await page.goto("/en/our-work");
     expect(response?.status()).toBe(200);
-    const programs = page.getByRole("region", { name: "Our programs" });
-    await expect(programs.locator("details")).toHaveCount(3);
+    const programs = page.getByRole("region", { name: "Our services" });
+    await expect(programs.locator("details")).toHaveCount(4);
     await expect(programs.locator("details[open]")).toHaveCount(0);
     await expect(programs.getByText("Coming soon")).toHaveCount(0);
     await expect(page.getByText("Kids Essentials Bank")).toHaveCount(0);
@@ -29,7 +29,7 @@ test.describe("our work", () => {
 
   test("a panel opens on click and shows its details", async ({ page }) => {
     await page.goto("/en/our-work");
-    const programs = page.getByRole("region", { name: "Our programs" });
+    const programs = page.getByRole("region", { name: "Our services" });
     await programs.getByText("Healthcare Support & Medical Equipment", { exact: true }).click();
     await expect(page.getByText("What we source and accept")).toBeVisible();
   });

@@ -72,9 +72,9 @@ export const pages: SitePages = {
 
   ourWork: {
     intro: {
-      eyebrow: "Programs",
+      eyebrow: "Our services",
       title: "Healthcare in Afghanistan",
-      lead: "Three programs for healthcare in Afghanistan: medical equipment and supplies, life-saving care and emergency aid, and medical education.",
+      lead: "Four services: medical equipment and supplies, life-saving care and emergency aid, medical education, and food aid.",
     },
     story: {
       eyebrow: "Why it matters",
@@ -85,9 +85,9 @@ export const pages: SitePages = {
       ],
     },
     programs: {
-      eyebrow: "Programs and areas of work",
-      title: "Our programs",
-      lead: "Open a program to see what it includes. What we take on at any time depends on available resources and applicable law.",
+      eyebrow: "What we do",
+      title: "Our services",
+      lead: "Open a service to see what it includes. What we take on at any time depends on available resources and applicable law.",
     },
     cta: {
       title: "Donate supplies or fund a shipment",

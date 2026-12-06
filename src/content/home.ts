@@ -24,7 +24,7 @@ export const home: Home = {
     backdrop: heroKabulGirlsBackdrop,
   },
   actions: {
-    primary: { label: "Our programs", href: "/our-work" },
+    primary: { label: "Our services", href: "/our-work" },
     secondary: { label: "Contact us", href: "/contact" },
   },
   mission: {
@@ -38,8 +38,8 @@ export const home: Home = {
   },
   programs: {
     eyebrow: "What we do",
-    title: "Our programs",
-    lead: "Three programs for healthcare in Afghanistan: medical equipment and supplies, life-saving care and emergency aid, and medical education.",
+    title: "Our services",
+    lead: "Four services: medical equipment and supplies, life-saving care and emergency aid, medical education, and food aid.",
   },
   contact: {
     title: "Get in touch",

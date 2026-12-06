@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 
-import { Container, Logo } from "@/components/ui";
+import { Container } from "@/components/ui";
 import type { Site } from "@/content/types";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -51,7 +52,14 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
       <Container className="py-16 sm:py-20">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_repeat(3,1fr)]">
           <div className="max-w-sm">
-            <Logo name={site.name} variant="light" />
+            {/* The full round logo, name curved underneath, large enough to read (owner, 2026-12-06). */}
+            <Image
+              src="/images/logo-full-white.svg"
+              alt={site.name}
+              width={812}
+              height={715}
+              className="h-40 w-auto"
+            />
             <p className="mt-6 text-pretty">{site.tagline}</p>
             <p className="mt-4 text-sm text-brand-sky">{footer.basedIn}</p>
           </div>
