@@ -10,21 +10,22 @@ type LogoProps = {
 };
 
 /**
- * The organization's emblem with its name beside it as real text. The emblem's own curved name is
- * unreadable at header size, so these flat SVGs leave it out (the full logo is `logo-full.svg`).
- * The text names the link, so the image is decorative. On navy the emblem's navy parts turn white.
+ * The organization's logo with its name beside it as real text. The header shows the full round
+ * logo, stars and curved name included, small (owner, 2026-12-06); its curved name is too small to
+ * read there, so the text beside it carries the name. The text names the link, so the image is
+ * decorative. On navy the emblem alone is used, with its navy parts in white.
  */
 export function Logo({ name, variant = "default", className }: LogoProps) {
   const onNavy = variant === "light";
   return (
     <span className={cn("inline-flex items-center gap-3", className)}>
       <Image
-        src={onNavy ? "/images/logo-white.svg" : "/images/logo.svg"}
+        src={onNavy ? "/images/logo-white.svg" : "/images/logo-full.svg"}
         alt=""
-        width={566}
-        height={576}
-        // Smaller in the header, larger on navy (the footer).
-        className={cn("w-auto shrink-0", onNavy ? "h-16" : "h-12 sm:h-14")}
+        width={onNavy ? 566 : 812}
+        height={onNavy ? 576 : 715}
+        // Smaller in the header, larger on navy (the style guide; the footer shows the full logo).
+        className={cn("w-auto shrink-0", onNavy ? "h-16" : "h-16 sm:h-20")}
       />
       <span
         className={cn(

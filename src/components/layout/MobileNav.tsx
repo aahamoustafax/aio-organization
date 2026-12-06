@@ -65,7 +65,7 @@ export function MobileNav({ navigation, siteName, labels }: MobileNavProps) {
         className="m-0 h-dvh max-h-none w-full max-w-none bg-background p-0 text-foreground backdrop:bg-primary/40"
       >
         <div className="flex h-full flex-col">
-          <div className="flex h-20 shrink-0 items-center justify-between border-b border-border px-4 sm:px-6">
+          <div className="flex h-24 shrink-0 items-center justify-between border-b border-border px-4 sm:px-6">
             <Logo name={siteName} />
             <button
               type="button"

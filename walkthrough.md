@@ -21,3 +21,5 @@ Unreviewed items have an empty box.
 - [ ] `src/components/sections/ProgramRows.tsx` and `ProgramPhoto.tsx`: the home page's programs as big image-and-text rows that swap sides, and the square program image with rounded corners (also used on the Programs page).
 - [ ] `src/app/favicon.ico`: the round logo as an old-style icon file (16, 32 and 48 px), because Google and some link previews look for `/favicon.ico` first.
 - [ ] `docs/decisions/0014-food-aid.md`: why food aid is now the fourth service (owner's words and AI image, `program-food-aid.jpg`), and why the site says "Our services" instead of "Programs" while the web address `/our-work` stays.
+- [ ] `public/images/logo-full-white.svg` and `src/components/layout/Footer.tsx`: the full round logo (stars and the name curved underneath) in white, shown big in the navy footer so the name can be read; the header keeps the small emblem with the name beside it.
+- [ ] `src/components/ui/Logo.tsx`: the header and phone menu now show the full round logo (stars and curved name) small, still with the name written beside it so it can be read.

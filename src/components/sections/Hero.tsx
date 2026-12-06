@@ -25,7 +25,7 @@ export function Hero({ title, lead, image, imageFocus, backdrop, actions }: Hero
   return (
     <section
       aria-labelledby="hero-title"
-      className="relative isolate flex min-h-[calc(100svh-5rem)] overflow-hidden bg-primary text-on-primary"
+      className="relative isolate flex min-h-[calc(100svh-6rem)] overflow-hidden bg-primary text-on-primary"
     >
       {/* Desktop backdrop behind the text: the photo's own background, extended (see `backdrop`), so
           the text side reads as the photo carrying on rather than flat navy. Decorative. */}
