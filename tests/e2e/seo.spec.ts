@@ -39,6 +39,17 @@ test.describe("SEO and sharing", () => {
     });
   }
 
+  for (const { from, to } of [
+    { from: "/", to: "/en" },
+    { from: "/contact", to: "/en/contact" },
+  ]) {
+    test(`${from} redirects permanently to its language address ${to}`, async ({ request }) => {
+      const response = await request.get(from, { maxRedirects: 0 });
+      expect(response.status()).toBe(308);
+      expect(new URL(response.headers()["location"]!, "http://localhost").pathname).toBe(to);
+    });
+  }
+
   for (const path of ["/en", "/en/partner", "/en/our-work"]) {
     test(`${path} has a canonical link, a page title and the share image`, async ({
       page,
