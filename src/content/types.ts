@@ -27,7 +27,7 @@ export type Site = {
   /** Street address of the head office, e.g. "200 Limeridge Road West". */
   address?: string;
   email?: string;
-  /** Display format, e.g. "+1 204 298 1145". */
+  /** Display format, e.g. "+1 365 323 6555". */
   phone?: string;
   socials: SocialLink[];
   alert?: SiteAlert;

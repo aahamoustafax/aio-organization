@@ -41,20 +41,18 @@ test.describe("standalone pages", () => {
     }
   });
 
-  test("contact page offers email, phone and the address, and no form", async ({ page }) => {
+  test("contact page offers email, phone and the location, and no form", async ({ page }) => {
     await page.goto("/en/contact");
-    await expect(
-      page.getByText("200 Limeridge Road West, Hamilton, Ontario L9C 7M7, Canada"),
-    ).toBeVisible();
+    await expect(page.getByText("Hamilton, Ontario, Canada", { exact: true })).toBeVisible();
     await expect(page.getByRole("form")).toHaveCount(0);
     await expect(page.getByRole("textbox")).toHaveCount(0);
     await expect(page.getByRole("link", { name: "info@azaninternational.org" })).toHaveAttribute(
       "href",
       "mailto:info@azaninternational.org",
     );
-    await expect(page.getByRole("link", { name: "+1 204 298 1145" })).toHaveAttribute(
+    await expect(page.getByRole("link", { name: "+1 365 323 6555" })).toHaveAttribute(
       "href",
-      "tel:+12042981145",
+      "tel:+13653236555",
     );
   });
 
