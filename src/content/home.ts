@@ -29,9 +29,9 @@ export const home: Home = {
   },
   mission: {
     eyebrow: "Our mission",
-    // Short mission (ADR 0011), healthcare only since ADR 0013. Matches the About page.
+    // The owner's wording (2026-12-10). Matches the About page.
     quote:
-      "We work to help people in need in Afghanistan get healthcare: medical supplies and medicines for hospitals and clinics, support for patients and for mothers and children, and training for the doctors who care for them.",
+      "We work to support vulnerable communities in Afghanistan by improving access to essential healthcare, providing medical equipment, supplies, and medicines to hospitals and clinics, supporting patients, mothers, and children, and offering training opportunities for healthcare professionals. In addition, we are committed to food aid and hunger relief by providing essential food assistance to vulnerable families, children, and individuals facing poverty and food insecurity. Through compassion, partnerships, and humanitarian action, we strive to improve lives, restore hope, and build healthier, stronger communities.",
     // Highlight the work itself: it is what a first-time reader needs to take away.
     emphasis: "healthcare",
     attribution: "Azan International Organization",
