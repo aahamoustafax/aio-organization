@@ -24,5 +24,5 @@ description and an AI-generated image, and to call the work "services" rather th
 
 - The image shows a child's face. It is AI-generated, so no real child is shown, but it must not be
   swapped for a real photo of a child without recorded consent.
-- **Update 2026-12-10:** the mission (home and About) now uses the owner's new, longer wording, which
+- **Update 2026-12-11:** the mission (home and About) now uses the owner's new, shorter wording, which
   includes food aid. The hero, About intro and `/our-work` title still speak of healthcare only.

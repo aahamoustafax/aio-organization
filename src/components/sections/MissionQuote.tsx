@@ -9,7 +9,7 @@ type MissionQuoteProps = {
   emphasis?: string;
   attribution: string;
   /** Beside the quote on desktop, below it on phones (e.g. the help card or `GlobeMap`). Optional:
-   * without it the quote is centred on its own. */
+   * without it the quote is centred on its own, wide (owner, 2026-12-16) so it reads as a line, not a block. */
   aside?: ReactNode;
 };
 
@@ -21,7 +21,7 @@ export function MissionQuote({ eyebrow, quote, emphasis, attribution, aside }: M
         className={
           aside
             ? "grid items-center gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-16"
-            : "mx-auto max-w-4xl"
+            : "mx-auto max-w-6xl"
         }
       >
         <figure className={aside ? "text-center lg:text-left" : "text-center"}>
