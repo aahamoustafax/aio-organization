@@ -29,9 +29,9 @@ export const home: Home = {
   },
   mission: {
     eyebrow: "Our mission",
-    // The owner's wording (2026-12-10). Matches the About page.
+    // The owner's wording (2026-12-11). Matches the About page.
     quote:
-      "We work to support vulnerable communities in Afghanistan by improving access to essential healthcare, providing medical equipment, supplies, and medicines to hospitals and clinics, supporting patients, mothers, and children, and offering training opportunities for healthcare professionals. In addition, we are committed to food aid and hunger relief by providing essential food assistance to vulnerable families, children, and individuals facing poverty and food insecurity. Through compassion, partnerships, and humanitarian action, we strive to improve lives, restore hope, and build healthier, stronger communities.",
+      "Azan International Organization (AIO) supports vulnerable communities in Afghanistan through essential healthcare, medical supplies, and equipment for hospitals and clinics, alongside support for mothers, children, and healthcare professionals. We also provide food assistance to families facing poverty and hunger. Through compassion, partnerships, and humanitarian action, we strive to save lives, restore hope, and build healthier, stronger communities.",
     attribution: "Azan International Organization",
   },
   programs: {
