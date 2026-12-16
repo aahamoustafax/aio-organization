@@ -28,6 +28,19 @@ test.describe("SEO and sharing", () => {
     expect(response.headers()["content-type"]).toMatch(/icon/);
   });
 
+  test("home page links a PNG icon of at least 48 px, which Google Search can use", async ({
+    page,
+    request,
+  }) => {
+    await page.goto("/en");
+    const icon = page.locator('link[rel="icon"][type="image/png"]');
+    await expect(icon).toHaveAttribute("sizes", "512x512");
+    const response = await request.get((await icon.getAttribute("href"))!);
+    expect(response.status()).toBe(200);
+    expect(response.headers()["content-type"]).toBe("image/png");
+    await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveCount(1);
+  });
+
   for (const { from, to } of [
     { from: "/services", to: "/en/our-work" },
     { from: "/home-2", to: "/en" },

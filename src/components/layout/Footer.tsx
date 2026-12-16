@@ -54,10 +54,10 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
           <div className="max-w-sm">
             {/* The full round logo, name curved underneath, large enough to read (owner, 2026-12-06). */}
             <Image
-              src="/images/logo-full-white.svg"
+              src="/images/logo-final.png"
               alt={site.name}
-              width={812}
-              height={715}
+              width={640}
+              height={640}
               className="h-40 w-auto"
             />
             <p className="mt-6 text-pretty">{site.tagline}</p>

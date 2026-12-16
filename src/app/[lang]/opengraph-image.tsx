@@ -21,9 +21,9 @@ export default async function OpenGraphImage() {
     getSite(),
     readFile(join(fonts, "Fraunces-SemiBold.ttf")),
     readFile(join(fonts, "Inter-Medium.ttf")),
-    readFile(join(process.cwd(), "public/images/logo-white.svg")),
+    readFile(join(process.cwd(), "public/images/logo-final.png")),
   ]);
-  const logo = `data:image/svg+xml;base64,${logoFile.toString("base64")}`;
+  const logo = `data:image/png;base64,${logoFile.toString("base64")}`;
 
   return new ImageResponse(
     <div
@@ -40,7 +40,7 @@ export default async function OpenGraphImage() {
       }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 28 }}>
-        <img src={logo} alt="" width={118} height={120} />
+        <img src={logo} alt="" width={120} height={120} />
         <div style={{ fontFamily: "Fraunces", fontSize: 40, lineHeight: 1.1, maxWidth: 420 }}>
           {site.name}
         </div>

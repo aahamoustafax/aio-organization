@@ -12,7 +12,8 @@ export function organizationJsonLd(site: Site, url: URL) {
     alternateName: site.shortName,
     description: site.description,
     url: url.toString(),
-    logo: new URL("/images/logo-full.svg", url).toString(),
+    // Raster, square, 512 px: Google does not use SVG logos or favicons (ADR 0015).
+    logo: new URL("/images/logo-search.png", url).toString(),
     email: site.email,
     telephone: site.phone,
     address: {
