@@ -9,13 +9,13 @@ import { Logo } from "@/components/ui/Logo";
 import { cn } from "@/lib/cn";
 import { isNavGroup, type Navigation } from "@/lib/navigation";
 
-import { DonateButton } from "./DonateButton";
+import { DonateButton, type DonationLabels } from "./DonateButton";
 
 type MobileNavProps = {
   navigation: Navigation;
   siteName: string;
   /** The donation popup's form and labels (ADR 0016). */
-  donation: { formUrl?: string; labels: { close: string; frame: string } };
+  donation: { formUrl?: string; labels: DonationLabels };
   labels: { menu: string; openMenu: string; closeMenu: string; nav: string };
 };
 

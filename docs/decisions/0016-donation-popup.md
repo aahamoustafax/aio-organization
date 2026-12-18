@@ -13,7 +13,9 @@ registration.
 Zeffy accepts Canadian non-profits that are not yet registered charities, as long as they have a
 bank account in their own name. It charges the organization no fees (donors are asked for an
 optional tip), takes cards, Apple Pay and Google Pay, supports monthly giving, and issues CRA
-receipts once the organization is registered. Fundraise Up, whose popup checkout was the model the
+receipts once the organization is registered. Donors outside Canada can give by card or wallet;
+gifts are charged in CAD and their bank converts. Stripe directly would give full control of the
+look but costs 2.9% + 30¢ per gift, which the owner rejected ("we need every dollar"). Fundraise Up, whose popup checkout was the model the
 owner liked, takes a share of every gift.
 
 ## Decision
@@ -21,7 +23,9 @@ owner liked, takes a share of every gift.
 Every Donate button (header, mobile menu, Donate page) is one `DonateButton` Client Component. When
 `site.donationForm` holds Zeffy's embed URL, the button opens that form in a native `<dialog>` over
 the current page, inside an iframe with `allow="payment"` so wallets work. The form loads on first
-open only. Without a form, or without JavaScript, the button is a plain link to `/donate`.
+open only. A navy heading band in the site's own type sits above the form, so only the form itself
+is Zeffy's (set its logo and colour to AIO's in Zeffy). Without a form, or without JavaScript, the
+button is a plain link to `/donate`.
 
 - No payment code and no third-party script on our side: the form, card fields and wallets are
   Zeffy's, inside their iframe.
