@@ -9,9 +9,13 @@ import { Logo } from "@/components/ui/Logo";
 import { cn } from "@/lib/cn";
 import { isNavGroup, type Navigation } from "@/lib/navigation";
 
+import { DonateButton, type DonationLabels } from "./DonateButton";
+
 type MobileNavProps = {
   navigation: Navigation;
   siteName: string;
+  /** The donation popup's form and labels (ADR 0016). */
+  donation: { formUrl?: string; labels: DonationLabels };
   labels: { menu: string; openMenu: string; closeMenu: string; nav: string };
 };
 
@@ -20,7 +24,7 @@ type MobileNavProps = {
  * provides focus trapping, Escape to close and an inert page behind it, with no extra code.
  * Groups use native <details> so they expand without JavaScript.
  */
-export function MobileNav({ navigation, siteName, labels }: MobileNavProps) {
+export function MobileNav({ navigation, siteName, donation, labels }: MobileNavProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const pathname = usePathname();
 
@@ -142,12 +146,12 @@ export function MobileNav({ navigation, siteName, labels }: MobileNavProps) {
             >
               {navigation.partner.label}
             </Link>
-            <Link
+            <DonateButton
               href={navigation.donate.href}
-              className={buttonClasses({ variant: "cta", size: "lg" })}
-            >
-              {navigation.donate.label}
-            </Link>
+              label={navigation.donate.label}
+              size="lg"
+              {...donation}
+            />
           </div>
         </div>
       </dialog>

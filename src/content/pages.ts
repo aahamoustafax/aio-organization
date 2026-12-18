@@ -254,6 +254,14 @@ export const pages: SitePages = {
       title: "Donations opening soon",
       lead: "We're getting online giving ready. In the meantime, if you'd like to give supplies or support a program, please get in touch.",
     },
+    online: {
+      intro: {
+        eyebrow: "Donate",
+        title: "Fund medicines and medical supplies",
+        lead: "Give once or monthly by card, Apple Pay or Google Pay. The secure form opens right here, and your gift goes to medical aid for people in need in Afghanistan.",
+      },
+      action: "Donate now",
+    },
     receipts: {
       title: "About tax receipts",
       body: "AIO is not yet able to issue official tax receipts for donations. We will update this page as soon as that changes.",

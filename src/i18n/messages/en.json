@@ -18,6 +18,13 @@
     "closeMenu": "Close menu",
     "menu": "Menu"
   },
+  "donation": {
+    "eyebrow": "Donate",
+    "title": "Fund medicines for Afghanistan",
+    "lead": "Your gift helps get medical supplies to hospitals and clinics.",
+    "close": "Close donation form",
+    "frame": "Secure donation form"
+  },
   "footer": {
     "about": "About",
     "ourWork": "Our services",
