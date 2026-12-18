@@ -3,9 +3,11 @@ import Link from "next/link";
 import { AlertBanner, ButtonLink, Container, Logo } from "@/components/ui";
 import type { Site } from "@/content/types";
 import type { Dictionary } from "@/i18n/dictionaries";
+import { donationFormUrl } from "@/lib/donations";
 import type { Navigation } from "@/lib/navigation";
 
 import { DesktopNav } from "./DesktopNav";
+import { DonateButton } from "./DonateButton";
 import { MobileNav } from "./MobileNav";
 
 type HeaderProps = {
@@ -17,6 +19,8 @@ type HeaderProps = {
 
 /** Sticky site header. Server-rendered; only the menus are interactive (client) components. */
 export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
+  const formUrl = donationFormUrl(site.donationForm);
+
   return (
     <>
       {site.alert && <AlertBanner label={dict.site.announcement} {...site.alert} />}
@@ -38,13 +42,17 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
               </ButtonLink>
             </div>
             <div className="hidden sm:block">
-              <ButtonLink href={navigation.donate.href} variant="cta">
-                {navigation.donate.label}
-              </ButtonLink>
+              <DonateButton
+                href={navigation.donate.href}
+                label={navigation.donate.label}
+                formUrl={formUrl}
+                labels={dict.donation}
+              />
             </div>
             <MobileNav
               navigation={navigation}
               siteName={site.name}
+              donation={{ formUrl, labels: dict.donation }}
               labels={{
                 menu: dict.nav.menu,
                 openMenu: dict.nav.openMenu,

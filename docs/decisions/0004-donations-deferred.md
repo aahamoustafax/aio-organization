@@ -1,6 +1,6 @@
 # 0004. Offline giving now, embedded provider after CRA registration
 
-- **Status:** accepted
+- **Status:** accepted; timing superseded by [0016](0016-donation-popup.md)
 - **Date:** 2026-10-07
 
 ## Context

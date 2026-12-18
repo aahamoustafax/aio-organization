@@ -1,25 +1,48 @@
 import type { ResolvingMetadata } from "next";
 
+import { DonateButton } from "@/components/layout/DonateButton";
 import { Reveal } from "@/components/motion";
 import { CtaBand, PageHeader } from "@/components/sections";
 import { Container, Heading } from "@/components/ui";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
-import { getPage } from "@/lib/content";
+import { getPage, getSite } from "@/lib/content";
+import { donationFormUrl } from "@/lib/donations";
 import { breadcrumb, pageMetadata } from "@/lib/pageHelpers";
 
 export const generateMetadata = (_props: unknown, parent: ResolvingMetadata) =>
   pageMetadata("donate", "/donate", parent);
 
-/** "Donations opening soon". Online giving arrives after registration (ADR 0004). */
+/**
+ * Online giving once a donation form is set (ADR 0016): the button opens it in a popup on this page.
+ * Until then, "Donations opening soon".
+ */
 export default async function DonatePage() {
-  const [page, dict, locale] = await Promise.all([getPage("donate"), getDictionary(), getLocale()]);
+  const [page, site, dict, locale] = await Promise.all([
+    getPage("donate"),
+    getSite(),
+    getDictionary(),
+    getLocale(),
+  ]);
+  const formUrl = donationFormUrl(site.donationForm);
+  const intro = formUrl ? page.online.intro : page.intro;
 
   return (
     <>
       <PageHeader
-        breadcrumb={breadcrumb(dict, locale, [{ label: page.intro.eyebrow }])}
-        {...page.intro}
+        breadcrumb={breadcrumb(dict, locale, [{ label: intro.eyebrow }])}
+        {...intro}
+        meta={
+          formUrl && (
+            <DonateButton
+              href={localePath(locale, "/donate")}
+              label={page.online.action}
+              formUrl={formUrl}
+              labels={dict.donation}
+              size="lg"
+            />
+          )
+        }
       />
       <Container className="pt-16 pb-4 sm:pt-20">
         <Reveal>

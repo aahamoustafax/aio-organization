@@ -18,6 +18,10 @@
     "closeMenu": "Close menu",
     "menu": "Menu"
   },
+  "donation": {
+    "close": "Close donation form",
+    "frame": "Secure donation form"
+  },
   "footer": {
     "about": "About",
     "ourWork": "Our services",

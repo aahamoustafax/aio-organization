@@ -11,4 +11,7 @@ export const site: Site = {
   phone: "+1 365 323 6555",
   // TODO(foundation): add Facebook, Instagram and X profile URLs.
   socials: [],
+  // TODO(foundation): add the Zeffy form once the account is set up (ADR 0016). Paste the iframe
+  // src from Zeffy's embed code, e.g. donationForm: "https://www.zeffy.com/embed/donation-form/...".
+  // Every Donate button then opens it in a popup.
 };

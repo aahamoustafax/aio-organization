@@ -29,8 +29,8 @@ Build a mailing list of supporters who opted in, to send updates and appeals.
 
 ## Other planned work
 
-- **Online donations** (after CRA registration): `DonationWidget` with Zeffy or CanadaHelps, in the
-  hero help card and on /donate. See ADR 0004.
+- **Online donations:** the Donate popup is built (ADR 0016) and waits for the Zeffy form URL. After
+  CRA registration: tax receipts in Zeffy, and optionally CanadaHelps.
 - **Headless CMS** (Sanity), so staff can edit content. Only `src/lib/content` changes. See ADR 0002.
 - **More languages:** French, Dari, Pashto, Arabic (right-to-left). See ADR 0003.
 - **Smooth mouse-wheel scrolling** (Lenis) and a performance pass.

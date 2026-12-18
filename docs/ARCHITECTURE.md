@@ -46,9 +46,11 @@ Arabic later). See [ADR 0003](decisions/0003-i18n-native-routing.md).
 
 ## Donations
 
-Not yet a CRA-registered charity, so the site lists offline ways to give. Online giving will sit
-behind a single `DonationWidget` component in `lib/donations`, so switching provider (Zeffy,
-CanadaHelps) touches one file. See [ADR 0004](decisions/0004-donations-deferred.md).
+Every Donate button is `DonateButton` (`components/layout`). With `site.donationForm` set (a Zeffy
+embed URL, checked by `lib/donations.ts`), it opens the form in a popup over the page; without one,
+it links to `/donate`. No payment code of our own. AIO is not yet a CRA-registered charity, so no tax
+receipts. See [ADR 0016](decisions/0016-donation-popup.md) and
+[ADR 0004](decisions/0004-donations-deferred.md).
 
 ## Quality gates
 

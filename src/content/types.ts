@@ -31,6 +31,11 @@ export type Site = {
   phone?: string;
   socials: SocialLink[];
   alert?: SiteAlert;
+  /**
+   * Donation form opened by every Donate button (ADR 0016): the `src` of the iframe in Zeffy's
+   * embed code. Without it, Donate buttons lead to the Donate page.
+   */
+  donationForm?: string;
 };
 
 /**
@@ -194,6 +199,8 @@ export type SitePages = {
   getInvolved: { intro: PageIntro; ways: CardSection; roles: CardSection; cta: Cta };
   donate: {
     intro: PageIntro;
+    /** Shown instead of `intro` once online giving is live, with a button that opens the form. */
+    online: { intro: PageIntro; action: string };
     receipts: { title: string; body: string };
     cta: Cta;
   };
