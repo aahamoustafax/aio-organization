@@ -101,7 +101,7 @@
   "Food Aid": "خوراک کی مدد",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "عام تحائف AIO کو لچک دیتے ہیں۔ AIO کو تحفہ قبول کرنے سے پہلے کسی بھی پروگرام کی پابندی کی تصدیق کرنی ہوگی۔",
   "Total over 12 months": "۱۲ ماہ کا کل",
-  "Set your final amount on Stripe in Canadian dollars.": "حتمی رقم Stripe پر کینیڈین ڈالر میں درج کریں۔",
+  "One-time donation in Canadian dollars.": "کینیڈین ڈالر میں ایک بار کا عطیہ۔",
   "Continue to Stripe": "Stripe سے عطیہ دیں",
   "Opening secure checkout…": "محفوظ چیک آؤٹ کھولنا...",
   "Checkout could not open. Please try again or contact AIO.": "چیک آؤٹ نہیں کھل سکا۔ براہ کرم دوبارہ کوشش کریں یا AIO سے رابطہ کریں۔",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "آپ اپنی تحفہ کہاں جانا چاہتے ہیں منتخب کریں.",
   "Your dedication and note will be shared with AIO via Stripe.": "Your dedication and note will be shared with AIO via Stripe.",
   "Donate on Stripe": "Stripe سے عطیہ دیں",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Stripe پر رقم دوبارہ درج کریں۔ ادائیگی سے پہلے رقم اور کرنسی چیک کریں۔",
+  "Check the amount and currency on Stripe before paying.": "ادائیگی سے پہلے Stripe پر رقم اور کرنسی چیک کریں۔",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Stripe کا لنک عام عطیات کے لیے ہے۔ مخصوص مقصد یا پیغام کے لیے AIO کو الگ ای میل کریں۔",
   "Copy amount": "رقم کاپی کریں",
   "Amount copied": "رقم کاپی ہو گئی",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "صرف معلومات کی درخواست ہے۔ ماہانہ ادائیگی شروع نہیں ہوگی۔",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe کا لنک عام عطیات کے لیے ہے۔ مخصوص مقصد یا پیغام کے لیے AIO کو الگ ای میل کریں۔",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe کا لنک عام عطیات کے لیے ہے۔ مخصوص مقصد یا پیغام کے لیے AIO کو الگ ای میل کریں۔",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "حتمی رقم Stripe پر کینیڈین ڈالر میں درج کریں۔",
   "Support Our Mission – Donate Now": "ہمارے مشن کا ساتھ دیں – ابھی عطیہ دیں"
 }

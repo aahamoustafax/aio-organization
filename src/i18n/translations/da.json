@@ -101,7 +101,7 @@
   "Food Aid": "Fødevarehjælp",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Generelle gaver giver AIO fleksibilitet. AIO skal bekræfte enhver programbegrænsning, før de accepterer en gave.",
   "Total over 12 months": "I alt over 12 måneder",
-  "Set your final amount on Stripe in Canadian dollars.": "Angiv det endelige beløb i canadiske dollars hos Stripe.",
+  "One-time donation in Canadian dollars.": "Engangsdonation i canadiske dollars.",
   "Continue to Stripe": "Donér via Stripe",
   "Opening secure checkout…": "Åben sikkerhedskasse...",
   "Checkout could not open. Please try again or contact AIO.": "Checkout could not open. Please try again or contact AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Vælg, hvor du vil have din gave til at gå.",
   "Your dedication and note will be shared with AIO via Stripe.": "Din dedikation og din note vil blive delt med AIO via Stripe.",
   "Donate on Stripe": "Donér via Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Indtast beløbet igen hos Stripe. Tjek beløb og valuta inden betaling.",
+  "Check the amount and currency on Stripe before paying.": "Tjek beløb og valuta hos Stripe inden betaling.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Stripe-linket er til generelle donationer. Send en separat mail til AIO om særlige formål eller beskeder.",
   "Copy amount": "Kopiér beløb",
   "Amount copied": "Beløb kopieret",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Kun forespørgsel. Ingen månedlig betaling oprettes.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe-linket er til generelle donationer. Send en separat mail til AIO om særlige formål eller beskeder.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe-linket er til generelle donationer. Send en separat mail til AIO om særlige formål eller beskeder.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Angiv det endelige beløb i canadiske dollars hos Stripe.",
   "Support Our Mission – Donate Now": "Støt vores arbejde – Donér nu"
 }

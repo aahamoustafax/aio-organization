@@ -101,7 +101,7 @@
   "Food Aid": "Επιστροφική βοήθεια",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Τα γενικά δώρα παρέχουν ευελιξία στην AIO.",
   "Total over 12 months": "Σύνολο 12 μηνών",
-  "Set your final amount on Stripe in Canadian dollars.": "Ορίστε το τελικό ποσό σε δολάρια Καναδά στο Stripe.",
+  "One-time donation in Canadian dollars.": "Εφάπαξ δωρεά σε δολάρια Καναδά.",
   "Continue to Stripe": "Δωρεά μέσω Stripe",
   "Opening secure checkout…": "Ανοίγοντας ασφαλές ταμείο...",
   "Checkout could not open. Please try again or contact AIO.": "Checkout could not open. Please try again or contact AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Επιλέξτε πού θέλετε να πάει το δώρο σας.",
   "Your dedication and note will be shared with AIO via Stripe.": "Η αφοσίωσή σας και το σημείωμα σας θα μοιραστούν με την AIO μέσω Stripe.",
   "Donate on Stripe": "Δωρεά μέσω Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Εισαγάγετε ξανά το ποσό στο Stripe. Ελέγξτε ποσό και νόμισμα πριν πληρώσετε.",
+  "Check the amount and currency on Stripe before paying.": "Ελέγξτε το ποσό και το νόμισμα στο Stripe πριν πληρώσετε.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Ο σύνδεσμος Stripe αφορά γενικές δωρεές. Για ειδικό σκοπό ή μήνυμα στείλτε ξεχωριστό email στην AIO.",
   "Copy amount": "Αντιγραφή ποσού",
   "Amount copied": "Το ποσό αντιγράφηκε",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Μόνο αίτημα πληροφοριών. Δεν ενεργοποιείται μηνιαία χρέωση.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Ο σύνδεσμος Stripe αφορά γενικές δωρεές. Για ειδικό σκοπό ή μήνυμα στείλτε ξεχωριστό email στην AIO.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Ο σύνδεσμος Stripe αφορά γενικές δωρεές. Για ειδικό σκοπό ή μήνυμα στείλτε ξεχωριστό email στην AIO.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Ορίστε το τελικό ποσό σε δολάρια Καναδά στο Stripe.",
   "Support Our Mission – Donate Now": "Στηρίξτε την αποστολή μας – Κάντε δωρεά τώρα"
 }

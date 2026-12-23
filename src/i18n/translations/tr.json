@@ -101,7 +101,7 @@
   "Food Aid": "Gıda yardımı",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Genel hediyeler AIO'ya esneklik sağlar. AIO bir hediye kabul etmeden önce herhangi bir program kısıtlamasını onaylamalıdır.",
   "Total over 12 months": "12 aylık toplam",
-  "Set your final amount on Stripe in Canadian dollars.": "Son tutarı Stripe üzerinde Kanada doları olarak girin.",
+  "One-time donation in Canadian dollars.": "Kanada doları cinsinden tek seferlik bağış.",
   "Continue to Stripe": "Stripe ile bağış yap",
   "Opening secure checkout…": "Güvenli kasayı açmak...",
   "Checkout could not open. Please try again or contact AIO.": "Kasayı açamadım. Lütfen tekrar deneyin veya AIO ile iletişime geçin.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Hediyenizin nereye gideceğini seçin.",
   "Your dedication and note will be shared with AIO via Stripe.": "Adımı ve notunu AIO ile Stripe üzerinden paylaşacağız.",
   "Donate on Stripe": "Stripe ile bağış yap",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Tutarı Stripe üzerinde tekrar girin. Ödemeden önce tutarı ve para birimini kontrol edin.",
+  "Check the amount and currency on Stripe before paying.": "Ödemeden önce Stripe üzerinden tutarı ve para birimini kontrol edin.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Stripe bağlantısı genel bağışlar içindir. Özel bir amaç veya mesaj için AIO’ya ayrıca e-posta gönderin.",
   "Copy amount": "Tutarı kopyala",
   "Amount copied": "Tutar kopyalandı",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Yalnızca bilgi talebi. Aylık ödeme başlatılmaz.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe bağlantısı genel bağışlar içindir. Özel bir amaç veya mesaj için AIO’ya ayrıca e-posta gönderin.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe bağlantısı genel bağışlar içindir. Özel bir amaç veya mesaj için AIO’ya ayrıca e-posta gönderin.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Son tutarı Stripe üzerinde Kanada doları olarak girin.",
   "Support Our Mission – Donate Now": "Misyonumuzu destekleyin – Şimdi bağış yapın"
 }

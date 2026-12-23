@@ -101,7 +101,7 @@
   "Food Aid": "Mathjälp",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Generella gåvor ger AIO flexibilitet.",
   "Total over 12 months": "Totalt under 12 månader",
-  "Set your final amount on Stripe in Canadian dollars.": "Ange det slutliga beloppet i kanadensiska dollar hos Stripe.",
+  "One-time donation in Canadian dollars.": "Engångsgåva i kanadensiska dollar.",
   "Continue to Stripe": "Ge via Stripe",
   "Opening secure checkout…": "- Öppna ett säkert kassa.",
   "Checkout could not open. Please try again or contact AIO.": "Checkout could not open. Please try again or contact AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Välj vart du vill ha din gåva.",
   "Your dedication and note will be shared with AIO via Stripe.": "Din engagemang och din not kommer att delas med AIO via Stripe.",
   "Donate on Stripe": "Ge via Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Ange beloppet igen hos Stripe. Kontrollera belopp och valuta innan du betalar.",
+  "Check the amount and currency on Stripe before paying.": "Kontrollera belopp och valuta hos Stripe innan du betalar.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Stripe-länken gäller allmänna gåvor. Mejla AIO separat för särskilda ändamål eller meddelanden.",
   "Copy amount": "Kopiera belopp",
   "Amount copied": "Belopp kopierat",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Endast förfrågan. Ingen månadsbetalning startas.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe-länken gäller allmänna gåvor. Mejla AIO separat för särskilda ändamål eller meddelanden.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe-länken gäller allmänna gåvor. Mejla AIO separat för särskilda ändamål eller meddelanden.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Ange det slutliga beloppet i kanadensiska dollar hos Stripe.",
   "Support Our Mission – Donate Now": "Stöd vårt arbete – Ge en gåva nu"
 }

@@ -101,7 +101,7 @@
   "Food Aid": "المساعدات الغذائية",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "التبرعات العامة تساعد الجمعية على توجيه الدعم حسب الأولوية. يجب تأكيد تخصيص التبرع مع الجمعية مسبقًا.",
   "Total over 12 months": "الإجمالي خلال ١٢ شهرًا",
-  "Set your final amount on Stripe in Canadian dollars.": "حدّد المبلغ النهائي بالدولار الكندي على Stripe.",
+  "One-time donation in Canadian dollars.": "تبرع لمرة واحدة بالدولار الكندي.",
   "Continue to Stripe": "تبرّع عبر Stripe",
   "Opening secure checkout…": "فتح صندوق أمني",
   "Checkout could not open. Please try again or contact AIO.": "تعذّر فتح صفحة الدفع. حاول مرة أخرى أو تواصل مع أذان.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "اختر وجهة تبرعك",
   "Your dedication and note will be shared with AIO via Stripe.": "سيتم مشاركة التفاني والخطاب مع AIO عبر Stripe.",
   "Donate on Stripe": "تبرّع عبر Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "اكتب مبلغ تبرعك مرة أخرى في صفحة Stripe. تأكّد من المبلغ والعملة قبل الدفع.",
+  "Check the amount and currency on Stripe before paying.": "تأكّد من المبلغ والعملة على Stripe قبل الدفع.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "رابط Stripe للتبرعات العامة. لتخصيص التبرع أو إرسال إهداء أو تعليق، راسل الجمعية بشكل منفصل.",
   "Copy amount": "انسخ المبلغ",
   "Amount copied": "تم نسخ المبلغ",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "التبرع الشهري متاح للاستفسار فقط. لن يتم إنشاء أي دفع متكرر.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "رابط Stripe للتبرعات العامة. لتخصيص التبرع أو إرسال إهداء أو تعليق، راسل الجمعية بشكل منفصل.",
   "You can give directly on Stripe or email AIO about a specific programme.": "رابط Stripe للتبرعات العامة. لتخصيص التبرع أو إرسال إهداء أو تعليق، راسل الجمعية بشكل منفصل.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "حدّد المبلغ النهائي بالدولار الكندي على Stripe.",
   "Support Our Mission – Donate Now": "ادعم رسالتنا – تبرّع الآن"
 }

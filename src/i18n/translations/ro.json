@@ -101,7 +101,7 @@
   "Food Aid": "Ajutorul alimentar",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Cadourile generale oferă flexibilitate AIO. AIO trebuie să confirme orice restricție a programului înainte de a accepta un cadou.",
   "Total over 12 months": "Total pe 12 luni",
-  "Set your final amount on Stripe in Canadian dollars.": "Introdu suma finală în dolari canadieni pe Stripe.",
+  "One-time donation in Canadian dollars.": "Donație unică în dolari canadieni.",
   "Continue to Stripe": "Donează prin Stripe",
   "Opening secure checkout…": "Deschiderea de caşă sigură...",
   "Checkout could not open. Please try again or contact AIO.": "Checkout could not open. Please try again or contact AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Alege unde vrei să-ți duci darul.",
   "Your dedication and note will be shared with AIO via Stripe.": "Dedicarea ta și nota vor fi împărtășite cu AIO prin Stripe.",
   "Donate on Stripe": "Donează prin Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Introdu din nou suma pe Stripe. Verifică suma și moneda înainte de plată.",
+  "Check the amount and currency on Stripe before paying.": "Verifică suma și moneda pe Stripe înainte de plată.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Linkul Stripe este pentru donații generale. Pentru o destinație anume sau un mesaj, scrie separat organizației AIO.",
   "Copy amount": "Copiază suma",
   "Amount copied": "Sumă copiată",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Doar solicitări de informații. Nu se activează plăți lunare.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Linkul Stripe este pentru donații generale. Pentru o destinație anume sau un mesaj, scrie separat organizației AIO.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Linkul Stripe este pentru donații generale. Pentru o destinație anume sau un mesaj, scrie separat organizației AIO.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Introdu suma finală în dolari canadieni pe Stripe.",
   "Support Our Mission – Donate Now": "Susține misiunea noastră – Donează acum"
 }

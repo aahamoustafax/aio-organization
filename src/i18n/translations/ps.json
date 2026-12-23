@@ -101,7 +101,7 @@
   "Food Aid": "د خوراکي توکو مرستې",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "عمومي ډالۍ د AIO انعطاف ورکوي. AIO باید د ډالۍ منلو دمخه د هر پروګرام محدودیت تایید کړي.",
   "Total over 12 months": "د ۱۲ میاشتو ټولټال",
-  "Set your final amount on Stripe in Canadian dollars.": "وروستۍ اندازه په Stripe کې په کاناډايي ډالرو ولیکئ.",
+  "One-time donation in Canadian dollars.": "په کاناډايي ډالرو یو ځل مرسته.",
   "Continue to Stripe": "د Stripe له لارې مرسته",
   "Opening secure checkout…": "د خوندي کڅوړې پرانیستل...",
   "Checkout could not open. Please try again or contact AIO.": "د نغدو پیسو د ورکولو ځای نه دی خلاص شوی. لطفا بیا هڅه وکړئ یا AIO سره اړیکه ونیسئ.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "غوره کړئ چېرته غواړئ خپل ډالۍ واخلئ.",
   "Your dedication and note will be shared with AIO via Stripe.": "Your dedication and note will be shared with AIO via Stripe.",
   "Donate on Stripe": "د Stripe له لارې مرسته",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "اندازه بیا په Stripe کې ولیکئ. له ورکړې مخکې اندازه او د پیسو واحد وګورئ.",
+  "Check the amount and currency on Stripe before paying.": "له ورکړې مخکې په Stripe کې اندازه او د پیسو واحد وګورئ.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "د Stripe لینک د عمومي مرستو لپاره دی. د ځانګړي هدف یا پیغام لپاره AIO ته جلا برېښنالیک واستوئ.",
   "Copy amount": "اندازه کاپي کړئ",
   "Amount copied": "اندازه کاپي شوه",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "یوازې د معلوماتو غوښتنه ده. میاشتنۍ تادیه نه فعالېږي.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "د Stripe لینک د عمومي مرستو لپاره دی. د ځانګړي هدف یا پیغام لپاره AIO ته جلا برېښنالیک واستوئ.",
   "You can give directly on Stripe or email AIO about a specific programme.": "د Stripe لینک د عمومي مرستو لپاره دی. د ځانګړي هدف یا پیغام لپاره AIO ته جلا برېښنالیک واستوئ.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "وروستۍ اندازه په Stripe کې په کاناډايي ډالرو ولیکئ.",
   "Support Our Mission – Donate Now": "زموږ د موخې ملاتړ وکړئ – همدا اوس مرسته وکړئ"
 }

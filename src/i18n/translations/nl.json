@@ -101,7 +101,7 @@
   "Food Aid": "Voedselhulp",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Algemene cadeautjes geven AIO flexibiliteit.",
   "Total over 12 months": "Totaal over 12 maanden",
-  "Set your final amount on Stripe in Canadian dollars.": "Vul het definitieve bedrag in Canadese dollars in bij Stripe.",
+  "One-time donation in Canadian dollars.": "Eenmalige donatie in Canadese dollars.",
   "Continue to Stripe": "Doneren via Stripe",
   "Opening secure checkout…": "Het openen van een veilige kassa...",
   "Checkout could not open. Please try again or contact AIO.": "Checkout could not open. Please try again or contact AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Kies waar je je gave naartoe wilt brengen.",
   "Your dedication and note will be shared with AIO via Stripe.": "Uw toewijding en brief zal worden gedeeld met AIO via Stripe.",
   "Donate on Stripe": "Doneren via Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Voer het bedrag opnieuw in bij Stripe. Controleer het bedrag en de valuta voordat u betaalt.",
+  "Check the amount and currency on Stripe before paying.": "Controleer vóór betaling het bedrag en de valuta bij Stripe.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "De Stripe-link is voor algemene donaties. Mail AIO apart voor een specifiek doel of een persoonlijk bericht.",
   "Copy amount": "Bedrag kopiëren",
   "Amount copied": "Bedrag gekopieerd",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Alleen een informatieaanvraag. Er wordt geen maandelijkse betaling ingesteld.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "De Stripe-link is voor algemene donaties. Mail AIO apart voor een specifiek doel of een persoonlijk bericht.",
   "You can give directly on Stripe or email AIO about a specific programme.": "De Stripe-link is voor algemene donaties. Mail AIO apart voor een specifiek doel of een persoonlijk bericht.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Vul het definitieve bedrag in Canadese dollars in bij Stripe.",
   "Support Our Mission – Donate Now": "Steun onze missie – Doneer nu"
 }

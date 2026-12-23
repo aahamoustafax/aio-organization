@@ -253,7 +253,7 @@ export function GiftPlanner({
               <p>{copy.notice}</p>
             ) : (
               <>
-                <p>{copy.reenter}</p>
+                <p>{copy.verifyAmount}</p>
                 <button
                   className="text-link"
                   type="button"
@@ -272,9 +272,13 @@ export function GiftPlanner({
                 <a
                   className="aio-button"
                   referrerPolicy="no-referrer"
-                  href="https://buy.stripe.com/4gM28reRialbfpydfh1B600"
+                  href={
+                    gift
+                      ? `https://buy.stripe.com/4gM28reRialbfpydfh1B600?prefilled_amount=${gift}`
+                      : undefined
+                  }
                 >
-                  {copy.publicLink} ↗
+                  {copy.publicLink} <bdi dir="ltr">{money(gift ?? 0)}</bdi> ↗
                 </a>
                 <p>{copy.separate}</p>
               </>

@@ -101,7 +101,7 @@
   "Food Aid": "Aiuti alimentari",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "I regali generali danno a AIO flessibilità.",
   "Total over 12 months": "Totale in 12 mesi",
-  "Set your final amount on Stripe in Canadian dollars.": "Inserisci l’importo finale su Stripe in dollari canadesi.",
+  "One-time donation in Canadian dollars.": "Donazione singola in dollari canadesi.",
   "Continue to Stripe": "Dona con Stripe",
   "Opening secure checkout…": "Aprire la cassa sicura...",
   "Checkout could not open. Please try again or contact AIO.": "La cassa non è stata aperta, si prega di riprovare o contattare l'AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Scegli dove vuoi che vada il tuo dono.",
   "Your dedication and note will be shared with AIO via Stripe.": "La tua dedizione e nota saranno condivise con l'AIO via Stripe.",
   "Donate on Stripe": "Dona con Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Inserisci di nuovo l’importo su Stripe. Verifica importo e valuta prima di pagare.",
+  "Check the amount and currency on Stripe before paying.": "Verifica importo e valuta su Stripe prima di pagare.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Il link Stripe serve per le donazioni generiche. Per una destinazione specifica o un messaggio scrivi ad AIO separatamente.",
   "Copy amount": "Copia importo",
   "Amount copied": "Importo copiato",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Solo richieste di informazioni. Nessun addebito mensile automatico.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Il link Stripe serve per le donazioni generiche. Per una destinazione specifica o un messaggio scrivi ad AIO separatamente.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Il link Stripe serve per le donazioni generiche. Per una destinazione specifica o un messaggio scrivi ad AIO separatamente.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Inserisci l’importo finale su Stripe in dollari canadesi.",
   "Support Our Mission – Donate Now": "Sostieni la nostra missione – Dona ora"
 }

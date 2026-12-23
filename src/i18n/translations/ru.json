@@ -101,7 +101,7 @@
   "Food Aid": "Продовольственная помощь",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Общие подарки дают AIO гибкость.",
   "Total over 12 months": "Итого за 12 месяцев",
-  "Set your final amount on Stripe in Canadian dollars.": "Укажите итоговую сумму в канадских долларах в Stripe.",
+  "One-time donation in Canadian dollars.": "Разовое пожертвование в канадских долларах.",
   "Continue to Stripe": "Пожертвовать через Stripe",
   "Opening secure checkout…": "Открытие безопасного касса...",
   "Checkout could not open. Please try again or contact AIO.": "Касса не открылась, попробуйте снова или свяжитесь с AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Выберите, куда вы хотите отправить свой подарок.",
   "Your dedication and note will be shared with AIO via Stripe.": "Ваше посвящение и записка будут переданы AIO через Stripe.",
   "Donate on Stripe": "Пожертвовать через Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Введите сумму в Stripe ещё раз. Перед оплатой проверьте сумму и валюту.",
+  "Check the amount and currency on Stripe before paying.": "Перед оплатой проверьте сумму и валюту в Stripe.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Ссылка Stripe предназначена для общих пожертвований. Чтобы указать цель или передать сообщение, напишите AIO отдельно.",
   "Copy amount": "Скопировать сумму",
   "Amount copied": "Сумма скопирована",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Только запрос. Ежемесячное списание не будет подключено.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Ссылка Stripe предназначена для общих пожертвований. Чтобы указать цель или передать сообщение, напишите AIO отдельно.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Ссылка Stripe предназначена для общих пожертвований. Чтобы указать цель или передать сообщение, напишите AIO отдельно.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Укажите итоговую сумму в канадских долларах в Stripe.",
   "Support Our Mission – Donate Now": "Поддержите нашу миссию – Сделайте пожертвование"
 }

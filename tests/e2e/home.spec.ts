@@ -66,7 +66,13 @@ test("small preset and custom amounts go to a review before Stripe", async ({ pa
   const amount = form.locator("#custom-donation");
   const dialog = page.getByRole("dialog");
   await expect(form.getByRole("button", { name: /^\$\d+$/ })).toHaveCount(9);
-  for (const value of ["1", "10", "20", "13.50"]) {
+  for (const [value, minor] of [
+    ["1", "100"],
+    ["10", "1000"],
+    ["20", "2000"],
+    ["13.50", "1350"],
+    ["1.09", "109"],
+  ] as const) {
     if (value.includes(".")) await amount.fill(value);
     else await form.getByRole("button", { name: "$" + value, exact: true }).click();
     await expect(amount).toHaveValue(value);
@@ -74,7 +80,7 @@ test("small preset and custom amounts go to a review before Stripe", async ({ pa
     await expect(dialog).toContainText("$" + Number(value).toFixed(2) + " CAD");
     await expect(dialog.getByRole("link", { name: /Donate on Stripe/ })).toHaveAttribute(
       "href",
-      "https://buy.stripe.com/4gM28reRialbfpydfh1B600",
+      "https://buy.stripe.com/4gM28reRialbfpydfh1B600?prefilled_amount=" + minor,
     );
     await dialog.getByRole("button", { name: "Edit gift" }).click();
   }

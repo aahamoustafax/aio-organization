@@ -101,7 +101,7 @@
   "Food Aid": "کمک های غذایی",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "هدیه های عمومی به AIO انعطاف پذیری می دهند. قبل از قبول هدیه، AIO باید هر گونه محدودیت برنامه را تایید کند.",
   "Total over 12 months": "مجموع ۱۲ ماه",
-  "Set your final amount on Stripe in Canadian dollars.": "مبلغ نهایی را در Stripe به دلار کانادا وارد کنید.",
+  "One-time donation in Canadian dollars.": "کمک یک‌باره به دلار کانادا.",
   "Continue to Stripe": "پرداخت با Stripe",
   "Opening secure checkout…": "باز کردن صندوق امن...",
   "Checkout could not open. Please try again or contact AIO.": "کاشو باز نشد لطفا دوباره امتحان کن یا با AIO تماس بگير",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "انتخاب کن که تو می خوای هدیه ات رو کجا بری",
   "Your dedication and note will be shared with AIO via Stripe.": "وقف و يادداشت شما با AIO از طریق Stripe به اشتراک گذاشته خواهد شد.",
   "Donate on Stripe": "پرداخت با Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "مبلغ را دوباره در Stripe وارد کنید. پیش از پرداخت، مبلغ و واحد پول را بررسی کنید.",
+  "Check the amount and currency on Stripe before paying.": "پیش از پرداخت، مبلغ و واحد پول را در Stripe بررسی کنید.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "پیوند Stripe برای کمک عمومی است. برای تعیین مورد مصرف یا ارسال پیام، جداگانه به AIO ایمیل بزنید.",
   "Copy amount": "کپی مبلغ",
   "Amount copied": "مبلغ کپی شد",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "فقط درخواست اطلاعات است. پرداخت ماهانه فعال نمی‌شود.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "پیوند Stripe برای کمک عمومی است. برای تعیین مورد مصرف یا ارسال پیام، جداگانه به AIO ایمیل بزنید.",
   "You can give directly on Stripe or email AIO about a specific programme.": "پیوند Stripe برای کمک عمومی است. برای تعیین مورد مصرف یا ارسال پیام، جداگانه به AIO ایمیل بزنید.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "مبلغ نهایی را در Stripe به دلار کانادا وارد کنید.",
   "Support Our Mission – Donate Now": "از مأموریت ما حمایت کنید – همین حالا کمک کنید"
 }

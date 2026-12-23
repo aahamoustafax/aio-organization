@@ -101,7 +101,7 @@
   "Food Aid": "Продовольча допомога",
   "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.": "Загальні подарунки надають AIO гнучкості.",
   "Total over 12 months": "Разом за 12 місяців",
-  "Set your final amount on Stripe in Canadian dollars.": "Введіть остаточну суму в канадських доларах у Stripe.",
+  "One-time donation in Canadian dollars.": "Разова пожертва в канадських доларах.",
   "Continue to Stripe": "Пожертвувати через Stripe",
   "Opening secure checkout…": "Відкрив безпечний кассу...",
   "Checkout could not open. Please try again or contact AIO.": "Прошу спробувати ще раз або звернутися до AIO.",
@@ -186,7 +186,7 @@
   "Choose where you’d like your gift to go.": "Виберіть, куди ви хочете відправити свій подарунок.",
   "Your dedication and note will be shared with AIO via Stripe.": "Ваша відданість та запис будуть передані AIO через Stripe.",
   "Donate on Stripe": "Пожертвувати через Stripe",
-  "Enter your amount again on Stripe. Check the amount and currency there before paying.": "Введіть суму ще раз у Stripe. Перед оплатою перевірте суму та валюту.",
+  "Check the amount and currency on Stripe before paying.": "Перед оплатою перевірте суму та валюту у Stripe.",
   "The Stripe link is for general donations. To request a designation or send a personal note, please email AIO separately.": "Посилання Stripe призначене для загальних пожертв. Щоб вказати призначення чи надіслати повідомлення, напишіть AIO окремо.",
   "Copy amount": "Копіювати суму",
   "Amount copied": "Суму скопійовано",
@@ -627,6 +627,5 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Лише запит. Щомісячне списання не буде активовано.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Посилання Stripe призначене для загальних пожертв. Щоб вказати призначення чи надіслати повідомлення, напишіть AIO окремо.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Посилання Stripe призначене для загальних пожертв. Щоб вказати призначення чи надіслати повідомлення, напишіть AIO окремо.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Введіть остаточну суму в канадських доларах у Stripe.",
   "Support Our Mission – Donate Now": "Підтримайте нашу місію – Зробіть пожертву"
 }
