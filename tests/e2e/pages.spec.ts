@@ -8,14 +8,13 @@ const pages = [
   { path: "/en/our-work", title: "Healthcare and food aid in Afghanistan" },
   { path: "/en/partner", title: "Partner with AIO" },
   { path: "/en/get-involved", title: "There's a place for you in this work" },
-  { path: "/en/donate", title: "Plan a gift" },
+  { path: "/en/donate", title: "Make a donation" },
   { path: "/en/contact", title: "Get in touch" },
   { path: "/en/faq", title: "Frequently asked questions" },
   { path: "/en/get-help", title: "How can we help?" },
   { path: "/en/volunteer", title: "GTA Volunteers Network" },
   { path: "/en/healthcare-professionals", title: "Healthcare Professionals" },
   { path: "/en/impact", title: "2027 Annual Project Plan" },
-  { path: "/en/zakat-calculator", title: "Zakat Calculator" },
   { path: "/en/privacy", title: "Privacy statement" },
   { path: "/en/accessibility", title: "Accessibility statement" },
 ];
@@ -57,8 +56,8 @@ test.describe("standalone pages", () => {
       page.locator("main").getByRole("link", { name: "info@azaninternational.org" }),
     ).toHaveAttribute("href", "mailto:info@azaninternational.org");
     await expect(
-      page.locator("main").getByRole("link", { name: "+1 365 323 6555" }),
-    ).toHaveAttribute("href", "tel:+13653236555");
+      page.locator("main").getByRole("link", { name: "+1 204 298 1145" }),
+    ).toHaveAttribute("href", "tel:+12042981145");
   });
 
   test("FAQ answers open and close", async ({ page }) => {

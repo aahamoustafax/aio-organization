@@ -2,33 +2,45 @@ import { checkoutMode } from "@/lib/donations/stripe";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Appeals } from "@/components/sections/Appeals";
+import { CommunityPhotos } from "@/components/motion/CommunityPhotos";
+import { Kindness } from "@/components/sections/Kindness";
+import { Tracker } from "@/components/sections/Tracker";
 import { GiftPlanner } from "@/components/sections/GiftPlanner";
 import { Container } from "@/components/ui";
-import { getDictionary, getLocale } from "@/i18n/dictionaries";
-import { localePath, localizeHrefs } from "@/i18n/paths";
-import { campaign as c, getSite } from "@/lib/content";
+import { getDictionary, getLocale, localized } from "@/i18n/dictionaries";
+import { localePath } from "@/i18n/paths";
+import { campaign, getSite, photos, plan, wishes } from "@/lib/content";
 export async function generateMetadata(): Promise<Metadata> {
   return { alternates: { canonical: localePath(await getLocale(), "/") } };
 }
 export default async function HomePage() {
   const [locale, dict, site] = await Promise.all([getLocale(), getDictionary(), getSite()]);
+  const { c, slides, quarterPlan, messages } = await localized({
+    c: campaign,
+    slides: photos,
+    quarterPlan: plan,
+    messages: wishes,
+  });
   const path = (s: string) => localePath(locale, s);
   const { campaign: ui, nav } = dict;
   return (
     <div className="campaign">
-      <Appeals
-        slides={localizeHrefs(locale, c.slides)}
-        labels={{
-          titles: [nav.donate, ui.learn, ui.partner],
-          help: nav.help,
-          helpPath: path("/get-help"),
-          dots: ui.dots,
-        }}
-      />
-      <Container>
-        {site.email && <GiftPlanner mode={checkoutMode()} copy={dict.giving} email={site.email} />}
-      </Container>
+      {site.email && c.slides[0] && (
+        <GiftPlanner
+          mode={checkoutMode()}
+          copy={dict.giving}
+          email={site.email}
+          frame={{
+            slide: { ...c.slides[0], href: path(c.slides[0].href) },
+            labels: {
+              donate: nav.donate,
+              help: nav.help,
+              helpPath: path("/get-help"),
+            },
+          }}
+        />
+      )}
+      <CommunityPhotos photos={slides} copy={dict.stories} />
       <section className="programs" aria-labelledby="program-title">
         <Container>
           <div className="section-heading">
@@ -80,6 +92,7 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
+      {site.email && <Kindness wishes={messages} copy={dict.stories} email={site.email} />}
       <section className="invite">
         <Container>
           <div className="frame">
@@ -100,7 +113,7 @@ export default async function HomePage() {
           </div>
         </Container>
       </section>
-      <section className="priorities">
+      <section className="priorities" id="progress">
         <Container>
           <span className="kicker">{nav.impact}</span>
           <h2>{c.plan}</h2>
@@ -113,6 +126,7 @@ export default async function HomePage() {
               </li>
             ))}
           </ul>
+          <Tracker plan={quarterPlan} copy={dict.stories} governance={path("/about/governance")} />
           <Link className="text-link" href={path("/impact")}>
             {ui.plan}
           </Link>

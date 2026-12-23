@@ -13,7 +13,6 @@ export const staticRoutes = [
   "/contact",
   "/faq",
   "/get-help",
-  "/zakat-calculator",
   "/impact",
   "/volunteer",
   "/healthcare-professionals",

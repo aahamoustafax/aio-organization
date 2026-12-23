@@ -8,7 +8,7 @@ export const site: Site = {
   tagline: "Supporting Communities. Delivering Hope.",
   location: { city: "Hamilton", region: "Ontario", country: "Canada" },
   email: "info@azaninternational.org",
-  phone: "+1 365 323 6555",
+  phone: "+1 204 298 1145",
   // TODO(foundation): add Facebook, Instagram and X profile URLs.
   socials: [],
 };

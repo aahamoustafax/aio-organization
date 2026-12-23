@@ -36,7 +36,6 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
       links: [
         { label: nav.help, href: path("/get-help") },
         { label: nav.doctors, href: path("/healthcare-professionals") },
-        { label: nav.zakat, href: path("/zakat-calculator") },
         { label: footer.howWeWork, href: path("/our-work") },
         { label: footer.whatWeSupply, href: path("/our-work#what-we-supply") },
       ],
@@ -104,6 +103,22 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
           </div>
         )}
 
+        <div className="mt-8 flex flex-wrap gap-4 text-sm">
+          {site.phone && (
+            <a dir="ltr" href={"tel:" + site.phone.replace(/[^+\d]/g, "")}>
+              {site.phone}
+            </a>
+          )}
+          {site.email && <a href={"mailto:" + site.email}>{site.email}</a>}
+        </div>
+        {locale !== "en" && (
+          <p className="mt-4 text-sm">
+            {dict.site.automatic} ·{" "}
+            <Link href="/en" className="underline">
+              {dict.site.original}
+            </Link>
+          </p>
+        )}
         <p className="mt-12 text-sm text-on-primary/80">{dict.campaign.images}</p>
         <div className="mt-6 flex flex-col gap-4 border-t border-on-primary/20 pt-8 text-sm sm:flex-row sm:items-center sm:justify-between">
           <p>

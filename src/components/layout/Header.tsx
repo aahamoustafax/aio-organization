@@ -1,5 +1,7 @@
 import { CommunityRibbon } from "@/components/motion/CommunityRibbon";
 import Link from "next/link";
+import { LanguagePicker } from "./LanguagePicker";
+import type { Locale } from "@/i18n/config";
 
 import { Mark } from "@/components/sections/Mark";
 import { AlertBanner, Container, Logo } from "@/components/ui";
@@ -15,10 +17,11 @@ type HeaderProps = {
   navigation: Navigation;
   homeHref: string;
   dict: Dictionary;
+  locale: Locale;
 };
 
 /** Sticky site header. Server-rendered; only the menus are interactive (client) components. */
-export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
+export function Header({ site, navigation, homeHref, dict, locale }: HeaderProps) {
   return (
     <>
       {site.alert && <AlertBanner label={dict.site.announcement} {...site.alert} />}
@@ -34,7 +37,7 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
             {site.phone && (
               <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>
                 <Mark name="phone" size={15} />
-                {site.phone}
+                <bdi dir="ltr">{site.phone}</bdi>
               </a>
             )}
           </div>
@@ -43,10 +46,7 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
               <Mark name="people" size={16} />
               {dict.nav.volunteer}
             </Link>
-            <Link href={homeHref + "/zakat-calculator"}>
-              <Mark name="calc" size={16} />
-              {dict.nav.zakat}
-            </Link>
+            <LanguagePicker label={dict.site.language} locale={locale} />
           </div>
         </Container>
       </div>

@@ -10,6 +10,8 @@ const input = z
     fund: z.enum(en.giving.options),
     monthly: z.boolean(),
     attempt: z.uuid(),
+    dedication: z.string().trim().min(1).max(100).optional(),
+    comment: z.string().trim().min(1).max(200).optional(),
   })
   .strict();
 
@@ -55,6 +57,10 @@ export async function startSession(value: unknown) {
     success_url: root + "/en/donate/return?session_id={CHECKOUT_SESSION_ID}",
     cancel_url: root + "/en/donate",
   });
+  for (const key of ["dedication", "comment"] as const) {
+    const note = parsed.data[key];
+    if (note) fields.set("metadata[" + key + "]", note);
+  }
   if (monthly) fields.set("line_items[0][price_data][recurring][interval]", "month");
   else fields.set("submit_type", "donate");
   const response = await fetch(sessions, {

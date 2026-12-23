@@ -26,6 +26,13 @@ async function Confirmation({ query }: { query: Query }) {
       <p className="my-6 max-w-xl text-lg">
         {paid ? (test ? g.sandbox : g.paidNote) : g.pendingNote}
       </p>
+      {paid && (
+        <p className="mb-5">
+          <Link className="text-link" href={localePath(locale, "/#progress")}>
+            {g.track}
+          </Link>
+        </p>
+      )}
       <Link className="text-link" href={localePath(locale, paid ? "/" : "/contact")}>
         {paid ? nav.home : nav.contact}
       </Link>

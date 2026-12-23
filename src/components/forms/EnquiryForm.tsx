@@ -14,9 +14,19 @@ type Props = {
   email: string;
   privacy: string;
   canSend: boolean;
+  initial: number;
 };
-export function EnquiryForm({ kind, pathway: p, copy: c, help, email, privacy, canSend }: Props) {
-  const [lang, setLang] = useState(0);
+export function EnquiryForm({
+  kind,
+  pathway: p,
+  copy: c,
+  help,
+  email,
+  privacy,
+  canSend,
+  initial,
+}: Props) {
+  const [lang, setLang] = useState(initial);
   const [choice, setChoice] = useState(0);
   const [draft, setDraft] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "failed">("idle");
@@ -96,7 +106,11 @@ export function EnquiryForm({ kind, pathway: p, copy: c, help, email, privacy, c
           ))}
         </div>
       )}
-      <div lang={h.lang} dir={lang ? "rtl" : "ltr"} className="duo">
+      <div
+        lang={h.lang}
+        dir={lang || ["ar", "ur"].includes(h.lang) ? "rtl" : "ltr"}
+        className="duo"
+      >
         <div>
           {p ? (
             <>

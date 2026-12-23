@@ -1,0 +1,836 @@
+/* The film and donation form share the first screen. */
+.cinema > div {
+  display: grid;
+  grid-template-columns: 1fr minmax(392px, 36%);
+  gap: 4%;
+  align-items: center;
+  padding-block: clamp(1.8rem, 3vw, 3.6rem);
+}
+.cinema {
+  background: linear-gradient(
+    135deg,
+    var(--color-ink),
+    var(--color-primary) 65%,
+    var(--color-accent)
+  );
+}
+.cinema:after {
+  display: none;
+}
+.film {
+  position: absolute;
+  inset: 0 26% 0 0;
+  z-index: -1;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, black 83%, transparent);
+}
+.film img,
+.film video {
+  position: absolute;
+  inset: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  object-position: 74% 43%;
+}
+.film video {
+  opacity: 0;
+  transition: opacity 0.45s;
+}
+.film video.started {
+  opacity: 1;
+}
+.film:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, var(--hero-deep), var(--hero-shade) 28%, transparent 67%),
+    linear-gradient(0deg, var(--hero-deep), transparent 76%);
+}
+.cinema h1 {
+  font-size: clamp(3.3rem, 4.8vw, 4.85rem);
+  line-height: 1;
+}
+.cinema .story-copy p {
+  margin-top: 1.6rem;
+  font-size: clamp(1rem, 1.23vw, 1.18rem);
+  max-width: 26rem;
+}
+.travel,
+.movie,
+.film-info,
+.year,
+.personal,
+.check,
+.gift-card .switcher button,
+.member,
+.photo-controls,
+.hearts,
+.control-row,
+.tiers,
+.phases {
+  display: flex;
+  align-items: center;
+}
+.travel {
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  gap: 0.65rem;
+  margin-bottom: 1.65rem;
+}
+.travel svg {
+  color: var(--color-cta);
+}
+.travel i {
+  background: var(--color-cta);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.movie {
+  border-radius: 2rem;
+  padding: 0.55rem 0.82rem;
+  font-size: 0.75rem;
+  background: var(--hero-shade);
+  border: 1px solid color-mix(in srgb, white 45%, transparent);
+  position: absolute;
+  bottom: 1.7rem;
+  left: 53%;
+  gap: 0.5rem;
+  z-index: 1;
+}
+.movie span {
+  height: 3px;
+  width: 42px;
+  background: var(--hero-fade);
+}
+.movie i {
+  height: 100%;
+  display: block;
+  background: var(--color-cta);
+}
+.cinema .story-actions {
+  gap: 0.75rem;
+}
+.cinema .story-actions a {
+  padding: 0.8rem 1.35rem;
+}
+.film-info {
+  font-size: 0.77rem;
+  gap: 1rem;
+  margin-top: 1.3rem;
+}
+.film-info a {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.film-info span {
+  border-left: 1px solid;
+  padding-left: 1rem;
+}
+.gift.gift-card {
+  margin: 0;
+  min-width: 0;
+}
+.gift-card form {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+  border-radius: 1.6rem;
+  padding: clamp(1.15rem, 2vw, 1.85rem);
+  scroll-margin-top: 100px;
+}
+.gift-card form > * {
+  grid-column: 1 !important;
+}
+.gift-card form :focus-visible {
+  outline-color: var(--color-ocean);
+}
+.campaign .gift-card h2,
+.gift-card form h2 {
+  font-size: 1.65rem;
+  line-height: 1.2;
+  margin: 0 0 0.2rem;
+  justify-content: center;
+}
+.gift-card .switcher button {
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.94rem;
+  padding: 0.63rem;
+}
+.gift-card .switcher svg {
+  fill: var(--color-cta);
+  stroke: var(--color-cta);
+}
+.presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+.presets button,
+.tiers button,
+.phases button {
+  font-weight: 680;
+  border: 1px solid var(--color-border);
+  border-radius: 0.7rem;
+  padding: 0.56rem 0.4rem;
+  transition: background 0.2s;
+}
+.presets button:hover,
+.tiers button:hover,
+.phases button:hover {
+  border-color: var(--color-accent);
+}
+.presets [aria-pressed="true"],
+.tiers [aria-pressed="true"],
+.phases [aria-pressed="true"] {
+  background: var(--color-surface-muted);
+  color: var(--color-accent);
+  box-shadow: inset 0 0 0 1px var(--color-ocean);
+  border-color: var(--color-ocean);
+}
+.gift-card .amount {
+  color: var(--color-accent);
+  height: 56px;
+}
+.gift-card .amount input {
+  font-weight: 680;
+  font-size: 1.74rem;
+  letter-spacing: -0.035em;
+}
+.gift-card .amount > span {
+  font-size: 1.2rem;
+}
+.gift-card .amount small {
+  white-space: nowrap;
+}
+.gift-card .choice {
+  height: 56px;
+}
+.gift-card .choice span {
+  position: absolute;
+  top: 5px;
+  left: 0.98rem;
+  font-size: 0.74rem;
+  color: var(--color-muted);
+  pointer-events: none;
+}
+.gift-card .choice select {
+  padding-top: 1rem;
+}
+.gift-card .choice,
+.gift-card .amount {
+  border-color: color-mix(in srgb, var(--color-muted) 60%, white);
+}
+.year,
+.personal,
+.control-row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+.year,
+.personal {
+  font-size: 0.87rem;
+  font-weight: 550;
+}
+.check {
+  gap: 0.45rem;
+}
+.check input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--color-ocean);
+}
+.personal button {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tribute-fields {
+  display: grid;
+  grid-template-columns: 43% 1fr;
+  gap: 0.35rem;
+}
+.tribute-fields > *,
+.gift-card textarea,
+.kindness input,
+.control-row input,
+.pool input {
+  border: 1px solid var(--color-border);
+  background: white;
+  color: var(--color-ink);
+  padding: 0.68rem 0.75rem;
+  border-radius: 0.75rem;
+  min-width: 0;
+  font-size: 1rem;
+  max-width: 100%;
+}
+.gift-card form > small {
+  font-size: 0.78rem;
+  text-align: center;
+  color: var(--color-muted);
+  line-height: 1.35;
+}
+.gift-card form > .aio-button {
+  height: 50px;
+  font-size: 1.04rem;
+}
+.gift-card form > .aio-button span {
+  font-size: 1.25rem;
+}
+.gift-card dialog {
+  overflow-wrap: anywhere;
+  max-height: 90dvh;
+}
+.give-width {
+  max-width: var(--container-site);
+  margin: auto;
+  padding-inline: 2rem;
+}
+.impact-lab,
+.circle-club,
+.kindness > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 8%;
+}
+.impact-lab,
+.circle-club {
+  color: var(--color-primary);
+  padding-block: 3rem;
+}
+:is(.impact-lab, .circle-club, .kindness) h2 {
+  font-size: clamp(2rem, 3.1vw, 3rem);
+  font-weight: 735;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+:is(.impact-lab, .circle-club, .kindness) p {
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+.impact-lab input[type="range"] {
+  width: 100%;
+  margin: 1rem 0 0.5rem;
+  cursor: pointer;
+  accent-color: var(--color-ocean);
+  height: 1.25rem;
+}
+.control-row {
+  font-weight: 600;
+  margin-top: 1rem;
+}
+.control-row input {
+  width: 8.35rem;
+  text-align: right;
+  font-size: 1.1rem;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+.control-row strong {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+}
+.impact-lab .check {
+  font-size: 0.95rem;
+  margin-top: 0.8rem;
+}
+.pool {
+  padding: clamp(1.4rem, 3vw, 2.95rem);
+  background:
+    radial-gradient(ellipse at 100% 0%, var(--color-accent), transparent 69%), var(--color-ink);
+  border-radius: 1.7rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.pool:after,
+.pool:before {
+  position: absolute;
+  content: "";
+  inset: -18rem -17rem auto auto;
+  width: 34rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-brand-sky);
+  border-radius: 50%;
+  z-index: -1;
+  opacity: 0.35;
+}
+.pool:after {
+  transform: scale(0.84);
+}
+.pool > svg {
+  color: var(--color-cta);
+}
+.pool strong {
+  display: block;
+  font-size: clamp(1.75rem, 4.1vw, 3.85rem);
+  font-weight: 730;
+  letter-spacing: -0.055em;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  color: var(--color-cta);
+}
+.pool details {
+  border-block: 1px solid var(--color-brand-sky);
+  margin-block: 1.35rem;
+  font-size: 0.95rem;
+}
+.pool summary {
+  padding-block: 0.85rem;
+  cursor: pointer;
+  font-weight: 680;
+}
+.pool input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+}
+.pool details p {
+  margin-block: 0.6rem 1.1rem;
+  font-size: 0.85rem;
+}
+.pool small,
+.kindness small,
+.photo-stories small {
+  display: block;
+  margin-top: 0.9rem;
+  font-size: 0.835rem;
+}
+.pool button,
+.circle-club button,
+.kindness button {
+  cursor: pointer;
+}
+.pool button:focus-visible {
+  outline-color: white;
+}
+.circle-club {
+  border-top: 1px solid var(--color-border);
+}
+.campaign section.circle-club {
+  padding-top: 3.25rem;
+}
+.tiers {
+  gap: 0.4rem;
+}
+.tiers button {
+  flex: 1;
+}
+.member {
+  margin: 1.4rem 0;
+  gap: 1rem;
+}
+.member svg,
+.hearts button[aria-pressed="true"] svg {
+  fill: var(--color-cta);
+  stroke: var(--color-cta);
+}
+.member b {
+  display: block;
+  font-size: 1.32rem;
+}
+.dedicated-giving {
+  display: grid;
+  grid-template-columns: minmax(345px, 0.82fr) 1.18fr;
+  gap: 3.25rem;
+  align-items: start;
+  margin-bottom: 3rem;
+  color: var(--color-primary);
+}
+.dedicated-giving .impact-lab {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 0;
+}
+.dedicated-giving .circle-club {
+  grid-column: 1/-1;
+}
+.dedicated-giving .gift {
+  position: sticky;
+  top: 7rem;
+}
+.photo-stories,
+.kindness {
+  background: var(--color-surface-muted);
+}
+.photo-controls,
+.hearts {
+  gap: 0.75rem;
+}
+.photo-controls button,
+.hearts button {
+  font-size: 1.25rem;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: var(--color-primary);
+  background: white;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+}
+.photo-controls button:hover,
+.hearts button[aria-pressed="true"] {
+  background: var(--color-primary);
+  color: white;
+}
+.photo-row {
+  position: relative;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.photo-row figure {
+  position: relative;
+  isolation: isolate;
+  flex: 0 0 36%;
+  aspect-ratio: 1.13;
+  border-radius: 1.35rem;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+.photo-row img {
+  object-fit: cover;
+  z-index: -1;
+}
+.photo-row figcaption {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  padding: 5rem 1.3rem 1.3rem;
+  background: linear-gradient(transparent, var(--hero-deep));
+  color: white;
+  font-weight: 640;
+  font-size: 1.22rem;
+  letter-spacing: -0.03em;
+}
+.photo-row figcaption span {
+  color: var(--color-cta-hover);
+  font-size: 0.9rem;
+  margin-right: 0.65rem;
+}
+.photo-meter {
+  position: relative;
+  height: 3px;
+  margin-block: 1.3rem;
+  background: var(--color-border);
+}
+.photo-meter i {
+  position: absolute;
+  width: 28%;
+  height: 100%;
+  background: var(--color-sun);
+}
+.kindness small,
+.photo-stories small {
+  color: var(--color-muted);
+}
+.hearts {
+  margin-block: 1.5rem 1rem;
+}
+.kindness .story-actions {
+  margin-top: 1rem;
+}
+.tribute-card svg {
+  width: 100%;
+  box-shadow: var(--gift-shadow);
+  border-radius: 1.4rem;
+}
+.tribute-card small {
+  text-align: center;
+}
+.project-track {
+  padding: clamp(1rem, 3vw, 2.5rem);
+  border-radius: 1.45rem;
+  background: white;
+  margin-bottom: 1.75rem;
+}
+.project-track h3 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+.phases {
+  gap: 0.65rem;
+  margin: 1rem 0 1.5rem;
+  align-items: stretch;
+}
+.phases button {
+  flex: 1;
+  padding: 1.1rem 0.9rem;
+  text-align: left;
+}
+.phases b {
+  color: var(--color-accent);
+  font-size: 1.05rem;
+  display: block;
+}
+.project-track strong {
+  color: var(--color-accent);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+}
+.project-track h4 {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-top: 0.45rem;
+}
+.project-track p {
+  margin-block: 0.5rem 1.15rem;
+  max-width: 54rem;
+}
+#progress,
+#hope-circle,
+#estimate {
+  scroll-margin-top: 85px;
+}
+@media (max-width: 1090px) {
+  .cinema > div {
+    grid-template-columns: minmax(0, 1fr) 375px;
+    gap: 1.2rem;
+  }
+  .cinema .story-actions a {
+    padding: 0.7rem 0.85rem;
+    font-size: 0.91rem;
+  }
+  .cinema .story-copy p {
+    max-width: 22rem;
+  }
+  .gift-card form {
+    gap: 0.7rem;
+    padding: 1.15rem;
+  }
+  .cinema h1 {
+    font-size: 4.95vw;
+  }
+  .film {
+    right: 30%;
+  }
+  .movie {
+    bottom: 1.1rem;
+    left: 44%;
+  }
+  .impact-lab,
+  .circle-club,
+  .kindness > div {
+    gap: 4%;
+  }
+  .photo-row figure {
+    flex-basis: 44%;
+  }
+}
+@media (max-width: 890px) {
+  .cinema > div {
+    display: block;
+    padding: 0 1.25rem 2rem;
+  }
+  .cinema .story-copy {
+    position: relative;
+    padding: clamp(168px, 43vw, 275px) 0 0;
+  }
+  .film {
+    inset: 0 -1.25rem auto;
+    height: clamp(306px, 75vw, 485px);
+    mask-image: none;
+  }
+  .film video {
+    object-position: 70% 35%;
+  }
+  .film img {
+    object-position: 90% 35%;
+  }
+  .film:after {
+    background:
+      linear-gradient(0deg, var(--color-ink), var(--hero-deep) 10%, transparent 59%),
+      linear-gradient(90deg, var(--hero-fade), transparent 80%);
+  }
+  .cinema {
+    background: var(--color-ink);
+  }
+  .movie {
+    top: 0.8rem;
+    bottom: auto;
+    left: auto;
+    right: 0;
+    padding: 0.4rem 0.6rem;
+  }
+  .cinema h1 {
+    font-size: clamp(1.7rem, 7.65vw, 3.35rem);
+    line-height: 1.08;
+  }
+  .cinema h1 br:first-child {
+    display: none;
+  }
+  .cinema h1 em {
+    font-size: 1.28em;
+  }
+  .cinema .story-copy p {
+    margin-top: 1rem;
+    font-size: 0.92rem;
+    line-height: 1.43;
+    max-width: 35rem;
+  }
+  .travel {
+    margin-bottom: 0.65rem;
+    font-size: 0.65rem;
+    gap: 0.45rem;
+    letter-spacing: 0.12em;
+  }
+  .cinema .story-actions {
+    margin-top: 1rem;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+  .cinema .story-actions a {
+    padding: 0.65rem 0.48rem;
+    gap: 0.35rem;
+    min-height: 43px;
+    font-size: clamp(0.74rem, 3.5vw, 0.94rem);
+    flex: 1;
+  }
+  .film-info {
+    font-size: 0.7rem;
+    margin-top: 0.85rem;
+  }
+  .cinema .gift-card {
+    margin: 1.1rem auto 0;
+    max-width: 36rem;
+  }
+  .cinema .story-copy {
+    max-width: 100%;
+    margin: auto;
+  }
+  .campaign .gift-card h2,
+  .gift-card form h2 {
+    font-size: 1.38rem;
+  }
+  .give-width {
+    padding-inline: 1.25rem;
+  }
+  .impact-lab,
+  .circle-club,
+  .kindness > div,
+  .dedicated-giving {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.7rem;
+  }
+  .dedicated-giving .gift {
+    position: relative;
+    top: 0;
+  }
+  .give-width,
+  .dedicated-giving,
+  .kindness > div {
+    max-width: 39rem;
+    margin-inline: auto;
+  }
+  .campaign section:not(.appeal) {
+    padding-block: 3rem;
+  }
+  .campaign section.circle-club {
+    padding-top: 2.7rem;
+  }
+  .phases span {
+    display: none;
+  }
+  .phases button {
+    text-align: center;
+    padding: 0.72rem 0.25rem;
+  }
+  .dedicated-giving .circle-club {
+    padding-block: 1.6rem;
+  }
+}
+@media (max-width: 759px) {
+  .photo-controls {
+    margin-top: 1.25rem;
+  }
+  .photo-stories .section-heading {
+    margin-bottom: 1rem;
+  }
+  .photo-row figure {
+    flex-basis: 86%;
+  }
+  .photo-row figcaption {
+    font-size: 1.06rem;
+    padding-inline: 1rem;
+  }
+  .impact-lab .pool button,
+  .circle-club .aio-button {
+    padding-inline: 0.78rem;
+    font-size: 0.92rem;
+    white-space: normal;
+  }
+  .personal {
+    font-size: 0.82rem;
+  }
+  .tiers {
+    gap: 0.3rem;
+  }
+  .tiers button {
+    font-size: 0.92rem;
+  }
+  .campaign .priorities li {
+    font-size: 0.92rem;
+  }
+  .campaign .priorities strong {
+    line-height: 1.3;
+  }
+  .campaign .project-track strong {
+    font-size: 0.95rem;
+  }
+}
+@media (max-width: 390px) {
+  .cinema > div {
+    padding-inline: 0.8rem;
+  }
+  .film {
+    inset-inline: -0.8rem;
+  }
+  .cinema .story-actions svg {
+    display: none;
+  }
+  .gift-card form {
+    padding: 1rem 0.85rem;
+  }
+  .tribute-fields {
+    grid-template-columns: 1fr;
+  }
+  .impact-lab .pool {
+    padding: 1rem;
+  }
+  .give-width {
+    padding-inline: 1rem;
+  }
+}
+.other-amount {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 570;
+  margin-bottom: -0.48rem;
+}
+.gift-card .presets button {
+  padding-block: 0.48rem;
+}
+@media (max-width: 890px) {
+  .gift-card form {
+    gap: 0.68rem;
+  }
+  .cinema .gift-card {
+    margin-top: 0.95rem;
+  }
+  .gift-card .presets button {
+    padding-block: 0.44rem;
+  }
+}

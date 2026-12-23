@@ -25,13 +25,8 @@ export default async function DonatePage() {
         {...page.intro}
       />
       <Container className="pt-16 pb-4 sm:pt-20">
-        {site.email && (
-          <GiftPlanner mode={checkoutMode()} inline copy={dict.giving} email={site.email} />
-        )}
+        {site.email && <GiftPlanner mode={checkoutMode()} copy={dict.giving} email={site.email} />}
         <div className="mb-10 flex flex-wrap gap-6">
-          <Link className="text-link" href={localePath(locale, "/zakat-calculator")}>
-            {dict.nav.zakat}
-          </Link>
           <Link className="text-link" href={localePath(locale, "/partner#support-form")}>
             {dict.form.topics.donate}
           </Link>

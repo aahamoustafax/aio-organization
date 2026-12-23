@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "./campaign.css";
+@import "./giving.css";
+@import "./locales.css";
 
 /*
  * AIO design tokens: the ONLY place colours, fonts and type sizes are defined.

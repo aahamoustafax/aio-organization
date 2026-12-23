@@ -1,4 +1,5 @@
 import "server-only";
+import { localized } from "@/i18n/dictionaries";
 
 import { about } from "@/content/about";
 import { home } from "@/content/home";
@@ -24,18 +25,19 @@ export async function getHome(): Promise<Home> {
 }
 
 export async function getAbout(): Promise<About> {
-  return about;
+  return localized(about);
 }
 
 /** What AWF does and how: programs, the supply process and what we supply. */
 export async function getWork(): Promise<Work> {
-  return work;
+  return localized(work);
 }
 
 /** Content of a standalone page, e.g. getPage("partner"). */
 export async function getPage<K extends PageKey>(key: K): Promise<SitePages[K]> {
-  return pages[key];
+  return localized(pages[key]);
 }
 
 export { campaign } from "@/content/campaign";
 export { pathways, assistance, plan } from "@/content/community";
+export { photos, wishes, tributes } from "@/content/collection";

@@ -53,7 +53,6 @@ export function buildNavigation(dict: Dictionary, locale: Locale): Navigation {
           link(nav.volunteer, "/volunteer"),
           link(nav.doctors, "/healthcare-professionals"),
           link(nav.partner, "/partner"),
-          link(nav.zakat, "/zakat-calculator"),
         ],
       },
       link(nav.impact, "/impact"),

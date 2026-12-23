@@ -13,14 +13,6 @@ export const pages: SitePages = {
       lead: "Start a conversation about medical, food or family support in Afghanistan. Choose English, Dari or Pashto below.",
     },
   },
-  zakat: {
-    intro: {
-      photo: "/images/supplies.webp",
-      eyebrow: "Giving",
-      title: "Zakat Calculator",
-      lead: "Estimate your annual Zakat in Canadian dollars. Your amounts stay on this device and are cleared when you reset the calculator.",
-    },
-  },
   impact: {
     intro: {
       photo: "/images/volunteers.webp",
@@ -297,7 +289,7 @@ export const pages: SitePages = {
     intro: {
       photo: "/images/children.webp",
       eyebrow: "Donate",
-      title: "Plan a gift",
+      title: "Make a donation",
       lead: "Choose a program and a gift amount in Canadian dollars. You can also offer equipment or discuss a dedicated gift with our team.",
     },
     receipts: {
@@ -370,11 +362,6 @@ export const pages: SitePages = {
           "Choose Get Help and select medical, food or family assistance. Use an alias if you prefer, and provide an email address where it is safe to reach you. Please keep medical documents private. Availability depends on eligibility and local capacity.",
       },
       {
-        question: "Can I pay Zakat through this website?",
-        answer:
-          "The calculator gives a private estimate. AIO does not currently offer a dedicated Zakat fund. Please confirm any Zakat requirements with a trusted scholar and contact AIO about the intended use of a gift.",
-      },
-      {
         question: "How can a doctor or medical student take part?",
         answer:
           "Open Healthcare Professionals under Get Involved to express interest in mentorship, training or teaching. Please wait for a secure verification channel before sharing credentials.",
@@ -430,7 +417,7 @@ export const pages: SitePages = {
         heading: "What we collect",
         paragraphs: [
           "We only collect the information you choose to send us, for example your name, email address, phone number and message when you contact us about donating, volunteering or partnering.",
-          "The Zakat calculator runs on your device. AIO does not receive these figures or collect card details here. If you send a giving enquiry, only the details in that message are shared. When online giving is enabled, Stripe handles checkout and shares payment and donor details with AIO for administration and reconciliation.",
+          "The donation calculator runs on your device. AIO does not collect card details here. If you send a giving enquiry, only the details in that message are shared. Stripe handles checkout and shares payment and donor details with AIO for administration and reconciliation.",
         ],
       },
       {

@@ -1,16 +1,32 @@
-/**
- * Supported languages. To add one (e.g. "fr", "fa" for Dari, "ps" for Pashto):
- * 1. add it to `locales` (and to `rtlLocales` if it is right-to-left),
- * 2. add `messages/<locale>.json` with the same keys as `en.json`,
- * 3. register it in `dictionaries.ts`.
- * See docs/decisions/0003-i18n-native-routing.md.
- */
-export const locales = ["en"] as const;
+export const languageNames = {
+  en: "English",
+  ar: "العربية",
+  fr: "Français",
+  de: "Deutsch",
+  es: "Español",
+  it: "Italiano",
+  pt: "Português",
+  nl: "Nederlands",
+  pl: "Polski",
+  uk: "Українська",
+  ru: "Русский",
+  ro: "Română",
+  sv: "Svenska",
+  da: "Dansk",
+  no: "Norsk",
+  fi: "Suomi",
+  el: "Ελληνικά",
+  tr: "Türkçe",
+  fa: "فارسی",
+  ps: "پښتو",
+  ur: "اردو",
+} as const;
+export const locales = Object.keys(languageNames) as (keyof typeof languageNames)[];
 export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "en";
 
-const rtlLocales: readonly string[] = ["ar", "fa", "ps"];
+const rtlLocales: readonly string[] = ["ar", "fa", "ps", "ur"];
 
 export function isLocale(value: string): value is Locale {
   return (locales as readonly string[]).includes(value);

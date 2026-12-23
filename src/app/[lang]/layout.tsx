@@ -4,7 +4,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SmoothScroll } from "@/components/motion";
 import { getDirection, locales } from "@/i18n/config";
-import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import { getDictionary, getLocale, localized } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
 import { getSite } from "@/lib/content";
 import { buildNavigation } from "@/lib/navigation";
@@ -20,17 +20,19 @@ export async function generateStaticParams() {
 
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getSite();
+  const locale = await getLocale();
+  const description = await localized(site.description);
   return {
     metadataBase: siteUrl(),
     title: { default: site.name, template: `%s | ${site.name}` },
-    description: site.description,
+    description,
     applicationName: site.name,
     openGraph: {
       type: "website",
       siteName: site.name,
       title: site.name,
-      description: site.description,
-      locale: "en_CA",
+      description,
+      locale: locale === "en" ? "en_CA" : locale,
     },
     twitter: { card: "summary_large_image" },
   };
@@ -64,6 +66,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
         </a>
         <SmoothScroll />
         <Header
+          locale={locale}
           site={site}
           navigation={navigation}
           homeHref={localePath(locale, "/")}
@@ -72,7 +75,12 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
         <main id="main" className="flex-1">
           {children}
         </main>
-        <Footer site={site} navigation={navigation} locale={locale} dict={dict} />
+        <Footer
+          site={{ ...site, tagline: await localized(site.tagline) }}
+          navigation={navigation}
+          locale={locale}
+          dict={dict}
+        />
       </body>
     </html>
   );

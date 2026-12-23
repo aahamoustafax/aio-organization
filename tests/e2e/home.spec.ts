@@ -37,22 +37,14 @@ test.describe("home page", () => {
 
 test("a monthly plan can be reviewed and edited before contact", async ({ page }) => {
   await page.goto("/en");
-  await page.getByRole("button", { name: "Monthly" }).click();
+  await page.getByRole("button", { name: "Monthly", exact: true }).click();
   await page.getByLabel("Amount in Canadian dollars").fill("75");
   await page.getByRole("button", { name: "Continue" }).click();
   await expect(page.getByRole("dialog")).toContainText("$900.00");
+  await expect(page.getByRole("dialog").locator("a[href*=stripe]")).toHaveCount(0);
   await page.getByRole("button", { name: "Edit gift" }).click();
   await expect(page.getByLabel("Amount in Canadian dollars")).toHaveValue("75");
 });
-test("Zakat uses the selected threshold and clears all amounts", async ({ page }) => {
-  await page.goto("/en/zakat-calculator");
-  await page.getByLabel("Cash & savings").fill("10000");
-  await page.getByLabel("Current nisab in CAD").fill("2000");
-  await expect(page.locator("output")).toHaveText("$250.00");
-  await page.getByRole("button", { name: "Clear all amounts" }).click();
-  await expect(page.locator("output")).toHaveText("—");
-});
-
 test("community ribbon can be paused and respects reduced motion", async ({ page }) => {
   await page.goto("/en");
   const ribbon = page.getByRole("complementary", { name: "AIO in action" });
@@ -66,4 +58,40 @@ test("community ribbon can be paused and respects reduced motion", async ({ page
 test("an invalid return never confirms a donation", async ({ page }) => {
   await page.goto("/en/donate/return?session_id=invalid");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Payment not confirmed");
+});
+
+test("small preset and custom amounts go to a review before Stripe", async ({ page }) => {
+  await page.goto("/en");
+  const form = page.locator("#gift");
+  const amount = form.locator("#custom-donation");
+  const dialog = page.getByRole("dialog");
+  await expect(form.getByRole("button", { name: /^\$\d+$/ })).toHaveCount(9);
+  for (const value of ["1", "10", "20", "13.50"]) {
+    if (value.includes(".")) await amount.fill(value);
+    else await form.getByRole("button", { name: "$" + value, exact: true }).click();
+    await expect(amount).toHaveValue(value);
+    await form.getByRole("button", { name: "Continue" }).click();
+    await expect(dialog).toContainText("$" + Number(value).toFixed(2) + " CAD");
+    await expect(dialog.getByRole("link", { name: /Donate on Stripe/ })).toHaveAttribute(
+      "href",
+      "https://buy.stripe.com/4gM28reRialbfpydfh1B600",
+    );
+    await dialog.getByRole("button", { name: "Edit gift" }).click();
+  }
+  await amount.fill("0.50");
+  await form.getByRole("button", { name: "Continue" }).click();
+  await expect(dialog).not.toBeVisible();
+});
+test("a legacy calculator link opens giving and language changes keep the page", async ({
+  page,
+}) => {
+  await page.goto("/en/zakat-calculator");
+  await expect(page).toHaveURL(/\/en\/donate$/);
+  await expect(page.locator("body")).not.toContainText(/zakat/i);
+  const picker = page.locator(".language-picker select");
+  await expect(picker.locator("option")).toHaveCount(21);
+  await picker.selectOption("ar");
+  await expect(page).toHaveURL(/\/ar\/donate$/);
+  await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+  await expect(page.locator("#gift")).toContainText(/تبر/);
 });
