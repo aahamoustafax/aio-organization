@@ -21,7 +21,6 @@ export const plan = {
       "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.",
     ],
   ],
-  archive: "Community archive",
   events: "News & Events",
   notice:
     "The Hamilton equipment drive and online learning session are planned. Dates and registration will be announced after confirmation.",

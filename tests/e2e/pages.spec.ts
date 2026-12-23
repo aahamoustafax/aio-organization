@@ -69,3 +69,21 @@ test.describe("standalone pages", () => {
     await expect(answer).toBeVisible();
   });
 });
+
+test("annual plan leads to the donation form before the news section", async ({ page }) => {
+  await page.goto("/en/impact");
+  const cta = page.getByRole("link", { name: "Support Our Mission – Donate Now", exact: true });
+  await expect(cta).toBeVisible();
+  await expect(
+    page.locator(".timeline > section:nth-of-type(4) + .annual-action + #events"),
+  ).toHaveCount(1);
+  await expect(page.locator("#events img")).toHaveCount(0);
+  await cta.click();
+  await expect(page).toHaveURL(/\/en\/donate#gift$/);
+  await expect(page.locator("#custom-donation")).toBeInViewport();
+});
+test("the partner header does not use a group photo", async ({ page }) => {
+  await page.goto("/en/partner");
+  await expect(page.locator("#page-title")).toBeVisible();
+  await expect(page.locator("section[aria-labelledby=page-title] img")).toHaveCount(0);
+});

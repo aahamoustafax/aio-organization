@@ -303,7 +303,6 @@
   "October – December": "Lokakuu   joulukuu",
   "Share knowledge and report back": "Jaa tietoa ja raportoida",
   "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.": "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.",
-  "Community archive": "Yhteisön arkisto",
   "The Hamilton equipment drive and online learning session are planned. Dates and registration will be announced after confirmation.": "Hamiltonin laitteisto- ja verkkoopinto-opintoja on suunniteltu.",
   "Reports & Accountability": "Raportit ja vastuullisuus",
   "The board plans to review progress every quarter. We’ll share verified results without identifying families or patients.": "Valtuusto aikoo tarkastella edistymistä neljännesvuosittain ja jakaa todistetut tulokset ilman perheenjäsenen tai potilaiden tunnistamista.",
@@ -628,5 +627,6 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Vain tiedustelu. Kuukausimaksua ei käynnistetä.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe-linkki on yleislahjoituksia varten. Lähetä AIO:lle erillinen sähköposti, jos haluat kohdentaa lahjoituksen tai lähettää viestin.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe-linkki on yleislahjoituksia varten. Lähetä AIO:lle erillinen sähköposti, jos haluat kohdentaa lahjoituksen tai lähettää viestin.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Anna lopullinen summa Kanadan dollareina Stripessä."
+  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Anna lopullinen summa Kanadan dollareina Stripessä.",
+  "Support Our Mission – Donate Now": "Tue työtämme – Lahjoita nyt"
 }

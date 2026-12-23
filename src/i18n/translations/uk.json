@@ -303,7 +303,6 @@
   "October – December": "Октябрь   Декабрь",
   "Share knowledge and report back": "Ділитися знаннями і докладати дані",
   "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.": "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.",
-  "Community archive": "Архів спільноти",
   "The Hamilton equipment drive and online learning session are planned. Dates and registration will be announced after confirmation.": "У Гамільтоні планується проведення експлуатації обладнання та онлайн-обучення.",
   "Reports & Accountability": "Доповіді та відповідальність",
   "The board plans to review progress every quarter. We’ll share verified results without identifying families or patients.": "У цьому випадку, якщо ви не будете мати проблеми з тим, що вони не можуть бути використані, то це буде дуже важливо.",
@@ -628,5 +627,6 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Лише запит. Щомісячне списання не буде активовано.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Посилання Stripe призначене для загальних пожертв. Щоб вказати призначення чи надіслати повідомлення, напишіть AIO окремо.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Посилання Stripe призначене для загальних пожертв. Щоб вказати призначення чи надіслати повідомлення, напишіть AIO окремо.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Введіть остаточну суму в канадських доларах у Stripe."
+  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Введіть остаточну суму в канадських доларах у Stripe.",
+  "Support Our Mission – Donate Now": "Підтримайте нашу місію – Зробіть пожертву"
 }

@@ -303,7 +303,6 @@
   "October – December": "أكتوبر    ديسمبر",
   "Share knowledge and report back": "تبادل الخبرات ونشر النتائج",
   "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.": "الهدف من استضافة جلسة واحدة عبر الإنترنت للأطباء في كندا وأفغانستان. مراجعة النفقات والنتائج، وإعداد تقرير نشاط سنوي وتحديد الأولويات لعام 2028.",
-  "Community archive": "أرشيف المجتمع",
   "The Hamilton equipment drive and online learning session are planned. Dates and registration will be announced after confirmation.": "تم تخطيط جولة المعدات في هاملتون و جلسة التعلم عبر الإنترنت سيتم الإعلان عن التواريخ والتسجيل بعد التأكيد",
   "Reports & Accountability": "التقارير والمساءلة",
   "The board plans to review progress every quarter. We’ll share verified results without identifying families or patients.": "المجلس يخطط لمراجعة التقدم كل ربع سنشارك النتائج المحققة دون تحديد العائلات أو المرضى",
@@ -628,5 +627,6 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "التبرع الشهري متاح للاستفسار فقط. لن يتم إنشاء أي دفع متكرر.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "رابط Stripe للتبرعات العامة. لتخصيص التبرع أو إرسال إهداء أو تعليق، راسل الجمعية بشكل منفصل.",
   "You can give directly on Stripe or email AIO about a specific programme.": "رابط Stripe للتبرعات العامة. لتخصيص التبرع أو إرسال إهداء أو تعليق، راسل الجمعية بشكل منفصل.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "حدّد المبلغ النهائي بالدولار الكندي على Stripe."
+  "You will set the amount on Stripe. Your selection here is a planning estimate.": "حدّد المبلغ النهائي بالدولار الكندي على Stripe.",
+  "Support Our Mission – Donate Now": "ادعم رسالتنا – تبرّع الآن"
 }

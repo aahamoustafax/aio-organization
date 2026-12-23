@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { MissionButton } from "./MissionButton";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -18,21 +18,11 @@ export async function Timeline({ locale, dict }: { locale: Locale; dict: Diction
           </div>
         </section>
       ))}
+      <div className="annual-action">
+        <MissionButton locale={locale} label={dict.campaign.supportMission} />
+      </div>
       <section id="events">
-        <div>
-          <h2>{plan.events}</h2>
-          <figure>
-            <div className="archive-picture">
-              <Image
-                src="/images/supplies.webp"
-                fill
-                sizes="(min-width:850px) 355px, 90vw"
-                alt=""
-              />
-            </div>
-            <figcaption className="mt-2 text-sm text-muted">{dict.nav.food}</figcaption>
-          </figure>
-        </div>
+        <h2>{plan.events}</h2>
         <div>
           <p>{plan.notice}</p>
           <Link className="text-link" href={localePath(locale, "/volunteer")}>

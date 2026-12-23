@@ -1018,15 +1018,41 @@
     mask-image: none;
   }
 }
-.archive-picture {
-  position: relative;
-  aspect-ratio: 1.6;
-  overflow: hidden;
-  border-radius: 1rem;
-  margin-top: 1.3rem;
+.annual-action {
+  display: flex;
+  justify-content: center;
+  padding-block: clamp(1.4rem, 3vw, 2.25rem);
+  border-bottom: 1px solid var(--color-border);
 }
-.archive-picture img {
-  object-fit: cover;
+.plan-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.3rem 2rem;
+}
+.aio-button.mission-button {
+  white-space: normal;
+  text-align: center;
+  line-height: 1.35;
+  padding: 1rem clamp(1rem, 3vw, 2.1rem);
+  max-width: 100%;
+}
+.mission-button span {
+  text-wrap: balance;
+}
+.mission-button svg {
+  flex-shrink: 0;
+}
+#gift {
+  scroll-margin-top: 6.25rem;
+}
+@media (max-width: 600px) {
+  .mission-button {
+    width: 100%;
+  }
+  .plan-actions {
+    justify-content: center;
+  }
 }
 .gift dialog .aio-button {
   width: 100%;

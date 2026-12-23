@@ -303,7 +303,6 @@
   "October – December": "Ekim     Aralık",
   "Share knowledge and report back": "Bilgiyi paylaş ve rapor ver",
   "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.": "Aim to host one online session for clinicians in Canada and Afghanistan. Review expenses and outcomes, prepare an annual activity report and set priorities for 2028.",
-  "Community archive": "Topluluk arşivleri",
   "The Hamilton equipment drive and online learning session are planned. Dates and registration will be announced after confirmation.": "Hamilton ekipman sürüşü ve çevrimiçi öğrenme seansı planlanıyor.",
   "Reports & Accountability": "Raporlama ve Sorumluluk",
   "The board plans to review progress every quarter. We’ll share verified results without identifying families or patients.": "Yönetim kurulu, ilerlemeleri her çeyrek birinde gözden geçirmeyi planlıyor.",
@@ -628,5 +627,6 @@
   "This payment link accepts one-time gifts only. Contact AIO for monthly giving.": "Yalnızca bilgi talebi. Aylık ödeme başlatılmaz.",
   "Only your payment details go through Stripe. Send a separate email to discuss a programme or dedication.": "Stripe bağlantısı genel bağışlar içindir. Özel bir amaç veya mesaj için AIO’ya ayrıca e-posta gönderin.",
   "You can give directly on Stripe or email AIO about a specific programme.": "Stripe bağlantısı genel bağışlar içindir. Özel bir amaç veya mesaj için AIO’ya ayrıca e-posta gönderin.",
-  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Son tutarı Stripe üzerinde Kanada doları olarak girin."
+  "You will set the amount on Stripe. Your selection here is a planning estimate.": "Son tutarı Stripe üzerinde Kanada doları olarak girin.",
+  "Support Our Mission – Donate Now": "Misyonumuzu destekleyin – Şimdi bağış yapın"
 }

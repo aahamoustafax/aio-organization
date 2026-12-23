@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CommunityPhotos } from "@/components/motion/CommunityPhotos";
 import { Kindness } from "@/components/sections/Kindness";
+import { MissionButton } from "@/components/sections/MissionButton";
 import { Tracker } from "@/components/sections/Tracker";
 import { GiftPlanner } from "@/components/sections/GiftPlanner";
 import { Container } from "@/components/ui";
@@ -127,9 +128,12 @@ export default async function HomePage() {
             ))}
           </ul>
           <Tracker plan={quarterPlan} copy={dict.stories} governance={path("/about/governance")} />
-          <Link className="text-link" href={path("/impact")}>
-            {ui.plan}
-          </Link>
+          <div className="plan-actions">
+            <Link className="text-link" href={path("/impact")}>
+              {ui.plan}
+            </Link>
+            <MissionButton locale={locale} label={ui.supportMission} />
+          </div>
         </Container>
       </section>
     </div>

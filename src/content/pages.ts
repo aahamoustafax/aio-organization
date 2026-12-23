@@ -133,7 +133,6 @@ export const pages: SitePages = {
 
   partner: {
     intro: {
-      photo: "/images/community.webp",
       eyebrow: "Partner with us",
       title: "Partner with AIO",
       lead: "AIO works with institutions, companies, diplomatic missions, suppliers and healthcare organizations to get medicines and medical supplies to people in need, with a focus on Afghanistan.",

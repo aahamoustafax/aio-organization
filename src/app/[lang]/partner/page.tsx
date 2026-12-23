@@ -2,7 +2,7 @@ import { Enquiry } from "@/components/sections/Enquiry";
 import { Container } from "@/components/ui";
 import type { ResolvingMetadata } from "next";
 
-import { CardGrid, CtaBand, PageHeader } from "@/components/sections";
+import { CardGrid, CtaBand, PageHeader, ProgramIllustration } from "@/components/sections";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { localePath, localizeHrefs } from "@/i18n/paths";
 import { getPage } from "@/lib/content";
@@ -24,6 +24,7 @@ export default async function PartnerPage() {
       <PageHeader
         breadcrumb={breadcrumb(dict, locale, [{ label: page.intro.eyebrow }])}
         {...page.intro}
+        art={<ProgramIllustration icon="care" animated />}
       />
       <Container>
         <Enquiry kind="partner" />
