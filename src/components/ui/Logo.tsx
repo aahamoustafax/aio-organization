@@ -18,20 +18,20 @@ type LogoProps = {
 export function Logo({ name, variant = "default", className }: LogoProps) {
   const onNavy = variant === "light";
   return (
-    <span className={cn("inline-flex items-center gap-3", className)}>
+    <span className={cn("aio-logo flex items-center gap-2", className)}>
       <Image
         src="/images/logo-final.png"
         alt=""
         width={640}
         height={640}
         // Smaller in the header, larger on navy (the style guide; the footer shows the full logo).
-        className={cn("w-auto shrink-0", onNavy ? "h-16" : "h-16 sm:h-20")}
+        className={cn("w-auto shrink-0", onNavy ? "h-16" : "h-14 sm:h-16")}
       />
       <span
         className={cn(
-          // One line: smaller on phones so it fits beside the menu button.
-          "font-display leading-tight font-semibold whitespace-nowrap",
-          onNavy ? "text-lg text-on-primary" : "text-sm text-primary sm:text-base",
+          // Compact wordmark beside the emblem.
+          "font-sans leading-tight font-bold",
+          onNavy ? "text-lg text-on-primary" : "text-primary",
         )}
       >
         {name}

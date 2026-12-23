@@ -79,6 +79,10 @@ export function ContactForm({ labels, fallbackEmail }: ContactFormProps) {
 
   return (
     <form action={formAction} noValidate className="space-y-6">
+      <label>
+        <input type="checkbox" name="consent" required />
+        {labels.consent}
+      </label>
       {(hasFieldErrors || formError) && (
         <div
           ref={statusRef}

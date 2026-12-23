@@ -26,12 +26,17 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
       links: [
         { label: nav.whoWeAre, href: path("/about") },
         { label: nav.governance, href: path("/about/governance") },
+        { label: nav.events, href: path("/impact#events") },
+        { label: nav.plan, href: path("/impact") },
         { label: footer.faq, href: path("/faq") },
       ],
     },
     {
       title: footer.ourWork,
       links: [
+        { label: nav.help, href: path("/get-help") },
+        { label: nav.doctors, href: path("/healthcare-professionals") },
+        { label: nav.zakat, href: path("/zakat-calculator") },
         { label: footer.howWeWork, href: path("/our-work") },
         { label: footer.whatWeSupply, href: path("/our-work#what-we-supply") },
       ],
@@ -41,7 +46,7 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
       links: [
         navigation.partner,
         navigation.donate,
-        { label: footer.volunteer, href: path("/get-involved") },
+        { label: footer.volunteer, href: path("/volunteer") },
         { label: nav.contact, href: path("/contact") },
       ],
     },
@@ -99,7 +104,8 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
           </div>
         )}
 
-        <div className="mt-14 flex flex-col gap-4 border-t border-on-primary/20 pt-8 text-sm sm:flex-row sm:items-center sm:justify-between">
+        <p className="mt-12 text-sm text-on-primary/80">{dict.campaign.images}</p>
+        <div className="mt-6 flex flex-col gap-4 border-t border-on-primary/20 pt-8 text-sm sm:flex-row sm:items-center sm:justify-between">
           <p>
             © <CopyrightYear /> {site.name}. {footer.rights}
           </p>

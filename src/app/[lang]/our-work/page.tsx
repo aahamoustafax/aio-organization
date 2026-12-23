@@ -1,12 +1,6 @@
 import type { ResolvingMetadata } from "next";
 
-import {
-  CtaBand,
-  PageHeader,
-  ProgramIllustration,
-  ProgramList,
-  StorySection,
-} from "@/components/sections";
+import { CtaBand, PageHeader, ProgramList, StorySection } from "@/components/sections";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
 import { getPage, getWork } from "@/lib/content";
@@ -29,7 +23,6 @@ export default async function OurWorkPage() {
       <PageHeader
         breadcrumb={breadcrumb(dict, locale, [{ label: page.intro.eyebrow }])}
         {...page.intro}
-        art={<ProgramIllustration icon="care" animated />}
       />
       <ProgramList {...page.programs} programs={work.programs} labels={dict.programs} />
       <StorySection id="story" {...page.story} />

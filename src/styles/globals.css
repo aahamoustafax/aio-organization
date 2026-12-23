@@ -1,35 +1,45 @@
 @import "tailwindcss";
+@import "./campaign.css";
 
 /*
- * AWF design tokens: the ONLY place colours, fonts and type sizes are defined.
+ * AIO design tokens: the ONLY place colours, fonts and type sizes are defined.
  * Components use the Tailwind classes these generate (bg-primary, text-muted, font-display…),
  * never raw hex values. Contrast ratios are listed so changes keep WCAG 2.1 AA (≥ 4.5:1 for text).
  */
 @theme {
+  --color-ocean: #0063bd;
+  --color-ink: #031f44;
+  --color-sun: #ff7c13;
+  --hero-deep: #021b3dee;
+  --hero-shade: #032450c9;
+  --hero-fade: #062c5466;
+  --hero-bottom: #041d4059;
+  --dialog-shade: #021830a8;
+  --gift-shadow: 0 12px 45px #072d541c, 0 2px 6px #072d5409;
   /* Surfaces */
-  --color-background: #faf7f2; /* warm off-white page background */
+  --color-background: #ffffff; /* white page background */
   --color-surface: #ffffff; /* cards, panels */
-  --color-surface-muted: #efe8dc; /* alternating sections */
-  --color-border: #ddd3c3;
+  --color-surface-muted: #eef6ff; /* alternating sections */
+  --color-border: #c7d8e9;
 
   /* Text */
-  --color-foreground: #16202b; /* body text: 15.4:1 on background */
-  --color-muted: #535d6b; /* secondary text: 6.3:1 on background, 5.5:1 on surface-muted */
+  --color-foreground: #16202b;
+  --color-muted: #535d6b;
 
   /* Brand */
-  --color-primary: #0b2545; /* deep navy: headings, dark sections. 14.4:1 on background */
+  --color-primary: #052650;
   --color-primary-hover: #13365f;
-  --color-on-primary: #ffffff; /* text on navy: 15.4:1 */
-  --color-accent: #1c6497; /* links and blue text: 5.9:1 on background */
-  --color-brand-sky: #4a9fd8; /* logo blue. Decorative, or text ON navy only (5.3:1). Never text on light */
+  --color-on-primary: #ffffff;
+  --color-accent: #0059ab;
+  --color-brand-sky: #65c3ff;
 
   /* Call to action (Donate / Partner) */
-  --color-cta: #e9a93a; /* saffron. Fills only: as text on light backgrounds it fails contrast */
-  --color-cta-hover: #f0bc5e;
-  --color-on-cta: #0b2545; /* navy on saffron: 7.5:1 */
+  --color-cta: #ff872d; /* orange. Fills only: as text on light backgrounds it fails contrast */
+  --color-cta-hover: #ff9f50;
+  --color-on-cta: #052650;
 
   /* Status */
-  --color-alert: #9a3412; /* urgent appeal banner background; white text 7.3:1 */
+  --color-alert: #9a3412;
 
   /* Fonts (loaded in src/styles/fonts.ts) */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -48,7 +58,7 @@
   --text-display-sm--line-height: 1.25;
 
   /* Layout */
-  --container-site: 76rem; /* max content width (1216px) */
+  --container-site: 81rem; /* max content width (1216px) */
 }
 
 @layer base {

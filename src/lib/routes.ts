@@ -12,6 +12,11 @@ export const staticRoutes = [
   "/donate",
   "/contact",
   "/faq",
+  "/get-help",
+  "/zakat-calculator",
+  "/impact",
+  "/volunteer",
+  "/healthcare-professionals",
   "/privacy",
   "/accessibility",
 ] as const;

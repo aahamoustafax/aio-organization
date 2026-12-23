@@ -9,8 +9,7 @@ import { getSite } from "@/lib/content";
  * Social share preview (1200×630) used by every page unless a page defines its own: navy card
  * with the emblem, the name and tagline. Generated at build time.
  */
-export const alt =
-  "Azan International Organization: bridging the gap, supporting healthcare, changing lives";
+export const alt = "Azan International Organization: Supporting Communities. Delivering Hope.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -34,7 +33,7 @@ export default async function OpenGraphImage() {
         flexDirection: "column",
         justifyContent: "space-between",
         padding: "72px 80px",
-        background: "#0b2545",
+        background: "#052650",
         color: "#ffffff",
         fontFamily: "Inter",
       }}
@@ -48,7 +47,7 @@ export default async function OpenGraphImage() {
 
       <div style={{ display: "flex", flexDirection: "column", gap: 28 }}>
         <div style={{ fontFamily: "Fraunces", fontSize: 72, lineHeight: 1.05, maxWidth: 950 }}>
-          Bridging the gap. Supporting healthcare. Changing lives.
+          {site.tagline}
         </div>
         <div
           style={{
@@ -56,7 +55,7 @@ export default async function OpenGraphImage() {
             width: 140,
             height: 6,
             borderRadius: 3,
-            background: "linear-gradient(90deg, #4a9fd8, #e9a93a)",
+            background: "linear-gradient(90deg, #65c3ff, #ff852a)",
           }}
         />
       </div>
@@ -65,7 +64,7 @@ export default async function OpenGraphImage() {
         style={{
           display: "flex",
           fontSize: 26,
-          color: "#4a9fd8",
+          color: "#65c3ff",
           letterSpacing: 2,
           textTransform: "uppercase",
         }}

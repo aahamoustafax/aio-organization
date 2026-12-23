@@ -145,7 +145,7 @@ export type DonationBoxContent = {
 };
 
 /** Opening copy of a page: shown in its PageHeader and used for its metadata. */
-export type PageIntro = { eyebrow: string; title: string; lead: string };
+export type PageIntro = { photo?: string; eyebrow: string; title: string; lead: string };
 
 /** A card in a grid: optional link (site path without the language). */
 export type CardItem = {
@@ -168,6 +168,12 @@ export type ProseSection = { heading: string; paragraphs: string[] };
 
 /** Content of every standalone page, by route. */
 export type SitePages = {
+  help: { intro: PageIntro };
+  zakat: { intro: PageIntro };
+  impact: { intro: PageIntro };
+  volunteer: { intro: PageIntro };
+  professionals: { intro: PageIntro };
+
   about: {
     intro: PageIntro;
     story: { eyebrow: string; title: string };

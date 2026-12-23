@@ -5,8 +5,50 @@ import type { SitePages } from "./types";
  * Only state facts the foundation has confirmed; anything pending is worded as such.
  */
 export const pages: SitePages = {
+  help: {
+    intro: {
+      photo: "/images/care.webp",
+      eyebrow: "Get Help",
+      title: "How can we help?",
+      lead: "Start a conversation about medical, food or family support in Afghanistan. Choose English, Dari or Pashto below.",
+    },
+  },
+  zakat: {
+    intro: {
+      photo: "/images/supplies.webp",
+      eyebrow: "Giving",
+      title: "Zakat Calculator",
+      lead: "Estimate your annual Zakat in Canadian dollars. Your amounts stay on this device and are cleared when you reset the calculator.",
+    },
+  },
+  impact: {
+    intro: {
+      photo: "/images/volunteers.webp",
+      eyebrow: "Our Impact",
+      title: "2027 Annual Project Plan",
+      lead: "These are proposed milestones for January to December 2027. Timing depends on funding, partners, capacity and approvals.",
+    },
+  },
+  volunteer: {
+    intro: {
+      photo: "/images/supplies.webp",
+      eyebrow: "Volunteer",
+      title: "GTA Volunteers Network",
+      lead: "Give your time, skills or local knowledge from the Greater Toronto Area. Start with a role that fits your schedule.",
+    },
+  },
+  professionals: {
+    intro: {
+      photo: "/images/volunteers.webp",
+      eyebrow: "Healthcare",
+      title: "Healthcare Professionals",
+      lead: "Share clinical experience, find a mentor or express interest in future professional training.",
+    },
+  },
+
   about: {
     intro: {
+      photo: "/images/hope.webp",
       eyebrow: "About us",
       title: "Who we are",
       lead: "An independent non-profit humanitarian initiative established in 2020 and based in Hamilton, Ontario, with a primary focus on Afghanistan.",
@@ -72,9 +114,10 @@ export const pages: SitePages = {
 
   ourWork: {
     intro: {
+      photo: "/images/care.webp",
       eyebrow: "Our services",
-      title: "Healthcare in Afghanistan",
-      lead: "Four services: medical equipment and supplies, life-saving care and emergency aid, medical education, and food aid.",
+      title: "Healthcare and food aid in Afghanistan",
+      lead: "Explore medical support, emergency care, professional training and food assistance for families and children.",
     },
     story: {
       eyebrow: "Why it matters",
@@ -91,15 +134,16 @@ export const pages: SitePages = {
     },
     cta: {
       title: "Donate supplies or fund a shipment",
-      body: "Have equipment or supplies to give, or want to cover the cost of medicines and shipping? Get in touch and we'll arrange it.",
+      body: "Have equipment or supplies to give, or want to cover the cost of medicines and shipping? Contact us to discuss needs, safety and transport before sending anything.",
       action: { label: "Contact us", href: "/contact" },
     },
   },
 
   partner: {
     intro: {
+      photo: "/images/volunteers.webp",
       eyebrow: "Partner with us",
-      title: "Partner with a foundation built for lasting impact",
+      title: "Partner with AIO",
       lead: "AIO works with institutions, companies, diplomatic missions, suppliers and healthcare organizations to get medicines and medical supplies to people in need, with a focus on Afghanistan.",
     },
     why: {
@@ -186,6 +230,7 @@ export const pages: SitePages = {
 
   getInvolved: {
     intro: {
+      photo: "/images/volunteers.webp",
       eyebrow: "Get involved",
       title: "There's a place for you in this work",
       lead: "Donate supplies, fund medicines, volunteer or partner with us. Every role helps get medical care to people who need it.",
@@ -210,8 +255,8 @@ export const pages: SitePages = {
         {
           title: "Volunteer",
           description: "Help with packing, documentation, logistics or outreach.",
-          href: "/contact",
-          linkLabel: "Contact us to volunteer",
+          href: "/volunteer",
+          linkLabel: "Join the GTA Volunteers Network",
         },
         {
           title: "Partner or sponsor",
@@ -250,8 +295,9 @@ export const pages: SitePages = {
 
   donate: {
     intro: {
+      photo: "/images/children.webp",
       eyebrow: "Donate",
-      title: "Donations opening soon",
+      title: "Plan a gift",
       lead: "We're getting online giving ready. In the meantime, if you'd like to give supplies or support a program, please get in touch.",
     },
     receipts: {
@@ -267,6 +313,7 @@ export const pages: SitePages = {
 
   contact: {
     intro: {
+      photo: "/images/care.webp",
       eyebrow: "Contact",
       title: "Get in touch",
       lead: "We'd love to hear from you, whether you want to donate, supply, volunteer or partner with us.",
@@ -318,6 +365,21 @@ export const pages: SitePages = {
           "Only where the applicable laws and regulations permit. We will not knowingly accept or distribute expired medicines or medical supplies.",
       },
       {
+        question: "How do I ask for support?",
+        answer:
+          "Choose Get Help and select medical, food or family assistance. Use an alias if you prefer, and provide an email address where it is safe to reach you. Please keep medical documents private. Availability depends on eligibility and local capacity.",
+      },
+      {
+        question: "Can I pay Zakat through this website?",
+        answer:
+          "The calculator gives a private estimate. Online payment is unavailable. Please confirm any Zakat requirements with a trusted scholar and contact AIO about the intended use of a gift.",
+      },
+      {
+        question: "How can a doctor or medical student take part?",
+        answer:
+          "Open Healthcare Professionals under Get Involved to express interest in mentorship, training or teaching. Please wait for a secure verification channel before sharing credentials.",
+      },
+      {
         question: "What can I donate?",
         answer:
           "New or gently used medical equipment and supplies, such as diagnostic, laboratory, monitoring, rehabilitation and patient-care items. Medical items are assessed for safety and condition wherever reasonably practicable. Our work page lists what we seek.",
@@ -335,12 +397,12 @@ export const pages: SitePages = {
       {
         question: "How is my support used?",
         answer:
-          "Funds and donated items are to be used for the foundation's authorized purposes, with appropriate records and oversight.",
+          "Funds and donated items are to be used for AIO’s authorized purposes, with appropriate records and oversight.",
       },
       {
         question: "How can I volunteer?",
         answer:
-          "We welcome help with logistics, healthcare advice and outreach. Contact us and tell us how you'd like to help.",
+          "We welcome help with logistics, healthcare advice and outreach. Visit the GTA Volunteers Network to choose a role and register your interest.",
       },
       {
         question: "Where are you based?",
@@ -362,19 +424,19 @@ export const pages: SitePages = {
       title: "Privacy statement",
       lead: "How Azan International Organization collects, uses and protects your personal information.",
     },
-    updated: "November 2026",
+    updated: "December 2026",
     sections: [
       {
         heading: "What we collect",
         paragraphs: [
           "We only collect the information you choose to send us, for example your name, email address, phone number and message when you contact us about donating, volunteering or partnering.",
-          "This website does not require an account and does not collect payment information.",
+          "The Zakat calculator runs on your device. AIO does not receive these figures or collect card details here. If you send a giving enquiry, only the details in that message are shared.",
         ],
       },
       {
         heading: "How we use it",
         paragraphs: [
-          "We use your information to respond to you and to coordinate donations, volunteering or partnerships. We do not sell or rent personal information.",
+          "We use your information to respond to enquiries, coordinate volunteer roles and partnerships, discuss gifts or manage requests for updates. For support enquiries, share only a preferred name, safe contact and the general type of help. Never email medical or identity documents. We do not sell or rent personal information.",
         ],
       },
       {

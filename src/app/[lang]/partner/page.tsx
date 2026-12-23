@@ -1,3 +1,5 @@
+import { Enquiry } from "@/components/sections/Enquiry";
+import { Container } from "@/components/ui";
 import type { ResolvingMetadata } from "next";
 
 import { CardGrid, CtaBand, PageHeader } from "@/components/sections";
@@ -23,6 +25,9 @@ export default async function PartnerPage() {
         breadcrumb={breadcrumb(dict, locale, [{ label: page.intro.eyebrow }])}
         {...page.intro}
       />
+      <Container>
+        <Enquiry kind="partner" />
+      </Container>
       <CardGrid id="why" columns={4} {...page.why} />
       <CardGrid
         id="ways"

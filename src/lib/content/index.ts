@@ -36,3 +36,6 @@ export async function getWork(): Promise<Work> {
 export async function getPage<K extends PageKey>(key: K): Promise<SitePages[K]> {
   return pages[key];
 }
+
+export { campaign } from "@/content/campaign";
+export { pathways, assistance, plan } from "@/content/community";

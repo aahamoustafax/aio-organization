@@ -5,12 +5,17 @@ import { expectNoSeriousA11yViolations } from "./a11y";
 const pages = [
   { path: "/en/about", title: "Who we are" },
   { path: "/en/about/governance", title: "Transparency is part of the work" },
-  { path: "/en/our-work", title: "Healthcare in Afghanistan" },
-  { path: "/en/partner", title: "Partner with a foundation built for lasting impact" },
+  { path: "/en/our-work", title: "Healthcare and food aid in Afghanistan" },
+  { path: "/en/partner", title: "Partner with AIO" },
   { path: "/en/get-involved", title: "There's a place for you in this work" },
-  { path: "/en/donate", title: "Donations opening soon" },
+  { path: "/en/donate", title: "Plan a gift" },
   { path: "/en/contact", title: "Get in touch" },
   { path: "/en/faq", title: "Frequently asked questions" },
+  { path: "/en/get-help", title: "How can we help?" },
+  { path: "/en/volunteer", title: "GTA Volunteers Network" },
+  { path: "/en/healthcare-professionals", title: "Healthcare Professionals" },
+  { path: "/en/impact", title: "2027 Annual Project Plan" },
+  { path: "/en/zakat-calculator", title: "Zakat Calculator" },
   { path: "/en/privacy", title: "Privacy statement" },
   { path: "/en/accessibility", title: "Accessibility statement" },
 ];
@@ -41,19 +46,19 @@ test.describe("standalone pages", () => {
     }
   });
 
-  test("contact page offers email, phone and the location, and no form", async ({ page }) => {
+  test("contact page offers email, phone and the location, and a contact form", async ({
+    page,
+  }) => {
     await page.goto("/en/contact");
     await expect(page.getByText("Hamilton, Ontario, Canada", { exact: true })).toBeVisible();
-    await expect(page.getByRole("form")).toHaveCount(0);
-    await expect(page.getByRole("textbox")).toHaveCount(0);
-    await expect(page.getByRole("link", { name: "info@azaninternational.org" })).toHaveAttribute(
-      "href",
-      "mailto:info@azaninternational.org",
-    );
-    await expect(page.getByRole("link", { name: "+1 365 323 6555" })).toHaveAttribute(
-      "href",
-      "tel:+13653236555",
-    );
+    await expect(page.locator("main form")).toBeVisible();
+    await expect(page.getByRole("textbox")).toHaveCount(2);
+    await expect(
+      page.locator("main").getByRole("link", { name: "info@azaninternational.org" }),
+    ).toHaveAttribute("href", "mailto:info@azaninternational.org");
+    await expect(
+      page.locator("main").getByRole("link", { name: "+1 365 323 6555" }),
+    ).toHaveAttribute("href", "tel:+13653236555");
   });
 
   test("FAQ answers open and close", async ({ page }) => {

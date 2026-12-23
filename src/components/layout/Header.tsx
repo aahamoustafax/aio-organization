@@ -1,6 +1,7 @@
 import Link from "next/link";
 
-import { AlertBanner, ButtonLink, Container, Logo } from "@/components/ui";
+import { Mark } from "@/components/sections/Mark";
+import { AlertBanner, Container, Logo } from "@/components/ui";
 import type { Site } from "@/content/types";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Navigation } from "@/lib/navigation";
@@ -20,10 +21,36 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
   return (
     <>
       {site.alert && <AlertBanner label={dict.site.announcement} {...site.alert} />}
-      {/* Frosted glass: content scrolling underneath shows through, softly blurred. Measured: scrolling
-          stays at 60fps with it (2026-10-07). */}
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
-        <Container className="flex h-24 items-center justify-between gap-4">
+      <div className="aio-top">
+        <Container>
+          <div>
+            {site.email && (
+              <a href={`mailto:${site.email}`}>
+                <Mark name="mail" size={16} />
+                {site.email}
+              </a>
+            )}
+            {site.phone && (
+              <a href={`tel:${site.phone.replace(/[^+\d]/g, "")}`}>
+                <Mark name="phone" size={15} />
+                {site.phone}
+              </a>
+            )}
+          </div>
+          <div>
+            <Link href={homeHref + "/volunteer"}>
+              <Mark name="people" size={16} />
+              {dict.nav.volunteer}
+            </Link>
+            <Link href={homeHref + "/zakat-calculator"}>
+              <Mark name="calc" size={16} />
+              {dict.nav.zakat}
+            </Link>
+          </div>
+        </Container>
+      </div>
+      <header className="aio-head sticky top-0 z-40 bg-surface">
+        <Container className="flex items-center justify-between gap-2">
           <Link href={homeHref} className="shrink-0 rounded-lg">
             <Logo name={site.name} />
           </Link>
@@ -31,17 +58,10 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
           <DesktopNav label={dict.nav.label} items={navigation.main} />
 
           <div className="flex items-center gap-2">
-            {/* Visibility lives on wrappers: primitives own their display style (see src/lib/cn.ts). */}
-            <div className="hidden xl:block">
-              <ButtonLink href={navigation.partner.href} variant="outline" className="text-primary">
-                {navigation.partner.label}
-              </ButtonLink>
-            </div>
-            <div className="hidden sm:block">
-              <ButtonLink href={navigation.donate.href} variant="cta">
-                {navigation.donate.label}
-              </ButtonLink>
-            </div>
+            <Link className="aio-button" href={navigation.donate.href}>
+              <Mark name="heart" size={19} />
+              {navigation.donate.label}
+            </Link>
             <MobileNav
               navigation={navigation}
               siteName={site.name}

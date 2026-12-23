@@ -41,11 +41,13 @@ export async function sendContactMessage(
   // get no signal to adapt to, but send nothing.
   const startedAt = Number(formData.get("startedAt"));
   const tooFast = !startedAt || Date.now() - startedAt < MIN_FILL_TIME_MS;
-  if (formData.get("website") || tooFast) {
+  if (formData.get("website")) {
     console.info("[contact] Dropped likely spam submission");
     return { status: "success" };
   }
 
+  if (tooFast || formData.get("consent") !== "on")
+    return { status: "error", formError: "sendFailed", values: raw };
   const parsed = contactSchema.safeParse(raw);
   if (!parsed.success) {
     const fieldErrors: Partial<Record<ContactField, string>> = {};

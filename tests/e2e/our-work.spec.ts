@@ -13,11 +13,11 @@ const removedPaths = [
 ];
 
 test.describe("our work", () => {
-  test("lists the four services as closed panels", async ({ page }) => {
+  test("lists the five services as closed panels", async ({ page }) => {
     const response = await page.goto("/en/our-work");
     expect(response?.status()).toBe(200);
     const programs = page.getByRole("region", { name: "Our services" });
-    await expect(programs.locator("details")).toHaveCount(4);
+    await expect(programs.locator("details")).toHaveCount(5);
     await expect(programs.locator("details[open]")).toHaveCount(0);
     await expect(programs.getByText("Coming soon")).toHaveCount(0);
     await expect(page.getByText("Kids Essentials Bank")).toHaveCount(0);

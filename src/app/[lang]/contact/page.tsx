@@ -1,3 +1,5 @@
+import { Enquiry } from "@/components/sections/Enquiry";
+import { Container } from "@/components/ui";
 import type { ResolvingMetadata } from "next";
 
 import { CardGrid, ContactPanel, PageHeader } from "@/components/sections";
@@ -8,10 +10,6 @@ import { breadcrumb, pageMetadata } from "@/lib/pageHelpers";
 export const generateMetadata = (_props: unknown, parent: ResolvingMetadata) =>
   pageMetadata("contact", "/contact", parent);
 
-/**
- * Contact details and common reasons to get in touch. The contact form (ContactForm, ADR 0005) is
- * switched off until email sending is set up; its code is kept for then.
- */
 export default async function ContactPage() {
   const [page, site, dict, locale] = await Promise.all([
     getPage("contact"),
@@ -42,6 +40,9 @@ export default async function ContactPage() {
         {...page.intro}
       />
       <ContactPanel title={dict.contact.detailsTitle} methods={methods} />
+      <Container>
+        <Enquiry kind="contact" />
+      </Container>
       <CardGrid id="reasons" tone="muted" columns={4} {...page.reasons} />
     </>
   );
