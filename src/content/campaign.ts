@@ -1,4 +1,4 @@
-import teaching from "./images/program-medical-education.jpg";
+import teaching from "../../public/images/ultrasound.webp";
 import relief from "./images/program-humanitarian-assistance.jpg";
 
 export const campaign = {

@@ -52,3 +52,18 @@ test("Zakat uses the selected threshold and clears all amounts", async ({ page }
   await page.getByRole("button", { name: "Clear all amounts" }).click();
   await expect(page.locator("output")).toHaveText("—");
 });
+
+test("community ribbon can be paused and respects reduced motion", async ({ page }) => {
+  await page.goto("/en");
+  const ribbon = page.getByRole("complementary", { name: "AIO in action" });
+  await ribbon.getByRole("button", { name: "Pause community updates" }).click();
+  await expect(ribbon.locator(".ribbon-track")).toHaveCSS("animation-play-state", "paused");
+  await ribbon.getByRole("button", { name: "Play community updates" }).click();
+  await expect(ribbon.locator(".ribbon-track")).toHaveCSS("animation-play-state", "running");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await expect(ribbon.locator(".ribbon-track")).toHaveCSS("animation-name", "none");
+});
+test("an invalid return never confirms a donation", async ({ page }) => {
+  await page.goto("/en/donate/return?session_id=invalid");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Payment not confirmed");
+});

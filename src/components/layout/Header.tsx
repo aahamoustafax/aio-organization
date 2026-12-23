@@ -1,3 +1,4 @@
+import { CommunityRibbon } from "@/components/motion/CommunityRibbon";
 import Link from "next/link";
 
 import { Mark } from "@/components/sections/Mark";
@@ -49,6 +50,7 @@ export function Header({ site, navigation, homeHref, dict }: HeaderProps) {
           </div>
         </Container>
       </div>
+      <CommunityRibbon labels={dict.ribbon} plan={homeHref + "/impact"} />
       <header className="aio-head sticky top-0 z-40 bg-surface">
         <Container className="flex items-center justify-between gap-2">
           <Link href={homeHref} className="shrink-0 rounded-lg">

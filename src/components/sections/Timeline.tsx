@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
@@ -16,7 +17,20 @@ export function Timeline({ locale, dict }: { locale: Locale; dict: Dictionary })
         </section>
       ))}
       <section id="events">
-        <h2>{plan.events}</h2>
+        <div>
+          <h2>{plan.events}</h2>
+          <figure>
+            <div className="archive-picture">
+              <Image
+                src="/images/workshop.webp"
+                fill
+                sizes="(min-width:850px) 355px, 90vw"
+                alt=""
+              />
+            </div>
+            <figcaption className="mt-2 text-sm text-muted">{plan.archive}</figcaption>
+          </figure>
+        </div>
         <div>
           <p>{plan.notice}</p>
           <Link className="text-link" href={localePath(locale, "/volunteer")}>

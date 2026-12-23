@@ -31,7 +31,7 @@ export const pages: SitePages = {
   },
   volunteer: {
     intro: {
-      photo: "/images/supplies.webp",
+      photo: "/images/packing.webp",
       eyebrow: "Volunteer",
       title: "GTA Volunteers Network",
       lead: "Give your time, skills or local knowledge from the Greater Toronto Area. Start with a role that fits your schedule.",
@@ -39,7 +39,7 @@ export const pages: SitePages = {
   },
   professionals: {
     intro: {
-      photo: "/images/volunteers.webp",
+      photo: "/images/ultrasound.webp",
       eyebrow: "Healthcare",
       title: "Healthcare Professionals",
       lead: "Share clinical experience, find a mentor or express interest in future professional training.",
@@ -141,7 +141,7 @@ export const pages: SitePages = {
 
   partner: {
     intro: {
-      photo: "/images/volunteers.webp",
+      photo: "/images/community.webp",
       eyebrow: "Partner with us",
       title: "Partner with AIO",
       lead: "AIO works with institutions, companies, diplomatic missions, suppliers and healthcare organizations to get medicines and medical supplies to people in need, with a focus on Afghanistan.",
@@ -230,7 +230,7 @@ export const pages: SitePages = {
 
   getInvolved: {
     intro: {
-      photo: "/images/volunteers.webp",
+      photo: "/images/packing.webp",
       eyebrow: "Get involved",
       title: "There's a place for you in this work",
       lead: "Donate supplies, fund medicines, volunteer or partner with us. Every role helps get medical care to people who need it.",
@@ -298,7 +298,7 @@ export const pages: SitePages = {
       photo: "/images/children.webp",
       eyebrow: "Donate",
       title: "Plan a gift",
-      lead: "We're getting online giving ready. In the meantime, if you'd like to give supplies or support a program, please get in touch.",
+      lead: "Choose a program and a gift amount in Canadian dollars. You can also offer equipment or discuss a dedicated gift with our team.",
     },
     receipts: {
       title: "About tax receipts",
@@ -372,7 +372,7 @@ export const pages: SitePages = {
       {
         question: "Can I pay Zakat through this website?",
         answer:
-          "The calculator gives a private estimate. Online payment is unavailable. Please confirm any Zakat requirements with a trusted scholar and contact AIO about the intended use of a gift.",
+          "The calculator gives a private estimate. AIO does not currently offer a dedicated Zakat fund. Please confirm any Zakat requirements with a trusted scholar and contact AIO about the intended use of a gift.",
       },
       {
         question: "How can a doctor or medical student take part?",
@@ -430,7 +430,7 @@ export const pages: SitePages = {
         heading: "What we collect",
         paragraphs: [
           "We only collect the information you choose to send us, for example your name, email address, phone number and message when you contact us about donating, volunteering or partnering.",
-          "The Zakat calculator runs on your device. AIO does not receive these figures or collect card details here. If you send a giving enquiry, only the details in that message are shared.",
+          "The Zakat calculator runs on your device. AIO does not receive these figures or collect card details here. If you send a giving enquiry, only the details in that message are shared. When online giving is enabled, Stripe handles checkout and shares payment and donor details with AIO for administration and reconciliation.",
         ],
       },
       {

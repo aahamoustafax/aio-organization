@@ -1,3 +1,4 @@
+import { checkoutMode } from "@/lib/donations/stripe";
 import Link from "next/link";
 import type { ResolvingMetadata } from "next";
 
@@ -13,7 +14,6 @@ import { breadcrumb, pageMetadata } from "@/lib/pageHelpers";
 export const generateMetadata = (_props: unknown, parent: ResolvingMetadata) =>
   pageMetadata("donate", "/donate", parent);
 
-/** "Donations opening soon". Online giving arrives after registration (ADR 0004). */
 export default async function DonatePage() {
   const site = await getSite();
   const [page, dict, locale] = await Promise.all([getPage("donate"), getDictionary(), getLocale()]);
@@ -25,7 +25,9 @@ export default async function DonatePage() {
         {...page.intro}
       />
       <Container className="pt-16 pb-4 sm:pt-20">
-        {site.email && <GiftPlanner inline copy={dict.giving} email={site.email} />}
+        {site.email && (
+          <GiftPlanner mode={checkoutMode()} inline copy={dict.giving} email={site.email} />
+        )}
         <div className="mb-10 flex flex-wrap gap-6">
           <Link className="text-link" href={localePath(locale, "/zakat-calculator")}>
             {dict.nav.zakat}

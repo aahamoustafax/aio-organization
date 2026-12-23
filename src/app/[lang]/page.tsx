@@ -1,3 +1,4 @@
+import { checkoutMode } from "@/lib/donations/stripe";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -25,7 +26,9 @@ export default async function HomePage() {
           dots: ui.dots,
         }}
       />
-      <Container>{site.email && <GiftPlanner copy={dict.giving} email={site.email} />}</Container>
+      <Container>
+        {site.email && <GiftPlanner mode={checkoutMode()} copy={dict.giving} email={site.email} />}
+      </Container>
       <section className="programs" aria-labelledby="program-title">
         <Container>
           <div className="section-heading">
@@ -80,12 +83,7 @@ export default async function HomePage() {
       <section className="invite">
         <Container>
           <div className="frame">
-            <Image
-              src="/images/volunteers.webp"
-              fill
-              sizes="(min-width: 900px) 600px,100vw"
-              alt=""
-            />
+            <Image src="/images/packing.webp" fill sizes="(min-width: 900px) 600px,100vw" alt="" />
           </div>
           <div>
             <span className="kicker">{c.team}</span>

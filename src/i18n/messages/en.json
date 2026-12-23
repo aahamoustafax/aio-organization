@@ -133,7 +133,22 @@
     ],
     "policy": "General gifts give AIO flexibility. AIO must confirm any program restriction before accepting a gift.",
     "annual": "Total over 12 months",
-    "helper": "Giving enquiry only. No payment will be taken."
+    "helper": "Giving enquiry only. No payment will be taken.",
+    "secure": "Continue to Stripe",
+    "busy": "Opening secure checkout…",
+    "failed": "Checkout could not open. Please try again or contact AIO.",
+    "live": "You’ll review your gift on Stripe before you pay. AIO does not issue official charitable tax receipts.",
+    "monthlyNotice": "Your card will be charged this amount each month until cancelled. Email AIO to change or cancel your gift.",
+    "sandbox": "Test checkout only. Use Stripe test cards. No funds will be collected.",
+    "paid": "Thank you for your gift",
+    "pending": "Payment not confirmed",
+    "paidNote": "Stripe confirmed your payment. Please keep the payment confirmation for your records. It is not an official charitable tax receipt.",
+    "pendingNote": "We could not verify a completed payment. Check with AIO before trying again to avoid a duplicate gift.",
+    "testResult": "Test payment confirmed",
+    "liveHelp": "Checkout is hosted by Stripe. Enter payment details there only.",
+    "livePolicy": "Your selection tells AIO which program you prefer. Contact us before donating if you require a binding restriction.",
+    "amountLimit": "For larger gifts, contact AIO directly.",
+    "purpose": "Supporting healthcare, medical education and humanitarian food assistance for underserved communities in Afghanistan."
   },
   "campaign": {
     "dots": "Featured appeals",
@@ -142,7 +157,7 @@
     "volunteer": "Join the network",
     "partner": "Partner with AIO",
     "plan": "Explore the 2027 plan",
-    "images": "Campaign images are AI illustrations, not records of aid delivered.",
+    "images": "Community archive photographs appear alongside AI illustrations and adaptations. Images illustrate our programs and do not document 2027 results.",
     "apply": "Request support",
     "join": "Register interest",
     "more": "More ways to help",
@@ -192,5 +207,18 @@
     "edit": "Edit enquiry",
     "consent": "I agree that AIO can use these details to review my enquiry and contact me about it.",
     "code": "I will respect confidentiality, safeguarding and the volunteer guidelines above."
+  },
+  "ribbon": {
+    "name": "AIO in action",
+    "pause": "Pause community updates",
+    "play": "Play community updates",
+    "lines": [
+      "Connecting Canadian donors with healthcare needs in Afghanistan",
+      "Organizing food drives for families facing hunger",
+      "Helping clinics access essential medical equipment",
+      "Bringing GTA volunteers together to sort supplies",
+      "Connecting health professionals for training and mentorship",
+      "Planning food support for households with children"
+    ]
   }
 }
