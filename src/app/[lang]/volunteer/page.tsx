@@ -21,7 +21,7 @@ export default async function Page() {
         breadcrumb={breadcrumb(dict, locale, [{ label: page.intro.title }])}
         {...page.intro}
         eyebrow={b.pilot}
-        meta={<BankLinks keys={["register", "assistance", "organizations", "account"]} />}
+        meta={<BankLinks keys={["register", "account"]} />}
       />
       <Container className="bank">
         <h2>{b.intro}</h2>

@@ -33,7 +33,7 @@ export function Tracker({
         <p>{body}</p>
       </div>
       <Link className="text-link" href={governance}>
-        {c.reports} ↗
+        {c.reports}
       </Link>
     </div>
   );

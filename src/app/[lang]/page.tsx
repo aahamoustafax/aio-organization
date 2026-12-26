@@ -42,10 +42,12 @@ export default async function HomePage() {
               volunteerPath: path("/volunteer"),
             },
           }}
-        />
+        >
+          <HealthFeatures />
+          <CommunityPhotos photos={slides} copy={dict.stories} />
+          <VolunteerFeature />
+        </GiftPlanner>
       )}
-      <HealthFeatures />
-      <CommunityPhotos photos={slides} copy={dict.stories} />
       <section className="programs" aria-labelledby="program-title">
         <Container>
           <div className="section-heading">
@@ -98,7 +100,7 @@ export default async function HomePage() {
         </Container>
       </section>
       {site.email && <Kindness wishes={messages} copy={dict.stories} email={site.email} />}
-      <VolunteerFeature />
+
       <section className="priorities" id="progress">
         <Container>
           <span className="kicker">{nav.impact}</span>

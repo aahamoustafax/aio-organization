@@ -111,7 +111,7 @@ export function GiftImpact({
             <p>{c.budgetNote}</p>
           </details>
           <button type="button" onClick={focusGift} className="aio-button">
-            {c.apply} {data ? money(data.gift) : ""} →
+            {c.apply} {data ? money(data.gift) : ""}
           </button>
           <small>{c.illustration}</small>
         </div>
@@ -149,7 +149,7 @@ export function GiftImpact({
               focusGift();
             }}
           >
-            {c.chooseMonthly} →
+            {c.chooseMonthly}
           </button>
         </div>
       </section>

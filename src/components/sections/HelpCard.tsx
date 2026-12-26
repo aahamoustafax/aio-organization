@@ -41,7 +41,7 @@ export function HelpCard({ title, options, note, action, secondaryAction }: Help
           href={secondaryAction.href}
           className="text-sm font-semibold text-accent underline-offset-4 hover:underline"
         >
-          {secondaryAction.label} →
+          {secondaryAction.label}
         </Link>
       </p>
     </div>

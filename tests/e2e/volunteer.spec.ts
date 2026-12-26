@@ -43,3 +43,29 @@ test("Arabic Volunteer Bank links stay in the selected language", async ({ page 
   await expect(page.locator(".bank-cards a")).toHaveCount(13);
   await expect(page.locator(".bank-cards a:not([href^='/ar/volunteer/'])")).toHaveCount(0);
 });
+test("volunteer choices are concise and the portraits work without automatic motion", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/en");
+  const bank = page.locator("#hamilton");
+  await expect(bank.locator("a")).toHaveCount(2);
+  await expect(bank).not.toContainText("↗");
+  await expect(bank.locator("a").first()).toHaveAttribute("href", "/en/volunteer/register");
+  await expect(bank.locator("a").last()).toHaveAttribute("href", "/en/volunteer");
+  const deck = page.locator("#medical-services");
+  await expect(deck.locator(".portrait")).toHaveCount(3);
+  await expect(deck.locator(".portrait-controls button")).toHaveAccessibleName(
+    "Play photo stories",
+  );
+  await deck.locator(".portrait").nth(1).focus();
+  await page.keyboard.press("Enter");
+  await expect(deck.locator(".portrait-controls a")).toHaveAttribute(
+    "href",
+    "/en/our-work#medical-education",
+  );
+  await deck.locator(".portrait-controls button").click();
+  await expect(deck.locator(".portrait-controls button")).toHaveAccessibleName(
+    "Pause photo stories",
+  );
+});

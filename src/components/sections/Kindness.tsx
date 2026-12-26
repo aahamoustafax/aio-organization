@@ -68,7 +68,7 @@ export function Kindness({
           />
           <div className="story-actions">
             <button type="button" className="aio-button" onClick={save}>
-              {c.download} ↓
+              {c.download}
             </button>
             <a
               className="text-link"

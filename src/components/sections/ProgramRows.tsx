@@ -57,7 +57,7 @@ export function ProgramRows({ eyebrow, title, lead, programs, labels }: ProgramR
                   className="mt-6 inline-block font-semibold text-accent underline-offset-4 hover:underline"
                 >
                   {labels.learnMore}
-                  <span className="sr-only">: {program.title}</span> →
+                  <span className="sr-only">: {program.title}</span>
                 </Link>
               </div>
             </Reveal>

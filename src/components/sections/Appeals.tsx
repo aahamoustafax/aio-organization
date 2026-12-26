@@ -58,11 +58,11 @@ export function Appeals({
               {labels.help}
             </Link>
             <Link className="aio-button join" href={labels.volunteerPath}>
-              {labels.volunteer} <span aria-hidden="true">↗</span>
+              {labels.volunteer}
             </Link>
           </div>
           <div className="film-info">
-            <a href="#estimate">{copy.showImpact} ↓</a>
+            <a href="#estimate">{copy.showImpact}</a>
           </div>
         </div>
         {children}

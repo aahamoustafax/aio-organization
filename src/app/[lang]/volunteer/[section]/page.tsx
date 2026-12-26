@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { PageHeader } from "@/components/sections";
-import { BankLinks } from "@/components/sections/BankFeatures";
+import Link from "next/link";
 import { BankContact, BankDetails } from "@/components/sections/Bank";
 import { Container } from "@/components/ui";
 import { getDictionary, getLocale, localized } from "@/i18n/dictionaries";
@@ -62,7 +62,9 @@ export default async function Page(props: Props) {
           <BankDetails id={id} />
         </Suspense>
         <BankContact />
-        <BankLinks keys={sections.filter((s) => s !== id)} />
+        <Link href={localePath(locale, "/volunteer")} className="text-link">
+          {b.title}
+        </Link>
       </Container>
     </>
   );

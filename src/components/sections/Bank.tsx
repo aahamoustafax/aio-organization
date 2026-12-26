@@ -192,7 +192,7 @@ export async function BankDetails({ id }: { id: SectionKey }) {
   const lang = await getLocale();
   const link = (s: SectionKey) => (
     <Link className="text-link" href={localePath(lang, "/volunteer/" + s)}>
-      {c.paths[s][0]} →
+      {c.paths[s][0]}
     </Link>
   );
   if (id === "policies")
@@ -270,7 +270,7 @@ export async function BankDetails({ id }: { id: SectionKey }) {
     <div className="bank-notice">
       <p>{b.offline}</p>
       <a className="text-link" href="#bank-contact">
-        {l.contact} ↓
+        {l.contact}
       </a>
     </div>
   ) : !user && id !== "verify" ? (

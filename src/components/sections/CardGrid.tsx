@@ -64,7 +64,7 @@ export function CardGrid({
                     href={item.href}
                     className="mt-auto pt-6 font-semibold text-accent underline-offset-4 hover:underline"
                   >
-                    {item.linkLabel} →
+                    {item.linkLabel}
                   </Link>
                 )}
               </Card>

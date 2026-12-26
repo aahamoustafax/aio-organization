@@ -13,10 +13,12 @@ export function GiftPlanner({
   copy,
   email,
   frame,
+  children,
   mode,
 }: {
   copy: Dictionary["giving"];
   email: string;
+  children?: React.ReactNode;
   frame?: {
     slide: Campaign["slides"][number];
     labels: {
@@ -217,7 +219,6 @@ export function GiftPlanner({
         <button type="submit" className="aio-button">
           <Mark name="heart" size={18} />
           {copy.button}
-          <span aria-hidden="true">→</span>
         </button>
         <small>{enabled ? copy.liveHelp : monthly ? copy.notice : copy.helper}</small>
       </form>
@@ -284,7 +285,7 @@ export function GiftPlanner({
                       : undefined
                   }
                 >
-                  {copy.publicLink} <bdi dir="ltr">{money(gift ?? 0)}</bdi> ↗
+                  {copy.publicLink} <bdi dir="ltr">{money(gift ?? 0)}</bdi>
                 </a>
                 <p>{copy.separate}</p>
               </>
@@ -327,6 +328,7 @@ export function GiftPlanner({
       <Appeals {...frame} copy={copy}>
         {form}
       </Appeals>
+      {children}
       <div className="give-width">{impact}</div>
     </>
   ) : (
