@@ -1,3 +1,4 @@
+import { DonationJourney } from "@/components/sections/Journey";
 import { checkoutMode } from "@/lib/donations/stripe";
 import Link from "next/link";
 import type { ResolvingMetadata } from "next";
@@ -47,6 +48,7 @@ export default async function DonatePage() {
         </Reveal>
       </Container>
 
+      <DonationJourney />
       <CtaBand
         {...page.cta}
         action={{ ...page.cta.action, href: localePath(locale, page.cta.action.href) }}

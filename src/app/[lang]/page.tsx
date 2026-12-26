@@ -1,3 +1,4 @@
+import { DonationJourney, Locations } from "@/components/sections/Journey";
 import { HealthFeatures, VolunteerFeature } from "@/components/sections/BankFeatures";
 import { checkoutMode } from "@/lib/donations/stripe";
 import type { Metadata } from "next";
@@ -44,8 +45,10 @@ export default async function HomePage() {
           }}
         >
           <HealthFeatures />
+          <Locations />
           <CommunityPhotos photos={slides} copy={dict.stories} />
           <VolunteerFeature />
+          <DonationJourney />
         </GiftPlanner>
       )}
       <section className="programs" aria-labelledby="program-title">

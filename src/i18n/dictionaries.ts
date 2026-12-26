@@ -4,6 +4,7 @@ import { lang } from "next/root-params";
 import { isLocale, type Locale } from "./config";
 import { cache } from "react";
 import en from "./messages/en.json";
+import journeyPhrases from "./journey.json";
 
 /** English is the source of truth: every other language must have the same keys. */
 export type Dictionary = typeof en;
@@ -32,7 +33,7 @@ const loaders: Record<Exclude<Locale, "en">, () => Promise<Sheet>> = {
   ur: async () => (await import("./translations/ur.json")).default,
 };
 const getPhrases = cache(async (locale: Locale): Promise<Sheet> =>
-  locale === "en" ? {} : loaders[locale](),
+  locale === "en" ? {} : { ...(await loaders[locale]()), ...journeyPhrases[locale] },
 );
 const fixed = new Set([
   "credit",

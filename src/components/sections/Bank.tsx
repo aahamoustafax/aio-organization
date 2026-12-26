@@ -1,3 +1,5 @@
+import { ServiceProgress } from "../forms/ServiceProgress";
+import { BankLinks } from "./BankFeatures";
 import Link from "next/link";
 import { getLocale, localized } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
@@ -293,7 +295,24 @@ export async function BankDetails({ id }: { id: SectionKey }) {
       </>
     );
   if (id === "account") {
-    if (!user) return alert;
+    if (!user)
+      return (
+        <>
+          {alert}
+          {!configured && (
+            <>
+              <ServiceProgress
+                levels={levels}
+                title={await localized("Your private preview")}
+                verified={await localized("Example hours")}
+                next={l.next}
+              />
+              <p>{b.award}</p>
+            </>
+          )}
+          <BankLinks grid keys={["register", "opportunities", "verify"]} />
+        </>
+      );
     const rows = await inbox(user).catch(() => null);
     return (
       <>
@@ -301,7 +320,7 @@ export async function BankDetails({ id }: { id: SectionKey }) {
           <strong>{user.email}</strong>
         </BankForm>
         {rows ? <Dashboard user={user} rows={rows} c={c} /> : <p role="alert">{l.failed}</p>}
-        {link("opportunities")}
+        <BankLinks grid keys={["register", "opportunities", "verify"]} />
       </>
     );
   }

@@ -42,3 +42,4 @@ export { campaign } from "@/content/campaign";
 export { pathways, assistance, plan } from "@/content/community";
 export { photos, wishes, tributes } from "@/content/collection";
 export * from "@/content/bank";
+export { journey } from "@/content/journey";

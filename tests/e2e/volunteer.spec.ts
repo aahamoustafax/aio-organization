@@ -3,7 +3,9 @@ test("home prioritizes two care sections and keeps the archive separate from lea
   page,
 }) => {
   await page.goto("/en");
-  await expect(page.locator("#medical-services + #home-care + #volunteer-gallery")).toHaveCount(1);
+  await expect(
+    page.locator("#medical-services + #home-care + #where-we-work + #volunteer-gallery"),
+  ).toHaveCount(1);
   await expect(page.locator(".photo-row figure")).toHaveCount(5);
   await expect(page.locator('main img[src*="founder-meeting"]')).toHaveCount(0);
   await expect(page.locator("footer")).toContainText(
@@ -68,4 +70,36 @@ test("volunteer choices are concise and the portraits work without automatic mot
   await expect(deck.locator(".portrait-controls button")).toHaveAccessibleName(
     "Pause photo stories",
   );
+});
+
+test("locations and donation steps work on the Arabic and English homepages", async ({ page }) => {
+  for (const locale of ["en", "ar"]) {
+    await page.goto("/" + locale);
+    const map = page.locator("#where-we-work");
+    await expect(map.locator("#place-focus a")).toHaveAttribute(
+      "href",
+      "/" + locale + "/volunteer",
+    );
+    await map.locator("button").last().click();
+    await expect(map.locator("#place-focus a")).toHaveAttribute("href", "/" + locale + "/impact");
+    await expect(map.locator("button").last()).toHaveAttribute("aria-pressed", "true");
+    const journey = page.locator("#donation-journey");
+    for (const n of [1, 2, 3, 0]) {
+      await journey.locator("summary").nth(n).click();
+      await expect(journey.locator("p").nth(n)).toBeVisible();
+      await expect(journey.locator("details[open]")).toHaveCount(1);
+      await expect(journey.locator("img").nth(n)).toHaveCSS("opacity", "1");
+    }
+    await expect(journey.locator("a")).toHaveAttribute("href", "#gift");
+  }
+});
+test("closed account preview calculates levels without creating hours", async ({ page }) => {
+  test.skip(process.env.AIO_BANK_OPEN === "true", "Live accounts use only verified hours");
+  await page.goto("/en/volunteer/account");
+  await expect(page.locator(".bank-notice")).toContainText("does not collect information");
+  await page.locator(".service-progress input").fill("25");
+  await expect(page.locator(".service-progress b")).toHaveText("Dedicated Volunteer");
+  await page.reload();
+  await expect(page.locator(".service-progress input")).toHaveValue("0");
+  await expect(page.locator("form.bank-form")).toHaveCount(0);
 });
