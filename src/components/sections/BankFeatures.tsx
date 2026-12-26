@@ -4,8 +4,8 @@ import Link from "next/link";
 import { Container } from "@/components/ui";
 import { getDictionary, getLocale, localized } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
-import { bank, paths, type SectionKey } from "@/lib/content";
-import { Mark } from "./Mark";
+import { bank, paths } from "@/lib/content";
+import { CategoryCard } from "./VolunteerCards";
 
 export async function HealthFeatures() {
   const lang = await getLocale();
@@ -66,53 +66,24 @@ export async function VolunteerFeature() {
   return (
     <section className="bank-band" id="hamilton">
       <Container>
-        <Image src="/images/harvest.webp" width={768} height={512} alt="" />
         <div>
           <span className="kicker">{b.pilot}</span>
           <h2>{b.title}</h2>
           <p>{b.welcome}</p>
-          <div className="bank-links">
-            <Link href={localePath(lang, "/volunteer/register")}>
-              <Mark name="heart" />
-              {list.register[0]}
-            </Link>
-            <Link href={localePath(lang, "/volunteer")}>
-              <Mark name="people" />
-              {campaign.more}
-            </Link>
-          </div>
+        </div>
+        <div className="bank-cards vol-preview">
+          <CategoryCard
+            item="register"
+            href={localePath(lang, "/volunteer/register")}
+            title={list.register[0]!}
+          />
+          <CategoryCard
+            item="opportunities"
+            href={localePath(lang, "/volunteer")}
+            title={campaign.more}
+          />
         </div>
       </Container>
     </section>
-  );
-}
-export async function BankLinks({ keys, grid = false }: { keys: SectionKey[]; grid?: boolean }) {
-  const lang = await getLocale(),
-    list = await localized(paths);
-  return (
-    <div className={grid ? "bank-cards" : "bank-links"}>
-      {keys.map((key, i) => (
-        <Link key={key} href={localePath(lang, "/volunteer/" + key)}>
-          {grid && (
-            <Mark
-              name={
-                key === "assistance"
-                  ? "hand"
-                  : key === "register"
-                    ? "heart"
-                    : key === "contact"
-                      ? "mail"
-                      : i % 2
-                        ? "people"
-                        : "pin"
-              }
-              size={28}
-            />
-          )}
-          <strong>{list[key][0]}</strong>
-          {grid && <p>{list[key][1]}</p>}
-        </Link>
-      ))}
-    </div>
   );
 }

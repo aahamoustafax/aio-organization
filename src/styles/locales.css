@@ -92,7 +92,7 @@ html:not([lang="en"]) footer ul {
   letter-spacing: normal;
 }
 html[dir="rtl"] :is(h1, h2, h3, h4, .font-display, .cinema em) {
-  font-family: Tahoma, Arial, sans-serif;
+  font-family: var(--font-inter), Tahoma, Arial, sans-serif;
   letter-spacing: normal;
   line-height: 1.35;
 }

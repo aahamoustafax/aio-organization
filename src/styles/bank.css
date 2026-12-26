@@ -92,8 +92,7 @@
 .bank h2:not(:first-child) {
   margin-block: 2rem 1rem;
 }
-.bank h3,
-.bank-cards strong {
+.bank h3 {
   display: block;
   font-size: 1.24rem;
   font-weight: 720;
@@ -135,14 +134,6 @@
   background: var(--color-primary);
   color: white;
 }
-#hamilton .bank-links a:nth-child(2) {
-  background: var(--color-surface);
-  border-color: var(--color-border);
-}
-#hamilton .bank-links a:nth-child(2):hover {
-  color: var(--color-primary);
-  border-color: currentColor;
-}
 @media (max-width: 550px) {
   .bank-links {
     display: grid;
@@ -152,7 +143,6 @@
     width: 100%;
   }
 }
-.bank-cards,
 .bank-steps,
 .targets ul,
 .bank-list {
@@ -161,7 +151,6 @@
   gap: 1rem;
   margin-block: 2rem;
 }
-.bank-cards a,
 .bank article,
 .bank-contact,
 .bank-steps li,
@@ -173,27 +162,11 @@
   padding: clamp(1.25rem, 2.2vw, 2rem);
   border: 1px solid var(--color-border);
 }
-.bank-cards a {
-  background: var(--color-surface);
-  transition: box-shadow 0.25s;
-}
-.bank-cards a svg {
-  color: var(--color-ocean);
-}
-.bank-cards a:is(:hover, :focus-visible) {
-  box-shadow: var(--gift-shadow);
-  border-color: var(--color-brand-sky);
-}
-.bank-cards a:nth-child(-n + 3),
 .bank-contact,
 .bank-notice,
 .bank-login,
 .bank-form {
   background: var(--color-surface-muted);
-}
-.bank-cards p {
-  font-size: 1rem;
-  margin-bottom: 0;
 }
 .bank-steps li,
 .targets {
@@ -334,7 +307,6 @@ html[dir="rtl"] :is(.bank, .bank-band) :is(h2, .kicker) {
   line-height: 1.45;
 }
 @media (max-width: 970px) {
-  .bank-cards,
   .bank-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -347,7 +319,6 @@ html[dir="rtl"] :is(.bank, .bank-band) :is(h2, .kicker) {
   .bank-fields,
   .bank-login,
   .bank-checks,
-  .bank-cards,
   .bank-list,
   .targets ul,
   .bank-steps {

@@ -4,6 +4,7 @@
 @import "./locales.css";
 @import "./bank.css";
 @import "./journey.css";
+@import "./volunteer.css";
 
 /*
  * AIO design tokens: the ONLY place colours, fonts and type sizes are defined.

@@ -1,5 +1,7 @@
+import { InterestPicker } from "../forms/InterestPicker";
+import { activityIcons, VolunteerIcon } from "./VolunteerIcon";
 import { ServiceProgress } from "../forms/ServiceProgress";
-import { BankLinks } from "./BankFeatures";
+import { BankLinks } from "./VolunteerCards";
 import Link from "next/link";
 import { getLocale, localized } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
@@ -103,7 +105,18 @@ export function Registration({
             if (Object.hasOwn(options, key)) {
               const name = key as keyof typeof options;
               const choices = options[name];
-              if (["interests", "locations", "services"].includes(key))
+              if (key === "interests")
+                return (
+                  <InterestPicker
+                    key={key}
+                    title={title}
+                    values={options.interests}
+                    labels={c.options.interests}
+                    editing={!!row}
+                    selected={selected}
+                  />
+                );
+              if (["locations", "services"].includes(key))
                 return (
                   <fieldset className="bank-checks" key={key} data-multiple="required">
                     <legend>{title}</legend>
@@ -258,9 +271,17 @@ export async function BankDetails({ id }: { id: SectionKey }) {
           <p>{b.noOpenings}</p>
         )}
         <h2>{b.planned}</h2>
-        <ul className="bank-list">
-          {c.options.interests.map((s) => (
-            <li key={s}>{s}</li>
+        <ul className="vol-activities">
+          {c.options.interests.map((s, i) => (
+            <li key={s}>
+              <Link
+                href={localePath(lang, "/volunteer/register#activity-" + (i + 1))}
+                prefetch={false}
+              >
+                <VolunteerIcon name={activityIcons[i]!} />
+                <strong>{s}</strong>
+              </Link>
+            </li>
           ))}
         </ul>
         {link("register")}

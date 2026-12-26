@@ -42,6 +42,8 @@ test("Arabic Volunteer Bank links stay in the selected language", async ({ page 
   await page.goto("/ar/volunteer");
   await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
   await expect(page.locator("h1")).toHaveText("بنك المتطوعين في هاميلتون");
+  await expect(page.locator("h1")).toBeVisible();
+  await expect(page.locator("#volunteer-picker")).toBeVisible();
   await expect(page.locator(".bank-cards a")).toHaveCount(13);
   await expect(page.locator(".bank-cards a:not([href^='/ar/volunteer/'])")).toHaveCount(0);
 });
@@ -102,4 +104,40 @@ test("closed account preview calculates levels without creating hours", async ({
   await page.reload();
   await expect(page.locator(".service-progress input")).toHaveValue("0");
   await expect(page.locator("form.bank-form")).toHaveCount(0);
+});
+
+test("visual volunteer catalogue filters and opens the requested service", async ({ page }) => {
+  await page.goto("/en/volunteer");
+  const cards = page.locator("#volunteer-shelf a");
+  await expect(cards).toHaveCount(13);
+  await expect(cards.locator("svg")).toHaveCount(13);
+  await expect(cards.locator("img")).toHaveCount(8);
+  const filters = page.locator(".vol-filters button");
+  for (const [index, count] of [
+    [1, 4],
+    [3, 5],
+    [0, 13],
+    [2, 4],
+  ] as const) {
+    await filters.nth(index).click();
+    await expect(filters.nth(index)).toHaveAttribute("aria-pressed", "true");
+    await expect(cards).toHaveCount(count);
+  }
+  await page.locator("#volunteer-shelf [data-section=assistance]").click();
+  await expect(page).toHaveURL(/\/en\/volunteer\/assistance$/);
+});
+test("activity tiles carry an interest into a new registration without submitting", async ({
+  page,
+}) => {
+  test.skip(process.env.AIO_BANK_OPEN === "true", "Authenticated registration only");
+  await page.goto("/ar/volunteer/opportunities");
+  const activities = page.locator(".vol-activities a");
+  await expect(activities).toHaveCount(17);
+  await expect(activities.locator("svg")).toHaveCount(17);
+  await activities.nth(3).click();
+  await expect(page).toHaveURL(/\/ar\/volunteer\/register#activity-4$/);
+  await expect(page.locator(".interest-picker input:checked")).toHaveValue(
+    "Food distribution and outreach",
+  );
+  await expect(page.locator(".bank-form button")).toBeDisabled();
 });
