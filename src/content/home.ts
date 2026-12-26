@@ -1,5 +1,4 @@
-import heroKabulGirls from "./images/hero-kabul-girls.jpg";
-import heroKabulGirlsBackdrop from "./images/hero-kabul-girls-backdrop.jpg";
+import hero from "../../public/images/harvest.webp";
 import type { Home } from "./types";
 
 /**
@@ -9,19 +8,9 @@ export const home: Home = {
   hero: {
     title: "Healthcare for the people who need it most, in Afghanistan.",
     lead: "A non-profit based in Hamilton, Ontario, sourcing medical supplies for hospitals and clinics in Afghanistan.",
-    // Stock photo until AIO has consented photos of its own work. Credit kept for records.
-    image: {
-      src: heroKabulGirls,
-      alt: "A young girl in a red embroidered dress smiles broadly, with a friend behind her, in Kabul.",
-      credit: {
-        name: "Sohaib Ghyasi",
-        url: "https://unsplash.com/photos/zCjn_psp7Qw",
-        source: "Unsplash",
-      },
-    },
-    imageFocus: "55% 35%",
-    // Made from the photo's left 30% (a soft brick wall): mirrored, stretched and blurred.
-    backdrop: heroKabulGirlsBackdrop,
+    image: { src: hero, alt: "A volunteer in a blue AIO vest selecting fresh vegetables." },
+    imageFocus: "50% 50%",
+    backdrop: hero,
   },
   actions: {
     primary: { label: "Our services", href: "/our-work" },

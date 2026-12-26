@@ -119,10 +119,13 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
             </Link>
           </p>
         )}
-        <p className="mt-12 text-sm text-on-primary/80">{dict.campaign.images}</p>
+
         <div className="mt-6 flex flex-col gap-4 border-t border-on-primary/20 pt-8 text-sm sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © <CopyrightYear /> {site.name}. {footer.rights}
+            All site content © 2026 AZAN INTERNATIONAL ORGANIZATION. All rights reserved.
+            <br />
+            AZAN INTERNATIONAL ORGANIZATION (AIO) is a Canadian non-profit organization based in
+            Hamilton, Ontario, Canada
           </p>
           <ul className="flex gap-6">
             <li>
@@ -140,10 +143,4 @@ export function Footer({ site, navigation, locale, dict }: FooterProps) {
       </Container>
     </footer>
   );
-}
-
-/** Reading the current date must be cached under Cache Components; refreshes with each cache cycle. */
-async function CopyrightYear() {
-  "use cache";
-  return <>{new Date().getFullYear()}</>;
 }

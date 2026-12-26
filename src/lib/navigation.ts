@@ -33,7 +33,11 @@ export function buildNavigation(dict: Dictionary, locale: Locale): Navigation {
     main: [
       {
         label: nav.about,
-        children: [link(nav.whoWeAre, "/about"), link(nav.governance, "/about/governance")],
+        children: [
+          link(nav.whoWeAre, "/about"),
+          link(nav.founder, "/about#leadership"),
+          link(nav.governance, "/about/governance"),
+        ],
       },
       {
         label: nav.ourWork,
@@ -51,6 +55,8 @@ export function buildNavigation(dict: Dictionary, locale: Locale): Navigation {
         children: [
           link(nav.ways, "/get-involved"),
           link(nav.volunteer, "/volunteer"),
+          link(nav.seniors, "/volunteer/seniors"),
+          link(nav.care, "/volunteer/home-care"),
           link(nav.doctors, "/healthcare-professionals"),
           link(nav.partner, "/partner"),
         ],

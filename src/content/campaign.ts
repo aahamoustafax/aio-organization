@@ -1,5 +1,5 @@
-import teaching from "../../public/images/ultrasound.webp";
-import relief from "./images/program-humanitarian-assistance.jpg";
+import teaching from "../../public/images/medical-training.webp";
+import relief from "../../public/images/response.webp";
 
 export const campaign = {
   slides: [
@@ -7,24 +7,24 @@ export const campaign = {
       lines: ["Supporting", "Communities.", "Delivering Hope."],
       description:
         "From Canada to Afghanistan, we connect families with essential healthcare, food and humanitarian support.",
-      image: "/images/hope.webp",
-      alt: "A girl and an AIO volunteer sharing a smile in a mountain village. AI illustration.",
+      image: "/images/outreach.webp",
+      alt: "A volunteer in a blue AIO vest sharing a warm meal.",
       href: "/donate",
     },
     {
       lines: ["A full table.", "A brighter", "tomorrow."],
       description:
         "Help families facing displacement and hunger put nourishing food on the table, starting with local staples.",
-      image: "/images/children.webp",
-      alt: "A child sharing a meal with family. AI illustration.",
+      image: "/images/pantry.webp",
+      alt: "Groceries for a household food box.",
       href: "/our-work#kids-food",
     },
     {
       lines: ["Care begins", "with the right", "equipment."],
       description:
         "A blood pressure monitor or a working stethoscope can make a difference in a rural clinic. Offer equipment for assessment.",
-      image: "/images/care.webp",
-      alt: "A doctor listening to a patient’s breathing. AI illustration.",
+      image: "/images/equipment.webp",
+      alt: "A blood pressure cuff and stethoscope ready for packing.",
       href: "/partner",
     },
   ],
@@ -33,21 +33,21 @@ export const campaign = {
   programs: [
     {
       title: "Healthcare Support",
-      image: "/images/care.webp",
+      image: "/images/equipment.webp",
       href: "/our-work#healthcare",
       description:
         "Help clinics in Afghanistan access the equipment they need to care for patients.",
     },
     {
       title: "Food Aid",
-      image: "/images/supplies.webp",
+      image: "/images/harvest.webp",
       href: "/our-work#food-aid",
       description:
         "Bring flour, rice, lentils and other staples to families facing hunger or displacement.",
     },
     {
       title: "Kids Essential Food Aid",
-      image: "/images/children.webp",
+      image: "/images/pantry.webp",
       href: "/our-work#kids-food",
       description:
         "Help parents put age-appropriate, nutritious food on the table for their children.",
@@ -66,11 +66,10 @@ export const campaign = {
       description: "Support local health teams caring for mothers and children in times of crisis.",
     },
     {
-      title: "GTA Volunteers Network",
-      image: "/images/volunteers.webp",
+      title: "Hamilton Volunteer Bank",
+      image: "/images/delivery.webp",
       href: "/volunteer",
-      description:
-        "Join a community drive, translate or help organize medical supplies in the Greater Toronto Area.",
+      description: "Help neighbours in Hamilton with errands, companionship and food drives.",
     },
   ],
   help: "Where can we help?",
@@ -85,7 +84,7 @@ export const campaign = {
     ["1", "health facility to assess"],
     ["1", "professional learning session to organize"],
   ],
-  team: "GTA Volunteers Network",
+  team: "Hamilton Volunteer Bank",
   invite: "Your time can make a difference.",
   teamBody:
     "An afternoon sorting supplies in Ontario. A call to a clinic in Afghanistan. A conversation in a family’s own language. There’s a place for you in this work.",

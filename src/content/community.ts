@@ -30,7 +30,7 @@ export const plan = {
 };
 export const pathways = {
   volunteer: {
-    photo: "/images/volunteers.webp",
+    photo: "/images/delivery.webp",
     heading: "Choose how to help",
     body: "Tell us what you enjoy doing and when you’re available. AIO will discuss suitable roles, orientation and any screening before you start.",
     note: "Protect people’s privacy, ask before taking photos and report concerns to the coordinator. Youth roles require age-appropriate supervision. Clinical roles require credential review.",
@@ -53,7 +53,7 @@ export const pathways = {
     ],
   },
   professionals: {
-    photo: "/images/care.webp",
+    photo: "/images/equipment.webp",
     heading: "Join the clinical network",
     body: "Doctors, nurses, allied health professionals and medical students in Afghanistan can express interest in training or mentorship. Qualified professionals abroad can offer teaching or supervision.",
     note: "International placements of three to six months are proposals. AIO cannot guarantee funding, travel, visas or placements. AIO does not license clinicians. Credentials must be verified separately.",
@@ -73,7 +73,7 @@ export const pathways = {
     ],
   },
   partner: {
-    photo: "/images/supplies.webp",
+    photo: "/images/founder-meeting.jpeg",
     heading: "Start a partnership",
     body: "Hospitals, clinics, labs, suppliers, universities, businesses and local groups can offer resources, request facility support or plan a community drive.",
     note: "Tell us about quantities, specifications and condition. Please wait for confirmation before sending any goods. Acceptance depends on need, safety, permissions and available transport.",
@@ -95,7 +95,7 @@ export const pathways = {
     ],
   },
   contact: {
-    photo: "/images/volunteers.webp",
+    photo: "/images/delivery.webp",
     heading: "Contact the team",
     body: "Use this form for general questions or to request a private conversation. For feedback or safeguarding concerns, ask for a safe way to speak to a coordinator.",
     note: "For updates, choose the newsletter option to request registration. To stop updates, choose unsubscribe.",

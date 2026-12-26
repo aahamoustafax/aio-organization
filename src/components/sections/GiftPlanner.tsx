@@ -19,7 +19,13 @@ export function GiftPlanner({
   email: string;
   frame?: {
     slide: Campaign["slides"][number];
-    labels: { donate: string; help: string; helpPath: string };
+    labels: {
+      donate: string;
+      help: string;
+      helpPath: string;
+      volunteer: string;
+      volunteerPath: string;
+    };
   };
   mode: "live" | "test" | "off";
 }) {

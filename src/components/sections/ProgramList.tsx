@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Reveal } from "@/components/motion";
 import { Heading, Section } from "@/components/ui";
 import type { Program } from "@/content/types";
@@ -35,9 +36,18 @@ export function ProgramList({ eyebrow, title, lead, programs, labels }: ProgramL
                 className="disclosure group scroll-mt-28 rounded-3xl bg-surface shadow-sm transition-shadow open:shadow-md"
               >
                 <summary className="flex cursor-pointer list-none items-center gap-4 rounded-3xl p-4 sm:gap-6 sm:p-6 [&::-webkit-details-marker]:hidden">
-                  {/* Always the drawing: a photo is unreadable this small. It shows full size when open. */}
-                  <span className="size-16 shrink-0 rounded-2xl bg-background p-2 sm:size-20">
-                    <ProgramIllustration icon={program.icon} />
+                  <span className="relative aspect-[3/2] w-16 shrink-0 overflow-hidden rounded-xl sm:w-24">
+                    {program.image ? (
+                      <Image
+                        alt=""
+                        fill
+                        sizes="96px"
+                        className="object-contain"
+                        src={program.image.src}
+                      />
+                    ) : (
+                      <ProgramIllustration icon={program.icon} />
+                    )}
                   </span>
                   <span className="min-w-0 flex-1">
                     {program.place && (

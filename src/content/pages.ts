@@ -7,7 +7,7 @@ import type { SitePages } from "./types";
 export const pages: SitePages = {
   help: {
     intro: {
-      photo: "/images/care.webp",
+      photo: "/images/equipment.webp",
       eyebrow: "Get Help",
       title: "How can we help?",
       lead: "Start a conversation about medical, food or family support in Afghanistan. Choose English, Dari or Pashto below.",
@@ -15,7 +15,7 @@ export const pages: SitePages = {
   },
   impact: {
     intro: {
-      photo: "/images/volunteers.webp",
+      photo: "/images/delivery.webp",
       eyebrow: "Our Impact",
       title: "2027 Annual Project Plan",
       lead: "These are proposed milestones for January to December 2027. Timing depends on funding, partners, capacity and approvals.",
@@ -23,15 +23,15 @@ export const pages: SitePages = {
   },
   volunteer: {
     intro: {
-      photo: "/images/packing.webp",
+      photo: "/images/packing-day.webp",
       eyebrow: "Volunteer",
-      title: "GTA Volunteers Network",
-      lead: "Give your time, skills or local knowledge from the Greater Toronto Area. Start with a role that fits your schedule.",
+      title: "Hamilton Volunteer Bank",
+      lead: "Connecting Volunteers. Supporting Communities. Making a Difference.",
     },
   },
   professionals: {
     intro: {
-      photo: "/images/ultrasound.webp",
+      photo: "/images/medical-training.webp",
       eyebrow: "Healthcare",
       title: "Healthcare Professionals",
       lead: "Share clinical experience, find a mentor or express interest in future professional training.",
@@ -40,7 +40,7 @@ export const pages: SitePages = {
 
   about: {
     intro: {
-      photo: "/images/hope.webp",
+      photo: "/images/harvest.webp",
       eyebrow: "About us",
       title: "Who we are",
       lead: "An independent non-profit humanitarian initiative established in 2020 and based in Hamilton, Ontario, with a primary focus on Afghanistan.",
@@ -106,7 +106,7 @@ export const pages: SitePages = {
 
   ourWork: {
     intro: {
-      photo: "/images/care.webp",
+      photo: "/images/equipment.webp",
       eyebrow: "Our services",
       title: "Healthcare and food aid in Afghanistan",
       lead: "Explore medical support, emergency care, professional training and food assistance for families and children.",
@@ -221,7 +221,7 @@ export const pages: SitePages = {
 
   getInvolved: {
     intro: {
-      photo: "/images/packing.webp",
+      photo: "/images/packing-day.webp",
       eyebrow: "Get involved",
       title: "There's a place for you in this work",
       lead: "Donate supplies, fund medicines, volunteer or partner with us. Every role helps get medical care to people who need it.",
@@ -247,7 +247,7 @@ export const pages: SitePages = {
           title: "Volunteer",
           description: "Help with packing, documentation, logistics or outreach.",
           href: "/volunteer",
-          linkLabel: "Join the GTA Volunteers Network",
+          linkLabel: "Join the Hamilton Volunteer Bank",
         },
         {
           title: "Partner or sponsor",
@@ -286,7 +286,7 @@ export const pages: SitePages = {
 
   donate: {
     intro: {
-      photo: "/images/children.webp",
+      photo: "/images/pantry.webp",
       eyebrow: "Donate",
       title: "Make a donation",
       lead: "Choose a program and a gift amount in Canadian dollars. You can also offer equipment or discuss a dedicated gift with our team.",
@@ -304,7 +304,7 @@ export const pages: SitePages = {
 
   contact: {
     intro: {
-      photo: "/images/care.webp",
+      photo: "/images/equipment.webp",
       eyebrow: "Contact",
       title: "Get in touch",
       lead: "We'd love to hear from you, whether you want to donate, supply, volunteer or partner with us.",
@@ -388,7 +388,7 @@ export const pages: SitePages = {
       {
         question: "How can I volunteer?",
         answer:
-          "We welcome help with logistics, healthcare advice and outreach. Visit the GTA Volunteers Network to choose a role and register your interest.",
+          "We welcome help with logistics, healthcare advice and outreach. Visit the Hamilton Volunteer Bank to choose a role and register your interest.",
       },
       {
         question: "Where are you based?",
@@ -423,6 +423,12 @@ export const pages: SitePages = {
         heading: "How we use it",
         paragraphs: [
           "We use your information to respond to enquiries, coordinate volunteer roles and partnerships, discuss gifts or manage requests for updates. For support enquiries, share only a preferred name, safe contact and the general type of help. Never email medical or identity documents. We do not sell or rent personal information.",
+        ],
+      },
+      {
+        heading: "Hamilton Volunteer Bank",
+        paragraphs: [
+          "When registration opens, a session cookie will keep you signed in for up to one hour. AIO will store your application, consent, assignments and verified service history with Supabase. Verification by certificate ID is optional and can be turned off in your account.",
         ],
       },
       {

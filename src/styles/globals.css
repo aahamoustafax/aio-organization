@@ -2,6 +2,7 @@
 @import "./campaign.css";
 @import "./giving.css";
 @import "./locales.css";
+@import "./bank.css";
 
 /*
  * AIO design tokens: the ONLY place colours, fonts and type sizes are defined.

@@ -32,7 +32,11 @@
     "training": "Medical Education",
     "relief": "Emergency Assistance",
     "ways": "Ways to help",
-    "all": "All programs"
+    "all": "All programs",
+    "care": "Home Care Services",
+    "seniors": "Senior Volunteers",
+    "founder": "Founder",
+    "meeting": "Community discussion around a meeting table."
   },
   "footer": {
     "about": "About",
@@ -216,7 +220,6 @@
     "onceGroup": "Together in one round",
     "backToGift": "Use my amount",
     "monthlyPlan": "Plan a monthly gift",
-    "illustrated": "Campaign film · AI illustrations",
     "playFilm": "Play campaign film",
     "pauseFilm": "Pause campaign film",
     "from": "Canada",
@@ -242,7 +245,6 @@
     "volunteer": "Join the network",
     "partner": "Partner with AIO",
     "plan": "Explore the 2027 plan",
-    "images": "Community archive photographs appear alongside AI illustrations and adaptations. Images illustrate our programs and do not document 2027 results.",
     "apply": "Request support",
     "join": "Register interest",
     "more": "More ways to help",
@@ -281,7 +283,6 @@
     "label": "Photo stories",
     "title": "Hands behind the work",
     "subtitle": "From a box of groceries to a clinic’s first delivery, every journey starts with someone giving their time.",
-    "note": "Campaign illustrations adapted from community archive photos with AI.",
     "prev": "Previous photo",
     "next": "Next photo",
     "play": "Play photo stories",

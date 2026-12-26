@@ -1,7 +1,9 @@
+import Image from "next/image";
+import { Container } from "@/components/ui";
 import type { ResolvingMetadata } from "next";
 
 import { Reveal } from "@/components/motion";
-import { CardGrid, CtaBand, PageHeader, StorySection, ValuesList } from "@/components/sections";
+import { CtaBand, PageHeader, StorySection, ValuesList } from "@/components/sections";
 import { Card, Heading } from "@/components/ui";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { localePath } from "@/i18n/paths";
@@ -54,16 +56,27 @@ export default async function AboutPage() {
 
       <ValuesList {...page.values} values={about.values} />
 
-      <CardGrid
-        id="leadership"
-        tone="muted"
-        columns={3}
-        {...page.leadership}
-        items={about.leadership.map((person) => ({
-          title: person.name,
-          description: person.bio ? `${person.role}. ${person.bio}` : person.role,
-        }))}
-      />
+      <section id="leadership" className="bank-band">
+        <Container>
+          <Image
+            src="/images/founder-meeting.jpeg"
+            alt={dict.nav.meeting}
+            width={1080}
+            height={716}
+          />
+          <div>
+            <span className="kicker">{page.leadership.eyebrow}</span>
+            <h2>{page.leadership.title}</h2>
+            {about.leadership.map((p) => (
+              <p key={p.name}>
+                <strong>{p.name}</strong>
+                <br />
+                {p.role}
+              </p>
+            ))}
+          </div>
+        </Container>
+      </section>
 
       <CtaBand
         {...page.cta}

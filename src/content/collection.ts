@@ -1,9 +1,9 @@
 export const photos = [
-  ["story-0", "On the road", "Two volunteers beside a food van."],
-  ["story-1", "Packing with care", "A volunteer sorts groceries in a warehouse."],
-  ["story-2", "A warm meal", "A volunteer offers a meal on a winter day."],
-  ["story-3", "At the community table", "Volunteers prepare hot meals together."],
-  ["packing", "Many hands", "A team prepares grocery bags at a long table."],
+  ["packing-day", "Packing with care", "Volunteers sort groceries at a long table."],
+  ["outreach", "A warm meal", "A volunteer offers a meal on a winter day."],
+  ["delivery", "Food deliveries", "Volunteers load a van with fresh produce."],
+  ["orientation", "Learning together", "Participants at a training session."],
+  ["pantry", "Inside a food box", "Groceries for a household food box."],
 ] as const;
 export const wishes = [
   "Your kindness travels further than you know.",

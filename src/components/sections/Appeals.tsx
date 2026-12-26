@@ -12,7 +12,13 @@ export function Appeals({
   children,
 }: {
   slide: Campaign["slides"][number];
-  labels: { donate: string; help: string; helpPath: string };
+  labels: {
+    donate: string;
+    help: string;
+    helpPath: string;
+    volunteer: string;
+    volunteerPath: string;
+  };
   copy: Dictionary["giving"];
   children: ReactNode;
 }) {
@@ -51,10 +57,12 @@ export function Appeals({
               <Mark name="people" size={18} />
               {labels.help}
             </Link>
+            <Link className="aio-button join" href={labels.volunteerPath}>
+              {labels.volunteer} <span aria-hidden="true">↗</span>
+            </Link>
           </div>
           <div className="film-info">
             <a href="#estimate">{copy.showImpact} ↓</a>
-            <span>{copy.illustrated}</span>
           </div>
         </div>
         {children}

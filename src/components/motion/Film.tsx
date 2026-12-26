@@ -36,7 +36,7 @@ export function Film({
           playsInline
           preload="none"
           aria-hidden="true"
-          src="/journey.mp4"
+          src="/in-action.mp4"
           className={started ? "started" : ""}
           onPlaying={() => {
             setPlaying(true);

@@ -3,11 +3,15 @@ import { expect, test } from "@playwright/test";
 import { expectNoSeriousA11yViolations } from "./a11y";
 
 test.describe("home page", () => {
-  test("hero has the headline, photo and two buttons", async ({ page }) => {
+  test("hero has the headline, photo and three actions", async ({ page }) => {
     await page.goto("/en");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Supporting Communities.");
     const hero = page.getByRole("region", { name: /Supporting Communities./ });
-    await expect(hero.getByRole("img", { name: /sharing a smile/ })).toBeVisible();
+    await expect(hero.getByRole("img", { name: /sharing a warm meal/ })).toBeVisible();
+    await expect(hero.getByRole("link", { name: /Volunteer/ })).toHaveAttribute(
+      "href",
+      "/en/volunteer",
+    );
     await expect(hero.getByRole("link", { name: "Donate Now" })).toHaveAttribute(
       "href",
       "/en/donate",

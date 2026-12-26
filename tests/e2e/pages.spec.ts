@@ -12,7 +12,7 @@ const pages = [
   { path: "/en/contact", title: "Get in touch" },
   { path: "/en/faq", title: "Frequently asked questions" },
   { path: "/en/get-help", title: "How can we help?" },
-  { path: "/en/volunteer", title: "GTA Volunteers Network" },
+  { path: "/en/volunteer", title: "Hamilton Volunteer Bank" },
   { path: "/en/healthcare-professionals", title: "Healthcare Professionals" },
   { path: "/en/impact", title: "2027 Annual Project Plan" },
   { path: "/en/privacy", title: "Privacy statement" },

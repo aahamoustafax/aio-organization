@@ -1,3 +1,4 @@
+import { HealthFeatures, VolunteerFeature } from "@/components/sections/BankFeatures";
 import { checkoutMode } from "@/lib/donations/stripe";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -37,10 +38,13 @@ export default async function HomePage() {
               donate: nav.donate,
               help: nav.help,
               helpPath: path("/get-help"),
+              volunteer: nav.volunteer,
+              volunteerPath: path("/volunteer"),
             },
           }}
         />
       )}
+      <HealthFeatures />
       <CommunityPhotos photos={slides} copy={dict.stories} />
       <section className="programs" aria-labelledby="program-title">
         <Container>
@@ -94,26 +98,7 @@ export default async function HomePage() {
         </Container>
       </section>
       {site.email && <Kindness wishes={messages} copy={dict.stories} email={site.email} />}
-      <section className="invite">
-        <Container>
-          <div className="frame">
-            <Image src="/images/packing.webp" fill sizes="(min-width: 900px) 600px,100vw" alt="" />
-          </div>
-          <div>
-            <span className="kicker">{c.team}</span>
-            <h2>{c.invite}</h2>
-            <p>{c.teamBody}</p>
-            <div className="story-actions">
-              <Link className="aio-button" href={path("/volunteer")}>
-                {ui.volunteer}
-              </Link>
-              <Link className="text-link" href={path("/partner")}>
-                {ui.partner}
-              </Link>
-            </div>
-          </div>
-        </Container>
-      </section>
+      <VolunteerFeature />
       <section className="priorities" id="progress">
         <Container>
           <span className="kicker">{nav.impact}</span>

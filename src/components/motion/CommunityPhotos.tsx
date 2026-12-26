@@ -17,11 +17,18 @@ export function CommunityPhotos({
   const [index, setIndex] = useState(0);
   function move(step: number) {
     const el = row.current!;
-    const stride =
-      (el.children[1] as HTMLElement).offsetLeft - (el.children[0] as HTMLElement).offsetLeft;
+    const first = el.children[0] as HTMLElement;
     const max = el.scrollWidth - el.clientWidth;
-    const dest = Math.round(el.scrollLeft / stride) * stride + step * stride;
-    const next = step > 0 && el.scrollLeft >= max - 2 ? 0 : dest < 0 ? max : Math.min(max, dest);
+    const stops = [
+      ...Array.from(el.children)
+        .map((child) => (child as HTMLElement).offsetLeft - first.offsetLeft)
+        .filter((x) => x < max - 2),
+      max,
+    ];
+    const next =
+      step > 0
+        ? (stops.find((x) => x > el.scrollLeft + 2) ?? 0)
+        : (stops.reverse().find((x) => x < el.scrollLeft - 2) ?? max);
     el.scrollTo({
       left: next,
       behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
@@ -46,7 +53,7 @@ export function CommunityPhotos({
     return () => clearInterval(timer);
   }, [auto, hover]);
   return (
-    <section className="photo-stories" aria-labelledby="stories-title">
+    <section id="volunteer-gallery" className="photo-stories" aria-labelledby="stories-title">
       <Container>
         <div className="section-heading">
           <div>
@@ -119,7 +126,6 @@ export function CommunityPhotos({
         <div className="photo-meter">
           <i style={{ left: index * 0.72 + "%" }} />
         </div>
-        <small>{c.note}</small>
       </Container>
     </section>
   );

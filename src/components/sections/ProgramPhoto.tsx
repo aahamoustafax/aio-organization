@@ -10,11 +10,11 @@ type ProgramPhotoProps = {
   className?: string;
 };
 
-/** A program's square image with rounded corners. */
+/** A program's landscape image with rounded corners. */
 export function ProgramPhoto({ image, sizes, className }: ProgramPhotoProps) {
   return (
     <figure
-      className={cn("relative aspect-square overflow-hidden rounded-3xl shadow-md", className)}
+      className={cn("relative aspect-[3/2] overflow-hidden rounded-3xl shadow-md", className)}
     >
       <Image src={image.src} alt={image.alt} fill sizes={sizes} className="object-cover" />
     </figure>

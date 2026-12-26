@@ -114,7 +114,7 @@ export function EnquiryForm({
         <div>
           {p ? (
             <>
-              <div className="frame">
+              <div className={kind === "partner" ? "frame meeting" : "frame"}>
                 <Image src={p.photo} fill alt="" sizes="(min-width:800px) 570px,100vw" />
               </div>
               <h2>{p.heading}</h2>

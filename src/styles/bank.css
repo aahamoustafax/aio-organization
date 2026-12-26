@@ -1,0 +1,345 @@
+.cinema .story-actions .join {
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+.cinema .story-actions .join:hover {
+  background: var(--color-brand-sky);
+}
+.cinema .story-actions a {
+  min-width: 0;
+  white-space: normal;
+  text-align: center;
+}
+.photo-row figure {
+  aspect-ratio: 1.5;
+  background: var(--color-ink);
+}
+.photo-row figure img {
+  object-fit: contain;
+  z-index: 0;
+}
+.photo-row figure:has(img[src*="orientation"]) {
+  flex-basis: 32%;
+  aspect-ratio: 4/3;
+}
+@media (max-width: 759px) {
+  .photo-row figure:has(img[src*="orientation"]) {
+    flex-basis: 76.45%;
+  }
+}
+.photo-row {
+  align-items: start;
+}
+.programs .frame {
+  aspect-ratio: 1.5;
+}
+.programs a:hover .frame img {
+  transform: none;
+}
+.frame.meeting {
+  aspect-ratio: 1080/716;
+}
+.frame.meeting img {
+  object-fit: contain;
+}
+.bank-band {
+  padding-block: clamp(2.4rem, 5vw, 5.25rem);
+  color: var(--color-primary);
+}
+#home-care,
+#hamilton,
+#leadership {
+  background: var(--color-surface-muted);
+}
+.bank-band > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+}
+.bank-band img {
+  border-radius: 1.4rem;
+  width: 100%;
+  height: auto;
+}
+.bank-band h2,
+.bank h2 {
+  font-size: clamp(1.65rem, 3vw, 2.8rem);
+  letter-spacing: -0.035em;
+  font-weight: 750;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.bank-band p,
+.bank p {
+  line-height: 1.65;
+  color: var(--color-muted);
+  font-size: 1.075rem;
+  margin: 1rem 0;
+}
+.bank-band .text-link,
+.bank .text-link {
+  margin: 1rem 1.4rem 1rem 0;
+}
+#home-care img {
+  order: 2;
+}
+.bank {
+  color: var(--color-primary);
+  padding-block: clamp(2rem, 5vw, 5rem);
+  overflow-wrap: anywhere;
+}
+.bank h2:not(:first-child) {
+  margin-block: 2rem 1rem;
+}
+.bank h3,
+.bank-cards strong {
+  display: block;
+  font-size: 1.24rem;
+  font-weight: 720;
+  line-height: 1.28;
+  margin-top: 1rem;
+}
+.bank-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  margin-block: 1.4rem;
+}
+.bank-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.26rem;
+  line-height: 1.6;
+}
+.bank-links a:first-child {
+  background: var(--color-cta);
+  color: var(--color-ink);
+  padding: 0.68rem 1.25rem;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+.bank-links a:hover {
+  opacity: 0.9;
+}
+.bank-cards,
+.bank-steps,
+.targets ul,
+.bank-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 2rem;
+}
+.bank-cards a,
+.bank article,
+.bank-contact,
+.bank-steps li,
+.targets,
+.bank-notice,
+.bank-login,
+.bank-form {
+  border-radius: 1.25rem;
+  padding: clamp(1.25rem, 2.2vw, 2rem);
+  border: 1px solid var(--color-border);
+}
+.bank-cards a {
+  background: var(--color-surface);
+  transition: box-shadow 0.25s;
+}
+.bank-cards a svg {
+  color: var(--color-ocean);
+}
+.bank-cards a:is(:hover, :focus-visible) {
+  box-shadow: var(--gift-shadow);
+  border-color: var(--color-brand-sky);
+}
+.bank-cards a:nth-child(-n + 3),
+.bank-contact,
+.bank-notice,
+.bank-login,
+.bank-form {
+  background: var(--color-surface-muted);
+}
+.bank-cards p {
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+.bank-steps li,
+.targets {
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+.bank-steps strong,
+.targets strong {
+  display: block;
+  color: var(--color-cta-hover);
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  margin-bottom: 0.6rem;
+}
+.targets .kicker {
+  color: var(--color-brand-sky);
+}
+.targets ul {
+  margin-bottom: 0;
+}
+.bank-contact {
+  margin-block: 2rem;
+}
+.bank-contact a {
+  color: var(--color-accent);
+  margin-inline-end: 1.6rem;
+  display: inline-block;
+  text-decoration: underline;
+  max-width: 100%;
+}
+.bank-notice .bank-contact {
+  padding: 0;
+  border: none;
+  margin-block: 1rem;
+}
+.bank-list li,
+.levels li,
+.bank details,
+.bank dl div {
+  padding: 1rem 0.2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+.bank summary,
+.bank dt,
+.bank legend,
+.bank label {
+  font-weight: 640;
+}
+.bank summary,
+.bank button {
+  cursor: pointer;
+}
+.levels li,
+.bank dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.bank-form {
+  margin-block: 1.25rem;
+  max-width: 62rem;
+}
+.bank-form > fieldset,
+.bank-fields,
+.bank-login,
+.bank-checks {
+  display: grid;
+  gap: 1.3rem;
+  min-width: 0;
+}
+.bank-fields,
+.bank-login,
+.bank-checks {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bank-login .bank-form {
+  margin: 0;
+  background: white;
+}
+.bank-form label {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.bank-checks {
+  grid-column: 1/-1;
+  margin-block: 0.65rem;
+  gap: 0.85rem;
+}
+.bank-checks legend {
+  margin-bottom: 1rem;
+}
+.bank-checks label,
+.bank-form .agree {
+  display: flex;
+  align-items: flex-start;
+  font-weight: 480;
+  gap: 0.75rem;
+}
+.bank-form :is(input:not([type="checkbox"], [type="hidden"]), select, textarea) {
+  display: block;
+  padding: 0.8rem;
+  background: white;
+  border: 1px solid var(--color-muted);
+  border-radius: 0.6rem;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font-size: 1rem;
+  font-weight: 450;
+}
+.bank-form textarea {
+  min-height: 7rem;
+}
+.bank-form input[type="checkbox"] {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex: none;
+  margin-top: 0.12rem;
+  accent-color: var(--color-accent);
+}
+.bank-form :disabled {
+  cursor: not-allowed;
+}
+.bank-form button:disabled {
+  background: var(--color-border);
+}
+.bank-form p:empty {
+  margin: 0;
+}
+.bank .aio-button {
+  width: fit-content;
+  max-width: 100%;
+  white-space: normal;
+}
+html[dir="rtl"] :is(.bank, .bank-band) :is(h2, .kicker) {
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+@media (max-width: 970px) {
+  .bank-cards,
+  .bank-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cinema .story-actions {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 800px) {
+  .bank-band > div,
+  .bank-fields,
+  .bank-login,
+  .bank-checks,
+  .bank-cards,
+  .bank-list,
+  .targets ul,
+  .bank-steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #home-care img {
+    order: 0;
+  }
+  .bank-list {
+    gap: 0;
+  }
+  .bank-form .aio-button {
+    width: 100%;
+  }
+  .cinema .story-actions .join {
+    flex: 1 0 100%;
+    grid-column: 1/-1;
+  }
+  .cinema .story-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
